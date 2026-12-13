@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_buy/audio_vos_comprastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_buy/audio_eles_elas_compraram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_buy/ex_eu_comprei_pao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_tu_compraste_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_ele_comprou_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_nos_compramos_comida_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_vos_comprastes_roupa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_eles_compraram_uma_casa_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_buy/ex_eu_comprei_pao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_tu_compraste_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_ele_comprou_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_nos_compramos_comida_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_vos_comprastes_roupa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_eles_compraram_uma_casa_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_buy/audio_vos_comprais_f.mp3",
         "audio/pt/verbs/pt_audio_to_buy/audio_eles_elas_compram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_buy/ex_eu_compro_pao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_tu_compras_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_ele_compra_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_nos_compramos_comida_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_vos_comprais_roupa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_eles_compram_uma_casa_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_buy/ex_eu_compro_pao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_tu_compras_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_ele_compra_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_nos_compramos_comida_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_vos_comprais_roupa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_eles_compram_uma_casa_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_buy/audio_vos_comprareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_buy/audio_eles_elas_comprarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_buy/ex_eu_comprarei_pao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_tu_compraras_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_ele_comprara_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_nos_compraremos_comida_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_vos_comprareis_roupa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_eles_comprarao_uma_casa_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_buy/ex_eu_comprarei_pao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_tu_compraras_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_ele_comprara_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_nos_compraremos_comida_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_vos_comprareis_roupa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_buy/ex_eles_comprarao_uma_casa_f.mp3"
+      ]
+    }
   }
 }

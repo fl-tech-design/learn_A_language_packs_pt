@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_eat/audio_vos_comestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_eat/audio_eles_elas_comeram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_eat/ex_eu_tomei_o_pequeno_almoco_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_tu_almocaste_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_ele_jantou_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_nos_comemos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_vos_comestes_pizza_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_eles_comeram_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_eat/ex_eu_tomei_o_pequeno_almoco_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_tu_almocaste_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_ele_jantou_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_nos_comemos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_vos_comestes_pizza_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_eles_comeram_sushi_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_eat/audio_vos_comeis_f.mp3",
         "audio/pt/verbs/pt_audio_to_eat/audio_eles_elas_comem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_eat/ex_eu_tomo_o_pequeno_almoco_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_tu_almocas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_ele_janta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_nos_comemos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_vos_comeis_pizza_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_eles_comem_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_eat/ex_eu_tomo_o_pequeno_almoco_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_tu_almocas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_ele_janta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_nos_comemos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_vos_comeis_pizza_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_eles_comem_sushi_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_eat/audio_vos_comereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_eat/audio_eles_elas_comerao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_eat/ex_eu_tomarei_o_pequeno_almoco_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_tu_almocaras_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_ele_jantara_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_nos_comeremos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_vos_comereis_pizza_m.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_eles_comerao_sushi_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_eat/ex_eu_tomarei_o_pequeno_almoco_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_tu_almocaras_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_ele_jantara_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_nos_comeremos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_vos_comereis_pizza_f.mp3",
+        "audio/pt/verbs/pt_audio_to_eat/ex_eles_comerao_sushi_f.mp3"
+      ]
+    }
   }
 }

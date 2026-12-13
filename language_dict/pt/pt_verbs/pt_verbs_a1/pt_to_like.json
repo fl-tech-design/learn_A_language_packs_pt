@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_like/audio_vos_gostastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_like/audio_eles_elas_gostaram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_like/ex_eu_gostei_de_chocolate_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_tu_gostaste_de_gelado_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_ele_gostou_de_pizza_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_nos_gostamos_do_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_vos_gostastes_do_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_eles_gostaram_da_musica_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_like/ex_eu_gostei_de_chocolate_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_tu_gostaste_de_gelado_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_ele_gostou_de_pizza_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_nos_gostamos_do_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_vos_gostastes_do_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_eles_gostaram_da_musica_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_like/audio_vos_gostais_f.mp3",
         "audio/pt/verbs/pt_audio_to_like/audio_eles_elas_gostam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_like/ex_eu_gosto_de_chocolate_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_tu_gostas_de_gelado_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_ele_gosta_de_pizza_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_nos_gostamos_do_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_vos_gostais_do_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_eles_gostam_da_musica_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_like/ex_eu_gosto_de_chocolate_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_tu_gostas_de_gelado_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_ele_gosta_de_pizza_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_nos_gostamos_do_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_vos_gostais_do_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_eles_gostam_da_musica_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_like/audio_vos_gostareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_like/audio_eles_elas_gostarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_like/ex_eu_gostarei_de_chocolate_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_tu_gostaras_de_gelado_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_ele_gostara_de_pizza_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_nos_gostaremos_do_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_vos_gostareis_do_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_eles_gostarao_da_musica_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_like/ex_eu_gostarei_de_chocolate_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_tu_gostaras_de_gelado_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_ele_gostara_de_pizza_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_nos_gostaremos_do_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_vos_gostareis_do_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_like/ex_eles_gostarao_da_musica_f.mp3"
+      ]
+    }
   }
 }

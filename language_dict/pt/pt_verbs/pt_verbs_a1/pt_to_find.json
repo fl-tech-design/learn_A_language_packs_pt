@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_find/audio_vos_encontrastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_find/audio_eles_elas_encontraram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_find/ex_eu_encontrei_a_minha_chave_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_tu_encontraste_o_teu_telemovel_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_ele_encontrou_a_sua_carteira_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_nos_encontramos_a_solucao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_vos_encontrastes_as_chaves_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_eles_encontraram_o_gato_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_find/ex_eu_encontrei_a_minha_chave_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_tu_encontraste_o_teu_telemovel_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_ele_encontrou_a_sua_carteira_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_nos_encontramos_a_solucao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_vos_encontrastes_as_chaves_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_eles_encontraram_o_gato_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_find/audio_vos_encontrais_f.mp3",
         "audio/pt/verbs/pt_audio_to_find/audio_eles_elas_encontram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_find/ex_eu_nao_encontro_a_minha_chave_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_tu_encontras_o_teu_telemovel_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_ele_encontra_a_sua_carteira_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_nos_encontramos_a_solucao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_vos_encontrais_as_chaves_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_eles_encontram_o_gato_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_find/ex_eu_nao_encontro_a_minha_chave_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_tu_encontras_o_teu_telemovel_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_ele_encontra_a_sua_carteira_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_nos_encontramos_a_solucao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_vos_encontrais_as_chaves_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_eles_encontram_o_gato_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_find/audio_vos_encontrareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_find/audio_eles_elas_encontrarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_find/ex_eu_encontrarei_a_minha_chave_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_tu_encontraras_o_teu_telemovel_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_ele_encontrara_a_sua_carteira_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_nos_encontraremos_a_solucao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_vos_encontrareis_as_chaves_m.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_eles_encontrarao_o_gato_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_find/ex_eu_encontrarei_a_minha_chave_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_tu_encontraras_o_teu_telemovel_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_ele_encontrara_a_sua_carteira_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_nos_encontraremos_a_solucao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_vos_encontrareis_as_chaves_f.mp3",
+        "audio/pt/verbs/pt_audio_to_find/ex_eles_encontrarao_o_gato_f.mp3"
+      ]
+    }
   }
 }

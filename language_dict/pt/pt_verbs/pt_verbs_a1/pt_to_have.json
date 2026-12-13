@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_have/audio_vos_tivestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_have/audio_eles_elas_tiveram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_have/ex_eu_tive_um_cao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_tu_tiveste_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_ele_teve_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_nos_tivemos_tempo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_vos_tivestes_momentos_divertidos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_eles_tiveram_uma_casa_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_have/ex_eu_tive_um_cao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_tu_tiveste_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_ele_teve_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_nos_tivemos_tempo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_vos_tivestes_momentos_divertidos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_eles_tiveram_uma_casa_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_have/audio_vos_tendes_f.mp3",
         "audio/pt/verbs/pt_audio_to_have/audio_eles_elas_tem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_have/ex_eu_tenho_um_gato_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_tu_tens_uma_caneta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_ele_tem_uma_bicicleta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_nos_temos_tempo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_vos_tendes_momentos_divertidos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_eles_tem_uma_casa_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_have/ex_eu_tenho_um_gato_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_tu_tens_uma_caneta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_ele_tem_uma_bicicleta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_nos_temos_tempo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_vos_tendes_momentos_divertidos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_eles_tem_uma_casa_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_have/audio_vos_tereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_have/audio_eles_elas_terao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_have/ex_eu_terei_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_tu_teras_tempo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_ele_tera_uma_bicicleta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_nos_teremos_momentos_divertidos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_vos_tereis_uma_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_eles_terao_tempo_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_have/ex_eu_terei_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_tu_teras_tempo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_ele_tera_uma_bicicleta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_nos_teremos_momentos_divertidos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_vos_tereis_uma_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_have/ex_eles_terao_tempo_f.mp3"
+      ]
+    }
   }
 }

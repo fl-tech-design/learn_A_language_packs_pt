@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_understand/audio_vos_compreendestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_understand/audio_eles_elas_compreenderam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_understand/ex_eu_compreendi_a_pergunta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_tu_compreendeste_o_problema_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_ele_compreendeu_a_situacao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_nos_compreendemos_o_plano_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_vos_compreendestes_a_tarefa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_eles_compreenderam_as_regras_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_understand/ex_eu_compreendi_a_pergunta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_tu_compreendeste_o_problema_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_ele_compreendeu_a_situacao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_nos_compreendemos_o_plano_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_vos_compreendestes_a_tarefa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_eles_compreenderam_as_regras_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_understand/audio_vos_compreendeis_f.mp3",
         "audio/pt/verbs/pt_audio_to_understand/audio_eles_elas_compreendem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_understand/ex_eu_compreendo_a_pergunta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_tu_compreendes_o_problema_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_ele_compreende_a_situacao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_nos_compreendemos_o_plano_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_vos_compreendeis_a_tarefa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_eles_compreendem_as_regras_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_understand/ex_eu_compreendo_a_pergunta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_tu_compreendes_o_problema_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_ele_compreende_a_situacao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_nos_compreendemos_o_plano_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_vos_compreendeis_a_tarefa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_eles_compreendem_as_regras_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_understand/audio_vos_compreendereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_understand/audio_eles_elas_compreenderao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_understand/ex_eu_compreenderei_a_pergunta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_tu_compreenderas_o_problema_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_ele_compreendera_a_situacao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_nos_compreenderemos_o_plano_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_vos_compreendereis_a_tarefa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_eles_compreenderao_as_regras_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_understand/ex_eu_compreenderei_a_pergunta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_tu_compreenderas_o_problema_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_ele_compreendera_a_situacao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_nos_compreenderemos_o_plano_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_vos_compreendereis_a_tarefa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_understand/ex_eles_compreenderao_as_regras_f.mp3"
+      ]
+    }
   }
 }

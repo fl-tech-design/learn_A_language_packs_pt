@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_make/audio_vos_fizestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_make/audio_eles_elas_fizeram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_make/ex_eu_fiz_um_bolo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_tu_fizeste_cafe_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_ele_fez_o_jantar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_nos_fizemos_um_plano_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_vos_cometestes_um_erro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_eles_fizeram_um_filme_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_make/ex_eu_fiz_um_bolo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_tu_fizeste_cafe_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_ele_fez_o_jantar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_nos_fizemos_um_plano_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_vos_cometestes_um_erro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_eles_fizeram_um_filme_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_make/audio_vos_fazeis_f.mp3",
         "audio/pt/verbs/pt_audio_to_make/audio_eles_elas_fazem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_make/ex_eu_faco_cafe_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_tu_fazes_o_jantar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_ele_faz_um_plano_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_nos_fazemos_um_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_vos_cometeis_um_erro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_eles_fazem_cafe_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_make/ex_eu_faco_cafe_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_tu_fazes_o_jantar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_ele_faz_um_plano_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_nos_fazemos_um_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_vos_cometeis_um_erro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_eles_fazem_cafe_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_make/audio_vos_fareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_make/audio_eles_elas_farao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_make/ex_eu_farei_um_bolo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_tu_faras_cafe_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_ele_fara_o_jantar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_nos_faremos_um_plano_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_vos_cometereis_um_erro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_eles_farao_um_filme_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_make/ex_eu_farei_um_bolo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_tu_faras_cafe_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_ele_fara_o_jantar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_nos_faremos_um_plano_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_vos_cometereis_um_erro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_make/ex_eles_farao_um_filme_f.mp3"
+      ]
+    }
   }
 }

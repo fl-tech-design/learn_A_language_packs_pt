@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_end/audio_vos_terminastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_end/audio_eles_elas_terminaram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_end/ex_eu_terminei_a_reuniao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_tu_terminaste_a_conversa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_ele_terminou_o_espetaculo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_nos_terminamos_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_vos_terminastes_o_jogo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_eles_terminaram_o_evento_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_end/ex_eu_terminei_a_reuniao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_tu_terminaste_a_conversa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_ele_terminou_o_espetaculo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_nos_terminamos_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_vos_terminastes_o_jogo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_eles_terminaram_o_evento_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_end/audio_vos_terminais_f.mp3",
         "audio/pt/verbs/pt_audio_to_end/audio_eles_elas_terminam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_end/ex_eu_termino_a_reuniao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_tu_terminas_a_conversa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_ele_termina_o_espetaculo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_nos_terminamos_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_vos_terminais_o_jogo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_eles_terminam_o_evento_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_end/ex_eu_termino_a_reuniao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_tu_terminas_a_conversa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_ele_termina_o_espetaculo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_nos_terminamos_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_vos_terminais_o_jogo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_eles_terminam_o_evento_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_end/audio_vos_terminareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_end/audio_eles_elas_terminarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_end/ex_eu_terminarei_a_reuniao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_tu_terminaras_a_conversa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_ele_terminara_o_espetaculo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_nos_terminaremos_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_vos_terminareis_o_jogo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_eles_terminarao_o_evento_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_end/ex_eu_terminarei_a_reuniao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_tu_terminaras_a_conversa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_ele_terminara_o_espetaculo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_nos_terminaremos_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_vos_terminareis_o_jogo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_end/ex_eles_terminarao_o_evento_f.mp3"
+      ]
+    }
   }
 }

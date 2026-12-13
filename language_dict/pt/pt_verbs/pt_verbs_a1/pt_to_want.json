@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_want/audio_vos_quisestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_want/audio_eles_elas_quiseram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_want/ex_eu_quis_um_gelado_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_tu_quiseste_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_ele_quis_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_nos_quisemos_fazer_uma_pausa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_vos_quisestes_um_lanche_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_eles_quiseram_uma_bebida_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_want/ex_eu_quis_um_gelado_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_tu_quiseste_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_ele_quis_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_nos_quisemos_fazer_uma_pausa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_vos_quisestes_um_lanche_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_eles_quiseram_uma_bebida_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_want/audio_vos_quereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_want/audio_eles_elas_querem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_want/ex_eu_quero_um_gelado_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_tu_queres_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_ele_quer_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_nos_queremos_fazer_uma_pausa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_vos_quereis_um_lanche_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_eles_querem_uma_bebida_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_want/ex_eu_quero_um_gelado_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_tu_queres_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_ele_quer_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_nos_queremos_fazer_uma_pausa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_vos_quereis_um_lanche_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_eles_querem_uma_bebida_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_want/audio_vos_querereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_want/audio_eles_elas_quererao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_want/ex_eu_quererei_um_gelado_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_tu_quereras_um_livro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_ele_querera_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_nos_quereremos_fazer_uma_pausa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_vos_querereis_um_lanche_m.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_eles_quererao_uma_bebida_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_want/ex_eu_quererei_um_gelado_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_tu_quereras_um_livro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_ele_querera_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_nos_quereremos_fazer_uma_pausa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_vos_querereis_um_lanche_f.mp3",
+        "audio/pt/verbs/pt_audio_to_want/ex_eles_quererao_uma_bebida_f.mp3"
+      ]
+    }
   }
 }

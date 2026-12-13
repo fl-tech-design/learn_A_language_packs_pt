@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_open/audio_vos_abristes_f.mp3",
         "audio/pt/verbs/pt_audio_to_open/audio_eles_elas_abriram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_open/ex_eu_abri_a_porta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_tu_abriste_a_janela_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_ele_abriu_a_caixa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_nos_abrimos_a_encomenda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_vos_abristes_as_portas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_eles_abriram_as_janelas_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_open/ex_eu_abri_a_porta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_tu_abriste_a_janela_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_ele_abriu_a_caixa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_nos_abrimos_a_encomenda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_vos_abristes_as_portas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_eles_abriram_as_janelas_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_open/audio_vos_abris_f.mp3",
         "audio/pt/verbs/pt_audio_to_open/audio_eles_elas_abrem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_open/ex_eu_abro_a_porta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_tu_abres_a_janela_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_ele_abre_a_caixa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_nos_abrimos_a_encomenda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_vos_abris_as_portas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_eles_abrem_as_janelas_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_open/ex_eu_abro_a_porta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_tu_abres_a_janela_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_ele_abre_a_caixa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_nos_abrimos_a_encomenda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_vos_abris_as_portas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_eles_abrem_as_janelas_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_open/audio_vos_abrireis_f.mp3",
         "audio/pt/verbs/pt_audio_to_open/audio_eles_elas_abrirao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_open/ex_eu_abrirei_a_porta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_tu_abriras_a_janela_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_ele_abrira_a_caixa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_nos_abriremos_a_encomenda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_vos_abrireis_as_portas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_eles_abrirao_as_janelas_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_open/ex_eu_abrirei_a_porta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_tu_abriras_a_janela_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_ele_abrira_a_caixa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_nos_abriremos_a_encomenda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_vos_abrireis_as_portas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_open/ex_eles_abrirao_as_janelas_f.mp3"
+      ]
+    }
   }
 }

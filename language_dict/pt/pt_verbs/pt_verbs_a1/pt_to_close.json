@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_close/audio_vos_fechastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_close/audio_eles_elas_fecharam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_close/ex_eu_fechei_a_porta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_tu_fechaste_a_janela_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_ele_fechou_a_caixa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_nos_fechamos_a_encomenda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_vos_fechastes_as_portas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_eles_fecharam_as_janelas_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_close/ex_eu_fechei_a_porta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_tu_fechaste_a_janela_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_ele_fechou_a_caixa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_nos_fechamos_a_encomenda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_vos_fechastes_as_portas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_eles_fecharam_as_janelas_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_close/audio_vos_fechais_f.mp3",
         "audio/pt/verbs/pt_audio_to_close/audio_eles_elas_fecham_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_close/ex_eu_fecho_a_porta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_tu_fechas_a_janela_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_ele_fecha_a_caixa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_nos_fechamos_a_encomenda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_vos_fechais_as_portas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_eles_fecham_as_janelas_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_close/ex_eu_fecho_a_porta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_tu_fechas_a_janela_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_ele_fecha_a_caixa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_nos_fechamos_a_encomenda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_vos_fechais_as_portas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_eles_fecham_as_janelas_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_close/audio_vos_fechareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_close/audio_eles_elas_fecharao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_close/ex_eu_fecharei_a_porta_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_tu_fecharas_a_janela_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_ele_fechara_a_caixa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_nos_fecharemos_a_encomenda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_vos_fechareis_as_portas_m.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_eles_fecharao_as_janelas_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_close/ex_eu_fecharei_a_porta_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_tu_fecharas_a_janela_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_ele_fechara_a_caixa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_nos_fecharemos_a_encomenda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_vos_fechareis_as_portas_f.mp3",
+        "audio/pt/verbs/pt_audio_to_close/ex_eles_fecharao_as_janelas_f.mp3"
+      ]
+    }
   }
 }

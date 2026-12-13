@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_begin/audio_vos_comecastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_begin/audio_eles_elas_comecaram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_begin/ex_eu_comecei_o_projeto_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_tu_comecaste_a_reuniao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_ele_comecou_a_corrida_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_nos_comecamos_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_vos_comecastes_o_jogo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_eles_comecaram_o_concerto_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_begin/ex_eu_comecei_o_projeto_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_tu_comecaste_a_reuniao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_ele_comecou_a_corrida_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_nos_comecamos_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_vos_comecastes_o_jogo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_eles_comecaram_o_concerto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_begin/audio_vos_comecais_f.mp3",
         "audio/pt/verbs/pt_audio_to_begin/audio_eles_elas_comecam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_begin/ex_eu_comeco_o_projeto_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_tu_comecas_a_reuniao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_ele_comeca_a_corrida_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_nos_comecamos_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_vos_comecais_o_jogo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_eles_comecam_o_concerto_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_begin/ex_eu_comeco_o_projeto_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_tu_comecas_a_reuniao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_ele_comeca_a_corrida_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_nos_comecamos_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_vos_comecais_o_jogo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_eles_comecam_o_concerto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_begin/audio_vos_comecareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_begin/audio_eles_elas_comecarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_begin/ex_eu_comecarei_o_projeto_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_tu_comecaras_a_reuniao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_ele_comecara_a_corrida_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_nos_comecaremos_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_vos_comecareis_o_jogo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_eles_comecarao_o_concerto_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_begin/ex_eu_comecarei_o_projeto_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_tu_comecaras_a_reuniao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_ele_comecara_a_corrida_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_nos_comecaremos_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_vos_comecareis_o_jogo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_begin/ex_eles_comecarao_o_concerto_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_come/audio_vos_viestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_come/audio_eles_elas_vieram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_come/ex_eu_vim_para_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_tu_chegaste_tarde_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_ele_veio_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_nos_viemos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_vos_chegastes_cedo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_eles_vieram_a_reuniao_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_come/ex_eu_vim_para_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_tu_chegaste_tarde_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_ele_veio_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_nos_viemos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_vos_chegastes_cedo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_eles_vieram_a_reuniao_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_come/audio_vos_vindes_f.mp3",
         "audio/pt/verbs/pt_audio_to_come/audio_eles_elas_vem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_come/ex_eu_venho_para_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_tu_chegas_tarde_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_ele_vem_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_nos_vimos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_vos_chegais_cedo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_eles_vem_a_reuniao_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_come/ex_eu_venho_para_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_tu_chegas_tarde_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_ele_vem_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_nos_vimos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_vos_chegais_cedo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_eles_vem_a_reuniao_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_come/audio_vos_vireis_f.mp3",
         "audio/pt/verbs/pt_audio_to_come/audio_eles_elas_virao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_come/ex_eu_virei_para_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_tu_chegaras_tarde_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_ele_vira_a_festa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_nos_viremos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_vos_chegareis_cedo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_eles_virao_a_reuniao_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_come/ex_eu_virei_para_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_tu_chegaras_tarde_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_ele_vira_a_festa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_nos_viremos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_vos_chegareis_cedo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_come/ex_eles_virao_a_reuniao_f.mp3"
+      ]
+    }
   }
 }

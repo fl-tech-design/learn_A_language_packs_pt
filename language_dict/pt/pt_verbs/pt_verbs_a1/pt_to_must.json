@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_must/audio_vos_tivestes_de_f.mp3",
         "audio/pt/verbs/pt_audio_to_must/audio_eles_elas_tiveram_de_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_must/ex_eu_tive_de_trabalhar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_tu_tiveste_de_aprender_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_ele_teve_de_ir_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_nos_tivemos_de_esperar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_vos_tivestes_de_ajudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_eles_tiveram_de_ficar_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_must/ex_eu_tive_de_trabalhar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_tu_tiveste_de_aprender_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_ele_teve_de_ir_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_nos_tivemos_de_esperar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_vos_tivestes_de_ajudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_eles_tiveram_de_ficar_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_must/audio_vos_tendes_de_f.mp3",
         "audio/pt/verbs/pt_audio_to_must/audio_eles_elas_tem_de_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_must/ex_eu_tenho_de_trabalhar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_tu_tens_de_aprender_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_ele_tem_de_ir_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_nos_temos_de_esperar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_vos_tendes_de_ajudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_eles_tem_de_ficar_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_must/ex_eu_tenho_de_trabalhar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_tu_tens_de_aprender_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_ele_tem_de_ir_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_nos_temos_de_esperar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_vos_tendes_de_ajudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_eles_tem_de_ficar_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_must/audio_vos_tereis_de_f.mp3",
         "audio/pt/verbs/pt_audio_to_must/audio_eles_elas_terao_de_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_must/ex_eu_terei_de_trabalhar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_tu_teras_de_aprender_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_ele_tera_de_ir_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_nos_teremos_de_esperar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_vos_tereis_de_ajudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_eles_terao_de_ficar_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_must/ex_eu_terei_de_trabalhar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_tu_teras_de_aprender_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_ele_tera_de_ir_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_nos_teremos_de_esperar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_vos_tereis_de_ajudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_must/ex_eles_terao_de_ficar_f.mp3"
+      ]
+    }
   }
 }

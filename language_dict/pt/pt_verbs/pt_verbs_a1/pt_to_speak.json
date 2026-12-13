@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_speak/audio_vos_falastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_speak/audio_eles_elas_falaram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_speak/ex_eu_falei_alemao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_tu_falaste_ingles_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_ele_falou_frances_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_nos_falamos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_vos_falastes_espanhol_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_eles_falaram_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_speak/ex_eu_falei_alemao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_tu_falaste_ingles_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_ele_falou_frances_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_nos_falamos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_vos_falastes_espanhol_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_eles_falaram_italiano_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_speak/audio_vos_falais_f.mp3",
         "audio/pt/verbs/pt_audio_to_speak/audio_eles_elas_falam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_speak/ex_eu_falo_alemao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_tu_falas_ingles_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_ele_fala_frances_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_nos_falamos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_vos_falais_espanhol_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_eles_falam_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_speak/ex_eu_falo_alemao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_tu_falas_ingles_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_ele_fala_frances_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_nos_falamos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_vos_falais_espanhol_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_eles_falam_italiano_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_speak/audio_vos_falareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_speak/audio_eles_elas_falarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_speak/ex_eu_falarei_alemao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_tu_falaras_ingles_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_ele_falara_frances_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_nos_falaremos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_vos_falareis_espanhol_m.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_eles_falarao_italiano_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_speak/ex_eu_falarei_alemao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_tu_falaras_ingles_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_ele_falara_frances_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_nos_falaremos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_vos_falareis_espanhol_f.mp3",
+        "audio/pt/verbs/pt_audio_to_speak/ex_eles_falarao_italiano_f.mp3"
+      ]
+    }
   }
 }

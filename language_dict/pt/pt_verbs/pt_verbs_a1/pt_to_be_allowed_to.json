@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_be_allowed_to/audio_vos_pudestes_f.mp3",
         "audio/pt/verbs/pt_audio_to_be_allowed_to/audio_eles_elas_puderam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eu_pude_ir_embora_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_tu_pudeste_ficar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_ele_pode_brincar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_nos_pudemos_ir_embora_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_vos_pudestes_falar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eles_puderam_rir_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eu_pude_ir_embora_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_tu_pudeste_ficar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_ele_pode_brincar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_nos_pudemos_ir_embora_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_vos_pudestes_falar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eles_puderam_rir_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_be_allowed_to/audio_vos_podeis_f.mp3",
         "audio/pt/verbs/pt_audio_to_be_allowed_to/audio_eles_elas_podem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eu_posso_ir_embora_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_tu_podes_ficar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_ele_pode_brincar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_nos_podemos_ir_embora_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_vos_podeis_falar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eles_podem_rir_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eu_posso_ir_embora_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_tu_podes_ficar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_ele_pode_brincar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_nos_podemos_ir_embora_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_vos_podeis_falar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eles_podem_rir_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_be_allowed_to/audio_vos_podereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_be_allowed_to/audio_eles_elas_poderao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eu_poderei_ir_embora_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_tu_poderas_ficar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_ele_podera_brincar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_nos_poderemos_ir_embora_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_vos_podereis_falar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eles_poderao_rir_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eu_poderei_ir_embora_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_tu_poderas_ficar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_ele_podera_brincar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_nos_poderemos_ir_embora_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_vos_podereis_falar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_be_allowed_to/ex_eles_poderao_rir_f.mp3"
+      ]
+    }
   }
 }

@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_should/audio_vos_devieis_f.mp3",
         "audio/pt/verbs/pt_audio_to_should/audio_eles_elas_deviam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_should/ex_eu_devia_estudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_tu_devias_ajudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_ele_devia_ouvir_com_atencao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_nos_deviamos_esperar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_vos_devieis_perguntar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_eles_deviam_ficar_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_should/ex_eu_devia_estudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_tu_devias_ajudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_ele_devia_ouvir_com_atencao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_nos_deviamos_esperar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_vos_devieis_perguntar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_eles_deviam_ficar_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_should/audio_vos_deveis_f.mp3",
         "audio/pt/verbs/pt_audio_to_should/audio_eles_elas_devem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_should/ex_eu_devo_estudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_tu_deves_ajudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_ele_deve_ouvir_com_atencao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_nos_devemos_esperar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_vos_deveis_perguntar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_eles_devem_ficar_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_should/ex_eu_devo_estudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_tu_deves_ajudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_ele_deve_ouvir_com_atencao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_nos_devemos_esperar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_vos_deveis_perguntar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_eles_devem_ficar_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_should/audio_vos_devereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_should/audio_eles_elas_deverao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_should/ex_eu_deverei_estudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_tu_deveras_ajudar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_ele_devera_ouvir_com_atencao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_nos_deveremos_esperar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_vos_devereis_perguntar_m.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_eles_deverao_ficar_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_should/ex_eu_deverei_estudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_tu_deveras_ajudar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_ele_devera_ouvir_com_atencao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_nos_deveremos_esperar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_vos_devereis_perguntar_f.mp3",
+        "audio/pt/verbs/pt_audio_to_should/ex_eles_deverao_ficar_f.mp3"
+      ]
+    }
   }
 }

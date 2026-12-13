@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_see/audio_vos_vistes_f.mp3",
         "audio/pt/verbs/pt_audio_to_see/audio_eles_elas_viram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_see/ex_eu_vi_um_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_tu_viste_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_ele_viu_um_cao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_nos_vimos_uma_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_vos_vistes_uma_arvore_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_eles_viram_um_passaro_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_see/ex_eu_vi_um_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_tu_viste_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_ele_viu_um_cao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_nos_vimos_uma_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_vos_vistes_uma_arvore_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_eles_viram_um_passaro_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_see/audio_vos_vedes_f.mp3",
         "audio/pt/verbs/pt_audio_to_see/audio_eles_elas_veem_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_see/ex_eu_vejo_um_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_tu_ves_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_ele_ve_um_cao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_nos_vemos_uma_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_vos_vedes_uma_arvore_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_eles_veem_um_passaro_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_see/ex_eu_vejo_um_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_tu_ves_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_ele_ve_um_cao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_nos_vemos_uma_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_vos_vedes_uma_arvore_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_eles_veem_um_passaro_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_see/audio_vos_vereis_f.mp3",
         "audio/pt/verbs/pt_audio_to_see/audio_eles_elas_verao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_see/ex_eu_verei_um_filme_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_tu_veras_um_carro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_ele_vera_um_cao_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_nos_veremos_uma_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_vos_vereis_uma_arvore_m.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_eles_verao_um_passaro_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_see/ex_eu_verei_um_filme_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_tu_veras_um_carro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_ele_vera_um_cao_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_nos_veremos_uma_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_vos_vereis_uma_arvore_f.mp3",
+        "audio/pt/verbs/pt_audio_to_see/ex_eles_verao_um_passaro_f.mp3"
+      ]
+    }
   }
 }

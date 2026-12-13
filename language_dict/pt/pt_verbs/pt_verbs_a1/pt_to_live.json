@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_live/audio_vos_morastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_live/audio_eles_elas_moraram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_live/ex_eu_morei_em_berlim_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_tu_moraste_numa_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_ele_morou_num_apartamento_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_nos_moramos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_vos_morastes_na_cidade_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_eles_moraram_numa_aldeia_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_live/ex_eu_morei_em_berlim_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_tu_moraste_numa_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_ele_morou_num_apartamento_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_nos_moramos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_vos_morastes_na_cidade_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_eles_moraram_numa_aldeia_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_live/audio_vos_morais_f.mp3",
         "audio/pt/verbs/pt_audio_to_live/audio_eles_elas_moram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_live/ex_eu_moro_em_berlim_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_tu_moras_numa_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_ele_mora_num_apartamento_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_nos_moramos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_vos_morais_na_cidade_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_eles_moram_numa_aldeia_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_live/ex_eu_moro_em_berlim_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_tu_moras_numa_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_ele_mora_num_apartamento_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_nos_moramos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_vos_morais_na_cidade_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_eles_moram_numa_aldeia_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_live/audio_vos_morareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_live/audio_eles_elas_morarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_live/ex_eu_morarei_em_berlim_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_tu_moraras_numa_casa_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_ele_morara_num_apartamento_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_nos_moraremos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_vos_morareis_na_cidade_m.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_eles_morarao_numa_aldeia_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_live/ex_eu_morarei_em_berlim_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_tu_moraras_numa_casa_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_ele_morara_num_apartamento_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_nos_moraremos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_vos_morareis_na_cidade_f.mp3",
+        "audio/pt/verbs/pt_audio_to_live/ex_eles_morarao_numa_aldeia_f.mp3"
+      ]
+    }
   }
 }

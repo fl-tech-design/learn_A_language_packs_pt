@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_need/audio_vos_precisastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_need/audio_eles_elas_precisaram_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_need/ex_eu_precisei_de_ajuda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_tu_precisaste_de_tempo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_ele_precisou_de_dinheiro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_nos_precisamos_de_apoio_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_vos_precisastes_de_conselhos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_eles_precisaram_de_sossego_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_need/ex_eu_precisei_de_ajuda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_tu_precisaste_de_tempo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_ele_precisou_de_dinheiro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_nos_precisamos_de_apoio_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_vos_precisastes_de_conselhos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_eles_precisaram_de_sossego_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_need/audio_vos_precisais_f.mp3",
         "audio/pt/verbs/pt_audio_to_need/audio_eles_elas_precisam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_need/ex_eu_preciso_de_ajuda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_tu_precisas_de_tempo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_ele_precisa_de_dinheiro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_nos_precisamos_de_apoio_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_vos_precisais_de_conselhos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_eles_precisam_de_sossego_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_need/ex_eu_preciso_de_ajuda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_tu_precisas_de_tempo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_ele_precisa_de_dinheiro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_nos_precisamos_de_apoio_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_vos_precisais_de_conselhos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_eles_precisam_de_sossego_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_need/audio_vos_precisareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_need/audio_eles_elas_precisarao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_need/ex_eu_precisarei_de_ajuda_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_tu_precisaras_de_tempo_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_ele_precisara_de_dinheiro_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_nos_precisaremos_de_apoio_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_vos_precisareis_de_conselhos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_eles_precisarao_de_sossego_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_need/ex_eu_precisarei_de_ajuda_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_tu_precisaras_de_tempo_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_ele_precisara_de_dinheiro_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_nos_precisaremos_de_apoio_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_vos_precisareis_de_conselhos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_need/ex_eles_precisarao_de_sossego_f.mp3"
+      ]
+    }
   }
 }

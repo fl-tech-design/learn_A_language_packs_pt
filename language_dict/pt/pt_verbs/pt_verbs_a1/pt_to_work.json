@@ -58,7 +58,25 @@
         "audio/pt/verbs/pt_audio_to_work/audio_vos_trabalhastes_f.mp3",
         "audio/pt/verbs/pt_audio_to_work/audio_eles_elas_trabalharam_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_work/ex_eu_trabalhei_num_escritorio_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_tu_trabalhaste_muito_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_ele_trabalhou_numa_fabrica_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_nos_trabalhamos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_vos_trabalhastes_ate_tarde_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_eles_trabalharam_num_projeto_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_work/ex_eu_trabalhei_num_escritorio_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_tu_trabalhaste_muito_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_ele_trabalhou_numa_fabrica_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_nos_trabalhamos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_vos_trabalhastes_ate_tarde_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_eles_trabalharam_num_projeto_f.mp3"
+      ]
+    }
   },
   "present": {
     "translations": [
@@ -118,7 +136,25 @@
         "audio/pt/verbs/pt_audio_to_work/audio_vos_trabalhais_f.mp3",
         "audio/pt/verbs/pt_audio_to_work/audio_eles_elas_trabalham_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_work/ex_eu_trabalho_num_escritorio_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_tu_trabalhas_muito_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_ele_trabalha_numa_fabrica_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_nos_trabalhamos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_vos_trabalhais_ate_tarde_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_eles_trabalham_num_projeto_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_work/ex_eu_trabalho_num_escritorio_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_tu_trabalhas_muito_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_ele_trabalha_numa_fabrica_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_nos_trabalhamos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_vos_trabalhais_ate_tarde_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_eles_trabalham_num_projeto_f.mp3"
+      ]
+    }
   },
   "future": {
     "translations": [
@@ -178,6 +214,24 @@
         "audio/pt/verbs/pt_audio_to_work/audio_vos_trabalhareis_f.mp3",
         "audio/pt/verbs/pt_audio_to_work/audio_eles_elas_trabalharao_f.mp3"
       ]
-    ]
+    ],
+    "examples_audio": {
+      "male": [
+        "audio/pt/verbs/pt_audio_to_work/ex_eu_trabalharei_num_escritorio_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_tu_trabalharas_muito_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_ele_trabalhara_numa_fabrica_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_nos_trabalharemos_juntos_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_vos_trabalhareis_ate_tarde_m.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_eles_trabalharao_num_projeto_m.mp3"
+      ],
+      "female": [
+        "audio/pt/verbs/pt_audio_to_work/ex_eu_trabalharei_num_escritorio_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_tu_trabalharas_muito_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_ele_trabalhara_numa_fabrica_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_nos_trabalharemos_juntos_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_vos_trabalhareis_ate_tarde_f.mp3",
+        "audio/pt/verbs/pt_audio_to_work/ex_eles_trabalharao_num_projeto_f.mp3"
+      ]
+    }
   }
 }
