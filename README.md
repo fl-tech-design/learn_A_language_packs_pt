@@ -7,7 +7,8 @@ Course pack **sources** and build pipeline for the
 ## Layout
 
 ```
-language_dict/pt/…    dictionary JSONs per category and CEFR level
+language_dict/pt_<category>/…  dictionary JSONs per category and CEFR level
+                               (flat layout, Ticket #125)
 audio/pt/…            audio files referenced by the dictionary JSONs
 grammar/grammar_pt/…  grammar documents (only if present)
 tools/build_packs.dart
@@ -35,8 +36,8 @@ language packs together, never for a single language alone.
 ## Release (one release per course)
 
 ```bash
-gh release create a1-v1.5.0 --title "pt A1 v1.5.0" \
-  --notes "Course pack pt A1, version 1.5.0" \
+gh release create a1-v<version> --title "pt A1 v<version>" \
+  --notes "Course pack pt A1, version <version>" \
   build/dist/a1/pack_pt_a1.zip
 ```
 
