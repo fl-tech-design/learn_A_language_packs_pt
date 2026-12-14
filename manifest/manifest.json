@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "version": "1.7.2",
+  "version": "1.8.0",
   "packs": [
     {
       "id": "pt_a1",
       "lang": "pt",
       "level": "a1",
-      "version": "1.7.2",
-      "url": "https://github.com/fl-tech-design/learn_A_language_packs_pt/releases/download/a1-v1.7.2/pack_pt_a1.zip",
-      "size_bytes": 107435676,
-      "sha256": "1dc538ea91b97b71e58b434e9bbd356d8e8e59e8a39f30c4846bfbda2ca89aca",
-      "min_app_version": "1.27.0",
+      "version": "1.8.0",
+      "url": "https://github.com/fl-tech-design/learn_A_language_packs_pt/releases/download/a1-v1.8.0/pack_pt_a1.zip",
+      "size_bytes": 107457110,
+      "sha256": "cbf6f9b9302fdd3a7eddcee571c098a648ba2810ac1ff0cbc5a98b717519b768",
+      "min_app_version": "1.28.0",
       "contents": [
         "language_dict",
         "audio"
