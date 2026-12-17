@@ -1,0 +1,107 @@
+{
+    "pack": "satzmuster_pt_a1",
+    "language": "pt",
+    "level": "A1",
+    "type": "sentence_patterns",
+    "version": "1.0",
+    "groups": [
+        {
+            "id": "wunsch_besitz",
+            "title": "Desejos e posse",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "want_01",
+                    "pattern": "Quero {X}.",
+                    "example": "Quero um café.",
+                    "variations": [
+                        "Quero uma água.",
+                        "Quero um chá.",
+                        "Quero um sanduíche."
+                    ],
+                    "note": "Höflicher: 'Gostaria de ...'; unbestimmter Artikel: um/uma."
+                },
+                {
+                    "id": "have_01",
+                    "pattern": "Tenho {X}.",
+                    "example": "Tenho um cachorro.",
+                    "variations": [
+                        "Tenho um carro.",
+                        "Tenho uma pergunta.",
+                        "Tenho tempo."
+                    ],
+                    "note": "Bei 'tempo' steht kein Artikel."
+                }
+            ]
+        },
+        {
+            "id": "fragen",
+            "title": "Perguntas",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "where_01",
+                    "pattern": "Onde está {X}?",
+                    "example": "Onde está a estação?",
+                    "variations": [
+                        "Onde está o banheiro?",
+                        "Onde está o hotel?",
+                        "Onde está a farmácia?"
+                    ],
+                    "note": "BR: 'banheiro', PT: 'casa de banho'; Ortsangaben mit 'estar'."
+                },
+                {
+                    "id": "cost_01",
+                    "pattern": "Quanto custa {X}?",
+                    "example": "Quanto custa o pão?",
+                    "variations": [
+                        "Quanto custa um café?",
+                        "Quanto custa o bilhete?",
+                        "Quanto custa um quarto?"
+                    ],
+                    "note": "Singular 'custa', Plural 'custam'."
+                }
+            ]
+        },
+        {
+            "id": "person",
+            "title": "Origem, moradia e profissão",
+            "level": "A1",
+            "patterns": [
+                {
+                    "id": "from_01",
+                    "pattern": "Venho de {X}.",
+                    "example": "Venho da Alemanha.",
+                    "variations": [
+                        "Venho de Espanha.",
+                        "Venho da Turquia.",
+                        "Venho da Suíça."
+                    ],
+                    "note": "'vir de' + Herkunft; mit Artikel verschmilzt es zu 'da': da Alemanha, da Turquia."
+                },
+                {
+                    "id": "live_01",
+                    "pattern": "Moro em {X}.",
+                    "example": "Moro em Berlim.",
+                    "variations": [
+                        "Moro em Hamburgo.",
+                        "Moro numa cidade pequena.",
+                        "Moro numa aldeia."
+                    ],
+                    "note": "'morar em' (BR); in Portugal: 'viver em'."
+                },
+                {
+                    "id": "work_01",
+                    "pattern": "Trabalho como {X}.",
+                    "example": "Trabalho como professor.",
+                    "variations": [
+                        "Trabalho como médica.",
+                        "Trabalho como cozinheiro.",
+                        "Trabalho como vendedor."
+                    ],
+                    "note": "Nach 'como' steht der Beruf ohne Artikel."
+                }
+            ]
+        }
+    ]
+}
