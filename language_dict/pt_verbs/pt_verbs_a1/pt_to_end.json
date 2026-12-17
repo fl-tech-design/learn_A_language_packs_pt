@@ -2,6 +2,20 @@
   "infinitive": "terminar",
   "ipa": "teɾmiˈnaɾ",
   "conjugation_type": "regular",
+  "collocations": [
+    "terminar bem",
+    "terminar mal"
+  ],
+  "word_family": [
+    "o término",
+    "o final"
+  ],
+  "synonyms": [
+    "acabar"
+  ],
+  "antonyms": [
+    "começar"
+  ],
   "past": {
     "translations": [
       "eu terminei",

@@ -480,6 +480,10 @@
         "O apartamento é pequeno.",
         "Procuro um apartamento."
       ],
+      "collocations": [
+        "alugar um apartamento",
+        "morar num apartamento"
+      ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_apartamento_m.mp3",
         "female": "audio/pt/nouns/pt_noun_o_apartamento_f.mp3"
@@ -541,6 +545,10 @@
       "examples": [
         "Meu quarto é grande.",
         "O quarto tem uma janela."
+      ],
+      "collocations": [
+        "reservar um quarto",
+        "arrumar o quarto"
       ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_quarto_m.mp3",
@@ -1191,6 +1199,10 @@
         "O café está quente.",
         "Queria um café, por favor."
       ],
+      "collocations": [
+        "tomar café",
+        "fazer café"
+      ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_cafe_m.mp3",
         "female": "audio/pt/nouns/pt_noun_o_cafe_f.mp3"
@@ -1575,6 +1587,10 @@
         "Gosto do trabalho.",
         "Vou ao trabalho."
       ],
+      "collocations": [
+        "ir para o trabalho",
+        "procurar trabalho"
+      ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_trabalho_m.mp3",
         "female": "audio/pt/nouns/pt_noun_o_trabalho_f.mp3"
@@ -1668,6 +1684,10 @@
         "Tenho um compromisso às 10 horas.",
         "O compromisso é importante."
       ],
+      "collocations": [
+        "ter um compromisso",
+        "marcar um compromisso"
+      ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_compromisso_m.mp3",
         "female": "audio/pt/nouns/pt_noun_o_compromisso_f.mp3"
@@ -1698,6 +1718,10 @@
       "examples": [
         "Fazemos uma pausa.",
         "A pausa é às 12 horas."
+      ],
+      "collocations": [
+        "fazer uma pausa",
+        "ter uma pausa"
       ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_a_pausa_m.mp3",
@@ -1791,6 +1815,10 @@
       "examples": [
         "Escrevo um e-mail.",
         "Recebi um e-mail."
+      ],
+      "collocations": [
+        "escrever um e-mail",
+        "enviar um e-mail"
       ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_e_mail_m.mp3",
@@ -2041,6 +2069,10 @@
         "O esporte é saudável.",
         "Pratico esporte todos os dias."
       ],
+      "collocations": [
+        "fazer esporte",
+        "praticar esporte"
+      ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_esporte_m.mp3",
         "female": "audio/pt/nouns/pt_noun_o_esporte_f.mp3"
@@ -2067,6 +2099,10 @@
       "examples": [
         "O cinema é novo.",
         "Vamos ao cinema."
+      ],
+      "collocations": [
+        "ir ao cinema",
+        "ver um filme no cinema"
       ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_o_cinema_m.mp3",
@@ -2099,6 +2135,10 @@
       "examples": [
         "A música está alta.",
         "Gosto de ouvir música."
+      ],
+      "collocations": [
+        "ouvir música",
+        "tocar música"
       ],
       "audio": {
         "male": "audio/pt/nouns/pt_noun_a_musica_m.mp3",

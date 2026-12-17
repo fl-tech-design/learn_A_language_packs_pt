@@ -8,6 +8,9 @@
             "A casa é grande.",
             "O meu irmão é muito grande."
         ],
+        "synonyms": [
+            "enorme"
+        ],
         "opposite": "pequeno",
         "comparative": "mais grande",
         "superlative": "o mais grande",
@@ -34,6 +37,9 @@
         "examples": [
             "A criança é pequena.",
             "O apartamento é pequeno."
+        ],
+        "synonyms": [
+            "miúdo"
         ],
         "opposite": "grande",
         "comparative": "mais pequeno",
@@ -225,6 +231,9 @@
             "O caminho é estreito.",
             "A cama é estreita."
         ],
+        "synonyms": [
+            "apertado"
+        ],
         "opposite": "largo",
         "comparative": "mais estreito",
         "superlative": "o mais estreito",
@@ -415,6 +424,9 @@
             "A comida é boa.",
             "Estou bem."
         ],
+        "synonyms": [
+            "ótimo"
+        ],
         "opposite": "mau",
         "comparative": "melhor",
         "superlative": "o melhor",
@@ -442,6 +454,9 @@
             "O tempo é mau.",
             "O filme é mau."
         ],
+        "synonyms": [
+            "péssimo"
+        ],
         "opposite": "bom",
         "comparative": "pior",
         "superlative": "o pior",
@@ -468,6 +483,9 @@
         "examples": [
             "O pão é barato.",
             "Os sapatos são baratos."
+        ],
+        "synonyms": [
+            "econômico"
         ],
         "opposite": "caro",
         "comparative": "mais barato",
@@ -523,6 +541,9 @@
             "A tarefa é fácil.",
             "Isso é muito fácil."
         ],
+        "synonyms": [
+            "simples"
+        ],
         "opposite": "difícil",
         "comparative": "mais fácil",
         "superlative": "o mais fácil",
@@ -549,6 +570,9 @@
         "examples": [
             "A pergunta é difícil.",
             "O alemão não é difícil."
+        ],
+        "synonyms": [
+            "complicado"
         ],
         "opposite": "fácil",
         "comparative": "mais difícil",
@@ -604,6 +628,9 @@
             "A resposta é correta.",
             "Isso é correto."
         ],
+        "synonyms": [
+            "certo"
+        ],
         "opposite": "errado",
         "audio": {
             "male": "audio/pt/adjectives/pt_audio_correto_m.mp3",
@@ -653,6 +680,9 @@
         "examples": [
             "A flor é bonita.",
             "O tempo é bonito."
+        ],
+        "synonyms": [
+            "lindo"
         ],
         "opposite": "feio",
         "comparative": "mais bonito",
@@ -707,6 +737,9 @@
         "examples": [
             "O livro é interessante.",
             "O filme é interessante."
+        ],
+        "synonyms": [
+            "cativante"
         ],
         "opposite": "aborrecido",
         "comparative": "mais interessante",
@@ -763,6 +796,9 @@
             "A cadeira é confortável.",
             "Os sapatos são confortáveis."
         ],
+        "synonyms": [
+            "agradável"
+        ],
         "opposite": "desconfortável",
         "comparative": "mais confortável",
         "superlative": "o mais confortável",
@@ -789,6 +825,9 @@
         "examples": [
             "O saco é prático.",
             "Isso é muito prático."
+        ],
+        "synonyms": [
+            "útil"
         ],
         "opposite": "pouco prático",
         "comparative": "mais prático",
@@ -922,6 +961,9 @@
         "examples": [
             "O carro está partido.",
             "O meu telemóvel está partido."
+        ],
+        "synonyms": [
+            "quebrado"
         ],
         "opposite": "inteiro",
         "note": "Brasilien meist 'quebrado'",
@@ -1726,6 +1768,9 @@
             "A mulher é amigável.",
             "O vendedor é amigável."
         ],
+        "synonyms": [
+            "simpático"
+        ],
         "opposite": "hostil",
         "comparative": "mais amigável",
         "superlative": "o mais amigável",
@@ -1753,6 +1798,9 @@
             "O vizinho é simpático.",
             "Isso é muito simpático da tua parte."
         ],
+        "synonyms": [
+            "amigável"
+        ],
         "opposite": "antipático",
         "comparative": "mais simpático",
         "superlative": "o mais simpático",
@@ -1779,6 +1827,9 @@
         "examples": [
             "O filme é engraçado.",
             "Ele é muito engraçado."
+        ],
+        "synonyms": [
+            "divertido"
         ],
         "opposite": "triste",
         "comparative": "mais engraçado",
@@ -1833,6 +1884,9 @@
         "examples": [
             "Estou feliz.",
             "As crianças estão felizes."
+        ],
+        "synonyms": [
+            "contente"
         ],
         "opposite": "triste",
         "comparative": "mais feliz",
@@ -1915,6 +1969,9 @@
         "examples": [
             "A comida está deliciosa.",
             "O bolo está delicioso."
+        ],
+        "synonyms": [
+            "gostoso"
         ],
         "comparative": "mais delicioso",
         "superlative": "o mais delicioso",

@@ -2,6 +2,17 @@
   "infinitive": "fechar",
   "ipa": "feˈʃaɾ",
   "conjugation_type": "regular",
+  "collocations": [
+    "fechar a porta",
+    "fechar a janela"
+  ],
+  "word_family": [
+    "fechado",
+    "o fechamento"
+  ],
+  "antonyms": [
+    "abrir"
+  ],
   "past": {
     "translations": [
       "eu fechei",

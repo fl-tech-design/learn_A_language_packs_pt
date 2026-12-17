@@ -2,6 +2,16 @@
   "infinitive": "ir",
   "ipa": "iɾ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "ir para casa",
+    "ir às compras"
+  ],
+  "synonyms": [
+    "sair"
+  ],
+  "antonyms": [
+    "vir"
+  ],
   "past": {
     "translations": [
       "eu fui",

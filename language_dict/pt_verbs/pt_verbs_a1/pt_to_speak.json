@@ -2,6 +2,17 @@
   "infinitive": "falar",
   "ipa": "faˈlaɾ",
   "conjugation_type": "regular",
+  "collocations": [
+    "falar inglês",
+    "falar ao telefone"
+  ],
+  "word_family": [
+    "a fala",
+    "o falante"
+  ],
+  "synonyms": [
+    "conversar"
+  ],
   "past": {
     "translations": [
       "eu falei",

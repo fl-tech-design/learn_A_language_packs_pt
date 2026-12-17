@@ -2,6 +2,16 @@
   "infinitive": "vir",
   "ipa": "viɾ",
   "conjugation_type": "irregular",
+  "collocations": [
+    "vir para casa",
+    "vir tarde"
+  ],
+  "synonyms": [
+    "chegar"
+  ],
+  "antonyms": [
+    "ir"
+  ],
   "past": {
     "translations": [
       "eu vim",
