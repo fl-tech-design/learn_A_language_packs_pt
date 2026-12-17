@@ -7,7 +7,9 @@
       "id": "people_01",
       "group": "people",
       "word": "o homem",
+      "gender": "m",
       "plural": "os homens",
+      "plural_type": "regular",
       "ipa": "ˈomẽj̃",
       "examples": [
         "O homem é alto.",
@@ -36,7 +38,9 @@
       "id": "people_02",
       "group": "people",
       "word": "a mulher",
+      "gender": "f",
       "plural": "as mulheres",
+      "plural_type": "regular",
       "ipa": "muˈʎɛɾ",
       "examples": [
         "A mulher é professora.",
@@ -65,7 +69,9 @@
       "id": "people_03",
       "group": "people",
       "word": "a criança",
+      "gender": "f",
       "plural": "as crianças",
+      "plural_type": "regular",
       "ipa": "kɾiˈɐ̃sɐ",
       "examples": [
         "A criança brinca no jardim.",
@@ -94,7 +100,9 @@
       "id": "people_04",
       "group": "people",
       "word": "a família",
+      "gender": "f",
       "plural": "as famílias",
+      "plural_type": "regular",
       "ipa": "faˈmiliɐ",
       "examples": [
         "Minha família é grande.",
@@ -123,7 +131,9 @@
       "id": "people_05",
       "group": "people",
       "word": "o amigo",
+      "gender": "m",
       "plural": "os amigos",
+      "plural_type": "regular",
       "ipa": "aˈmiɡu",
       "examples": [
         "Este é meu amigo.",
@@ -152,7 +162,9 @@
       "id": "people_06",
       "group": "people",
       "word": "a amiga",
+      "gender": "f",
       "plural": "as amigas",
+      "plural_type": "regular",
       "ipa": "aˈmiɡɐ",
       "examples": [
         "Minha amiga se chama Anna.",
@@ -181,7 +193,9 @@
       "id": "people_07",
       "group": "people",
       "word": "o pai",
+      "gender": "m",
       "plural": "os pais",
+      "plural_type": "regular",
       "ipa": "paj",
       "examples": [
         "Meu pai trabalha muito.",
@@ -210,7 +224,9 @@
       "id": "people_08",
       "group": "people",
       "word": "a mãe",
+      "gender": "f",
       "plural": "as mães",
+      "plural_type": "regular",
       "ipa": "mɐ̃j̃",
       "examples": [
         "Minha mãe é médica.",
@@ -239,7 +255,9 @@
       "id": "people_09",
       "group": "people",
       "word": "o irmão",
+      "gender": "m",
       "plural": "os irmãos",
+      "plural_type": "regular",
       "ipa": "iɾˈmɐ̃w̃",
       "examples": [
         "Meu irmão tem dez anos.",
@@ -268,7 +286,9 @@
       "id": "people_10",
       "group": "people",
       "word": "a irmã",
+      "gender": "f",
       "plural": "as irmãs",
+      "plural_type": "regular",
       "ipa": "iɾˈmɐ̃",
       "examples": [
         "Minha irmã mora em Hamburgo.",
@@ -297,7 +317,9 @@
       "id": "people_11",
       "group": "people",
       "word": "o filho",
+      "gender": "m",
       "plural": "os filhos",
+      "plural_type": "regular",
       "ipa": "ˈfiʎu",
       "examples": [
         "O filho joga futebol.",
@@ -326,7 +348,9 @@
       "id": "people_12",
       "group": "people",
       "word": "a filha",
+      "gender": "f",
       "plural": "as filhas",
+      "plural_type": "regular",
       "ipa": "ˈfiʎɐ",
       "examples": [
         "Minha filha vai à escola.",
@@ -355,7 +379,9 @@
       "id": "people_13",
       "group": "people",
       "word": "o menino",
+      "gender": "m",
       "plural": "os meninos",
+      "plural_type": "regular",
       "ipa": "meˈninu",
       "examples": [
         "O menino é muito simpático.",
@@ -384,7 +410,9 @@
       "id": "people_14",
       "group": "people",
       "word": "a menina",
+      "gender": "f",
       "plural": "as meninas",
+      "plural_type": "regular",
       "ipa": "meˈninɐ",
       "examples": [
         "A menina canta bem.",
@@ -413,7 +441,9 @@
       "id": "people_15",
       "group": "people",
       "word": "o vizinho",
+      "gender": "m",
       "plural": "os vizinhos",
+      "plural_type": "regular",
       "ipa": "viˈziɲu",
       "examples": [
         "Meu vizinho é simpático.",
@@ -442,7 +472,9 @@
       "id": "home_01",
       "group": "home",
       "word": "o apartamento",
+      "gender": "m",
       "plural": "os apartamentos",
+      "plural_type": "regular",
       "ipa": "apaɾtaˈmẽtu",
       "examples": [
         "O apartamento é pequeno.",
@@ -471,7 +503,9 @@
       "id": "home_02",
       "group": "home",
       "word": "a casa",
+      "gender": "f",
       "plural": "as casas",
+      "plural_type": "regular",
       "ipa": "ˈkazɐ",
       "examples": [
         "A casa é velha.",
@@ -500,7 +534,9 @@
       "id": "home_03",
       "group": "home",
       "word": "o quarto",
+      "gender": "m",
       "plural": "os quartos",
+      "plural_type": "regular",
       "ipa": "ˈkwaɾtu",
       "examples": [
         "Meu quarto é grande.",
@@ -529,7 +565,9 @@
       "id": "home_04",
       "group": "home",
       "word": "a cozinha",
+      "gender": "f",
       "plural": "as cozinhas",
+      "plural_type": "regular",
       "ipa": "koˈziɲɐ",
       "examples": [
         "A cozinha é moderna.",
@@ -558,7 +596,9 @@
       "id": "home_05",
       "group": "home",
       "word": "o banheiro",
+      "gender": "m",
       "plural": "os banheiros",
+      "plural_type": "regular",
       "ipa": "bɐˈɲejɾu",
       "examples": [
         "O banheiro está limpo.",
@@ -587,7 +627,9 @@
       "id": "home_06",
       "group": "home",
       "word": "o quarto de dormir",
+      "gender": "m",
       "plural": "os quartos de dormir",
+      "plural_type": "regular",
       "ipa": "ˈkwaɾtu dʒi doɾˈmiɾ",
       "examples": [
         "O quarto de dormir é lá em cima.",
@@ -616,7 +658,9 @@
       "id": "home_07",
       "group": "home",
       "word": "a sala de estar",
+      "gender": "f",
       "plural": "as salas de estar",
+      "plural_type": "regular",
       "ipa": "ˈsalɐ dʒi esˈtaɾ",
       "examples": [
         "Na sala de estar há um sofá.",
@@ -645,7 +689,9 @@
       "id": "home_08",
       "group": "home",
       "word": "a mesa",
+      "gender": "f",
       "plural": "as mesas",
+      "plural_type": "regular",
       "ipa": "ˈmezɐ",
       "examples": [
         "A mesa é grande.",
@@ -674,7 +720,9 @@
       "id": "home_09",
       "group": "home",
       "word": "a cadeira",
+      "gender": "f",
       "plural": "as cadeiras",
+      "plural_type": "regular",
       "ipa": "kaˈdejɾɐ",
       "examples": [
         "A cadeira é confortável.",
@@ -703,7 +751,9 @@
       "id": "home_10",
       "group": "home",
       "word": "a cama",
+      "gender": "f",
       "plural": "as camas",
+      "plural_type": "regular",
       "ipa": "ˈkɐmɐ",
       "examples": [
         "A cama é macia.",
@@ -732,7 +782,9 @@
       "id": "home_11",
       "group": "home",
       "word": "o armário",
+      "gender": "m",
       "plural": "os armários",
+      "plural_type": "regular",
       "ipa": "aɾˈmaɾju",
       "examples": [
         "O armário é novo.",
@@ -761,7 +813,9 @@
       "id": "home_12",
       "group": "home",
       "word": "o sofá",
+      "gender": "m",
       "plural": "os sofás",
+      "plural_type": "regular",
       "ipa": "soˈfa",
       "examples": [
         "O sofá é cinza.",
@@ -790,7 +844,9 @@
       "id": "home_13",
       "group": "home",
       "word": "a lâmpada",
+      "gender": "f",
       "plural": "as lâmpadas",
+      "plural_type": "regular",
       "ipa": "ˈlɐ̃padɐ",
       "examples": [
         "A lâmpada está quebrada.",
@@ -819,7 +875,9 @@
       "id": "home_14",
       "group": "home",
       "word": "a porta",
+      "gender": "f",
       "plural": "as portas",
+      "plural_type": "regular",
       "ipa": "ˈpɔɾtɐ",
       "examples": [
         "A porta está aberta.",
@@ -848,7 +906,9 @@
       "id": "home_15",
       "group": "home",
       "word": "a janela",
+      "gender": "f",
       "plural": "as janelas",
+      "plural_type": "regular",
       "ipa": "ʒaˈnɛlɐ",
       "examples": [
         "A janela é grande.",
@@ -877,7 +937,9 @@
       "id": "home_16",
       "group": "home",
       "word": "a varanda",
+      "gender": "f",
       "plural": "as varandas",
+      "plural_type": "regular",
       "ipa": "vaˈɾɐ̃dɐ",
       "examples": [
         "Temos uma varanda.",
@@ -906,7 +968,9 @@
       "id": "home_17",
       "group": "home",
       "word": "o jardim",
+      "gender": "m",
       "plural": "os jardins",
+      "plural_type": "regular",
       "ipa": "ʒaɾˈdʒĩ",
       "examples": [
         "O jardim é bonito.",
@@ -935,7 +999,9 @@
       "id": "home_18",
       "group": "home",
       "word": "o aluguel",
+      "gender": "m",
       "plural": "os aluguéis",
+      "plural_type": "irregular",
       "ipa": "aluˈɡɛw",
       "examples": [
         "O aluguel é caro.",
@@ -964,7 +1030,9 @@
       "id": "food_01",
       "group": "food",
       "word": "o pão",
+      "gender": "m",
       "plural": "os pães",
+      "plural_type": "irregular",
       "ipa": "pɐ̃w̃",
       "examples": [
         "O pão está fresco.",
@@ -993,7 +1061,9 @@
       "id": "food_02",
       "group": "food",
       "word": "o queijo",
+      "gender": "m",
       "plural": "os queijos",
+      "plural_type": "regular",
       "ipa": "ˈkejʒu",
       "examples": [
         "O queijo é bom.",
@@ -1022,7 +1092,9 @@
       "id": "food_03",
       "group": "food",
       "word": "a maçã",
+      "gender": "f",
       "plural": "as maçãs",
+      "plural_type": "regular",
       "ipa": "maˈsɐ̃",
       "examples": [
         "A maçã é vermelha.",
@@ -1051,7 +1123,9 @@
       "id": "food_04",
       "group": "food",
       "word": "a banana",
+      "gender": "f",
       "plural": "as bananas",
+      "plural_type": "regular",
       "ipa": "baˈnɐnɐ",
       "examples": [
         "A banana é amarela.",
@@ -1080,7 +1154,9 @@
       "id": "food_05",
       "group": "food",
       "word": "a água",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈaɡwɐ",
       "note": "usually singular",
       "examples": [
@@ -1106,7 +1182,9 @@
       "id": "food_06",
       "group": "food",
       "word": "o café",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "kaˈfɛ",
       "note": "usually singular",
       "examples": [
@@ -1132,7 +1210,9 @@
       "id": "food_07",
       "group": "food",
       "word": "o chá",
+      "gender": "m",
       "plural": "os chás",
+      "plural_type": "regular",
       "ipa": "ʃa",
       "examples": [
         "O chá é bom.",
@@ -1161,7 +1241,9 @@
       "id": "food_08",
       "group": "food",
       "word": "o leite",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈlejtʃi",
       "note": "usually no plural",
       "examples": [
@@ -1187,7 +1269,9 @@
       "id": "food_09",
       "group": "food",
       "word": "o ovo",
+      "gender": "m",
       "plural": "os ovos",
+      "plural_type": "regular",
       "ipa": "ˈovu",
       "examples": [
         "O ovo está cozido.",
@@ -1216,7 +1300,9 @@
       "id": "food_10",
       "group": "food",
       "word": "o peixe",
+      "gender": "m",
       "plural": "os peixes",
+      "plural_type": "regular",
       "ipa": "ˈpejʃi",
       "examples": [
         "O peixe está delicioso.",
@@ -1245,7 +1331,9 @@
       "id": "food_11",
       "group": "food",
       "word": "a carne",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈkaɾni",
       "note": "usually singular",
       "examples": [
@@ -1271,7 +1359,9 @@
       "id": "food_12",
       "group": "food",
       "word": "a salada",
+      "gender": "f",
       "plural": "as saladas",
+      "plural_type": "regular",
       "ipa": "saˈladɐ",
       "examples": [
         "A salada está fresca.",
@@ -1300,7 +1390,9 @@
       "id": "food_13",
       "group": "food",
       "word": "a sopa",
+      "gender": "f",
       "plural": "as sopas",
+      "plural_type": "regular",
       "ipa": "ˈsopɐ",
       "examples": [
         "A sopa está quente.",
@@ -1329,7 +1421,9 @@
       "id": "food_14",
       "group": "food",
       "word": "o bolo",
+      "gender": "m",
       "plural": "os bolos",
+      "plural_type": "regular",
       "ipa": "ˈbolu",
       "examples": [
         "O bolo é doce.",
@@ -1358,7 +1452,9 @@
       "id": "food_15",
       "group": "food",
       "word": "o sorvete",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "soɾˈvɛtʃi",
       "note": "usually singular",
       "examples": [
@@ -1384,7 +1480,9 @@
       "id": "food_16",
       "group": "food",
       "word": "a fruta",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈfɾutɐ",
       "note": "usually singular",
       "examples": [
@@ -1410,7 +1508,9 @@
       "id": "food_17",
       "group": "food",
       "word": "os legumes",
+      "gender": "pl",
       "plural": null,
+      "plural_type": "none",
       "ipa": "leˈɡumis",
       "note": "usually plural",
       "examples": [
@@ -1436,7 +1536,9 @@
       "id": "food_18",
       "group": "food",
       "word": "o suco",
+      "gender": "m",
       "plural": "os sucos",
+      "plural_type": "regular",
       "ipa": "ˈsuku",
       "examples": [
         "O suco é doce.",
@@ -1465,7 +1567,9 @@
       "id": "work_01",
       "group": "work",
       "word": "o trabalho",
+      "gender": "m",
       "plural": "os trabalhos",
+      "plural_type": "regular",
       "ipa": "tɾaˈbaʎu",
       "examples": [
         "Gosto do trabalho.",
@@ -1494,7 +1598,9 @@
       "id": "work_02",
       "group": "work",
       "word": "a profissão",
+      "gender": "f",
       "plural": "as profissões",
+      "plural_type": "irregular",
       "ipa": "pɾofiˈsɐ̃w̃",
       "examples": [
         "Qual é a sua profissão?",
@@ -1523,7 +1629,9 @@
       "id": "work_03",
       "group": "work",
       "word": "o escritório",
+      "gender": "m",
       "plural": "os escritórios",
+      "plural_type": "regular",
       "ipa": "eskɾiˈtɔɾju",
       "examples": [
         "O escritório é no terceiro andar.",
@@ -1552,7 +1660,9 @@
       "id": "work_04",
       "group": "work",
       "word": "o compromisso",
+      "gender": "m",
       "plural": "os compromissos",
+      "plural_type": "regular",
       "ipa": "kõmpɾoˈmisu",
       "examples": [
         "Tenho um compromisso às 10 horas.",
@@ -1581,7 +1691,9 @@
       "id": "work_05",
       "group": "work",
       "word": "a pausa",
+      "gender": "f",
       "plural": "as pausas",
+      "plural_type": "regular",
       "ipa": "ˈpawzɐ",
       "examples": [
         "Fazemos uma pausa.",
@@ -1610,7 +1722,9 @@
       "id": "work_06",
       "group": "work",
       "word": "o computador",
+      "gender": "m",
       "plural": "os computadores",
+      "plural_type": "regular",
       "ipa": "kõmpjutaˈdoɾ",
       "examples": [
         "O computador é novo.",
@@ -1639,7 +1753,9 @@
       "id": "work_07",
       "group": "work",
       "word": "o telefone",
+      "gender": "m",
       "plural": "os telefones",
+      "plural_type": "regular",
       "ipa": "teleˈfoni",
       "examples": [
         "O telefone está tocando.",
@@ -1668,7 +1784,9 @@
       "id": "work_08",
       "group": "work",
       "word": "o e-mail",
+      "gender": "m",
       "plural": "os e-mails",
+      "plural_type": "regular",
       "ipa": "iˈmeju",
       "examples": [
         "Escrevo um e-mail.",
@@ -1697,7 +1815,9 @@
       "id": "work_09",
       "group": "work",
       "word": "o dia",
+      "gender": "m",
       "plural": "os dias",
+      "plural_type": "regular",
       "ipa": "ˈdʒiɐ",
       "examples": [
         "O dia está bonito.",
@@ -1726,7 +1846,9 @@
       "id": "work_10",
       "group": "work",
       "word": "a semana",
+      "gender": "f",
       "plural": "as semanas",
+      "plural_type": "regular",
       "ipa": "seˈmɐnɐ",
       "examples": [
         "A semana é longa.",
@@ -1755,7 +1877,9 @@
       "id": "work_11",
       "group": "work",
       "word": "o mês",
+      "gender": "m",
       "plural": "os meses",
+      "plural_type": "regular",
       "ipa": "mes",
       "examples": [
         "O mês está quase acabando.",
@@ -1784,7 +1908,9 @@
       "id": "work_12",
       "group": "work",
       "word": "o ano",
+      "gender": "m",
       "plural": "os anos",
+      "plural_type": "regular",
       "ipa": "ˈɐnu",
       "examples": [
         "O ano tem doze meses.",
@@ -1813,7 +1939,9 @@
       "id": "work_13",
       "group": "work",
       "word": "o relógio",
+      "gender": "m",
       "plural": "os relógios",
+      "plural_type": "regular",
       "ipa": "ʁeˈlɔʒju",
       "examples": [
         "O relógio está quebrado.",
@@ -1842,7 +1970,9 @@
       "id": "work_14",
       "group": "work",
       "word": "a manhã",
+      "gender": "f",
       "plural": "as manhãs",
+      "plural_type": "regular",
       "ipa": "mɐˈɲɐ̃",
       "examples": [
         "A manhã é tranquila.",
@@ -1871,7 +2001,9 @@
       "id": "work_15",
       "group": "work",
       "word": "a noite",
+      "gender": "f",
       "plural": "as noites",
+      "plural_type": "regular",
       "ipa": "ˈnojtʃi",
       "examples": [
         "A noite é bonita.",
@@ -1900,7 +2032,9 @@
       "id": "leisure_01",
       "group": "leisure",
       "word": "o esporte",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "esˈpɔɾtʃi",
       "note": "usually singular",
       "examples": [
@@ -1926,7 +2060,9 @@
       "id": "leisure_02",
       "group": "leisure",
       "word": "o cinema",
+      "gender": "m",
       "plural": "os cinemas",
+      "plural_type": "regular",
       "ipa": "siˈnemɐ",
       "examples": [
         "O cinema é novo.",
@@ -1955,7 +2091,9 @@
       "id": "leisure_03",
       "group": "leisure",
       "word": "a música",
+      "gender": "f",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈmuzikɐ",
       "note": "usually singular",
       "examples": [
@@ -1981,7 +2119,9 @@
       "id": "leisure_04",
       "group": "leisure",
       "word": "o parque",
+      "gender": "m",
       "plural": "os parques",
+      "plural_type": "regular",
       "ipa": "ˈpaɾki",
       "examples": [
         "O parque é grande.",
@@ -2010,7 +2150,9 @@
       "id": "leisure_05",
       "group": "leisure",
       "word": "o tempo",
+      "gender": "m",
       "plural": null,
+      "plural_type": "none",
       "ipa": "ˈtẽpu",
       "note": "usually singular",
       "examples": [
@@ -2036,7 +2178,9 @@
       "id": "leisure_06",
       "group": "leisure",
       "word": "o livro",
+      "gender": "m",
       "plural": "os livros",
+      "plural_type": "regular",
       "ipa": "ˈlivɾu",
       "examples": [
         "O livro é interessante.",
@@ -2065,7 +2209,9 @@
       "id": "leisure_07",
       "group": "leisure",
       "word": "o filme",
+      "gender": "m",
       "plural": "os filmes",
+      "plural_type": "regular",
       "ipa": "ˈfilmi",
       "examples": [
         "O filme é bom.",
@@ -2094,7 +2240,9 @@
       "id": "leisure_08",
       "group": "leisure",
       "word": "o jogo",
+      "gender": "m",
       "plural": "os jogos",
+      "plural_type": "regular",
       "ipa": "ˈʒoɡu",
       "examples": [
         "O jogo é divertido.",
@@ -2123,7 +2271,9 @@
       "id": "leisure_09",
       "group": "leisure",
       "word": "a bola",
+      "gender": "f",
       "plural": "as bolas",
+      "plural_type": "regular",
       "ipa": "ˈbɔlɐ",
       "examples": [
         "A bola é redonda.",
@@ -2152,7 +2302,9 @@
       "id": "leisure_10",
       "group": "leisure",
       "word": "a bicicleta",
+      "gender": "f",
       "plural": "as bicicletas",
+      "plural_type": "regular",
       "ipa": "bisiˈklɛtɐ",
       "examples": [
         "A bicicleta é nova.",
@@ -2181,7 +2333,9 @@
       "id": "leisure_11",
       "group": "leisure",
       "word": "o lago",
+      "gender": "m",
       "plural": "os lagos",
+      "plural_type": "regular",
       "ipa": "ˈlaɡu",
       "examples": [
         "O lago é profundo.",
@@ -2210,7 +2364,9 @@
       "id": "leisure_12",
       "group": "leisure",
       "word": "a montanha",
+      "gender": "f",
       "plural": "as montanhas",
+      "plural_type": "regular",
       "ipa": "mõˈtɐɲɐ",
       "examples": [
         "A montanha é alta.",
@@ -2239,7 +2395,9 @@
       "id": "leisure_13",
       "group": "leisure",
       "word": "a cidade",
+      "gender": "f",
       "plural": "as cidades",
+      "plural_type": "regular",
       "ipa": "siˈdadʒi",
       "examples": [
         "A cidade é grande.",
@@ -2268,7 +2426,9 @@
       "id": "leisure_14",
       "group": "leisure",
       "word": "o país",
+      "gender": "m",
       "plural": "os países",
+      "plural_type": "regular",
       "ipa": "paˈis",
       "examples": [
         "O país é bonito.",
@@ -2297,7 +2457,9 @@
       "id": "leisure_15",
       "group": "leisure",
       "word": "a rua",
+      "gender": "f",
       "plural": "as ruas",
+      "plural_type": "regular",
       "ipa": "ˈʁuɐ",
       "examples": [
         "A rua é longa.",
