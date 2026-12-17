@@ -1,6 +1,11 @@
 {
   "infinitive": "fazer",
   "ipa": "faˈzeɾ",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

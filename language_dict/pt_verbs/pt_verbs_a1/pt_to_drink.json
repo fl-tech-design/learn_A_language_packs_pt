@@ -1,6 +1,11 @@
 {
   "infinitive": "beber",
   "ipa": "beˈbeɾ",
+  "tags": {
+    "topic": "food",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

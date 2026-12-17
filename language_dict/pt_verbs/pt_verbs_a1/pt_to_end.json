@@ -1,6 +1,11 @@
 {
   "infinitive": "terminar",
   "ipa": "teɾmiˈnaɾ",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "terminar bem",

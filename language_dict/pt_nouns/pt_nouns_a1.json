@@ -11,6 +11,11 @@
       "plural": "os homens",
       "plural_type": "regular",
       "ipa": "ˈomẽj̃",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O homem é alto.",
         "Conheço o homem."
@@ -42,6 +47,11 @@
       "plural": "as mulheres",
       "plural_type": "regular",
       "ipa": "muˈʎɛɾ",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A mulher é professora.",
         "A mulher mora aqui."
@@ -73,6 +83,11 @@
       "plural": "as crianças",
       "plural_type": "regular",
       "ipa": "kɾiˈɐ̃sɐ",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A criança brinca no jardim.",
         "Vejo uma criança."
@@ -104,6 +119,11 @@
       "plural": "as famílias",
       "plural_type": "regular",
       "ipa": "faˈmiliɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Minha família é grande.",
         "A família mora em Berlim."
@@ -135,6 +155,11 @@
       "plural": "os amigos",
       "plural_type": "regular",
       "ipa": "aˈmiɡu",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Este é meu amigo.",
         "Meu amigo vem da Espanha."
@@ -166,6 +191,11 @@
       "plural": "as amigas",
       "plural_type": "regular",
       "ipa": "aˈmiɡɐ",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Minha amiga se chama Anna.",
         "Encontro minha amiga."
@@ -197,6 +227,11 @@
       "plural": "os pais",
       "plural_type": "regular",
       "ipa": "paj",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meu pai trabalha muito.",
         "O pai cozinha hoje."
@@ -228,6 +263,11 @@
       "plural": "as mães",
       "plural_type": "regular",
       "ipa": "mɐ̃j̃",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Minha mãe é médica.",
         "A mãe lê um livro."
@@ -259,6 +299,11 @@
       "plural": "os irmãos",
       "plural_type": "regular",
       "ipa": "iɾˈmɐ̃w̃",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meu irmão tem dez anos.",
         "Tenho um irmão."
@@ -290,6 +335,11 @@
       "plural": "as irmãs",
       "plural_type": "regular",
       "ipa": "iɾˈmɐ̃",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Minha irmã mora em Hamburgo.",
         "Amo minha irmã."
@@ -321,6 +371,11 @@
       "plural": "os filhos",
       "plural_type": "regular",
       "ipa": "ˈfiʎu",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O filho joga futebol.",
         "Este é meu filho."
@@ -352,6 +407,11 @@
       "plural": "as filhas",
       "plural_type": "regular",
       "ipa": "ˈfiʎɐ",
+      "tags": {
+        "topic": "family",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Minha filha vai à escola.",
         "Ela tem uma filha."
@@ -383,6 +443,11 @@
       "plural": "os meninos",
       "plural_type": "regular",
       "ipa": "meˈninu",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O menino é muito simpático.",
         "O menino gosta de brincar."
@@ -414,6 +479,11 @@
       "plural": "as meninas",
       "plural_type": "regular",
       "ipa": "meˈninɐ",
+      "tags": {
+        "topic": "people",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A menina canta bem.",
         "Conheço a menina."
@@ -445,6 +515,11 @@
       "plural": "os vizinhos",
       "plural_type": "regular",
       "ipa": "viˈziɲu",
+      "tags": {
+        "topic": "people",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Meu vizinho é simpático.",
         "O vizinho me ajuda."
@@ -476,6 +551,11 @@
       "plural": "os apartamentos",
       "plural_type": "regular",
       "ipa": "apaɾtaˈmẽtu",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O apartamento é pequeno.",
         "Procuro um apartamento."
@@ -511,6 +591,11 @@
       "plural": "as casas",
       "plural_type": "regular",
       "ipa": "ˈkazɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A casa é velha.",
         "Temos uma casa."
@@ -542,6 +627,11 @@
       "plural": "os quartos",
       "plural_type": "regular",
       "ipa": "ˈkwaɾtu",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Meu quarto é grande.",
         "O quarto tem uma janela."
@@ -577,6 +667,11 @@
       "plural": "as cozinhas",
       "plural_type": "regular",
       "ipa": "koˈziɲɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A cozinha é moderna.",
         "Cozinho na cozinha."
@@ -608,6 +703,11 @@
       "plural": "os banheiros",
       "plural_type": "regular",
       "ipa": "bɐˈɲejɾu",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O banheiro está limpo.",
         "Limpo o banheiro."
@@ -639,6 +739,11 @@
       "plural": "os quartos de dormir",
       "plural_type": "regular",
       "ipa": "ˈkwaɾtu dʒi doɾˈmiɾ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O quarto de dormir é lá em cima.",
         "Durmo no quarto de dormir."
@@ -670,6 +775,11 @@
       "plural": "as salas de estar",
       "plural_type": "regular",
       "ipa": "ˈsalɐ dʒi esˈtaɾ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Na sala de estar há um sofá.",
         "Sentamos na sala de estar."
@@ -701,6 +811,11 @@
       "plural": "as mesas",
       "plural_type": "regular",
       "ipa": "ˈmezɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A mesa é grande.",
         "O livro está sobre a mesa."
@@ -732,6 +847,11 @@
       "plural": "as cadeiras",
       "plural_type": "regular",
       "ipa": "kaˈdejɾɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A cadeira é confortável.",
         "Sento-me na cadeira."
@@ -763,6 +883,11 @@
       "plural": "as camas",
       "plural_type": "regular",
       "ipa": "ˈkɐmɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A cama é macia.",
         "Vou para a cama."
@@ -794,6 +919,11 @@
       "plural": "os armários",
       "plural_type": "regular",
       "ipa": "aɾˈmaɾju",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O armário é novo.",
         "As roupas estão no armário."
@@ -825,6 +955,11 @@
       "plural": "os sofás",
       "plural_type": "regular",
       "ipa": "soˈfa",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O sofá é cinza.",
         "Sentamos no sofá."
@@ -856,6 +991,11 @@
       "plural": "as lâmpadas",
       "plural_type": "regular",
       "ipa": "ˈlɐ̃padɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "A lâmpada está quebrada.",
         "A lâmpada está sobre a mesa."
@@ -887,6 +1027,11 @@
       "plural": "as portas",
       "plural_type": "regular",
       "ipa": "ˈpɔɾtɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A porta está aberta.",
         "Por favor, feche a porta."
@@ -918,6 +1063,11 @@
       "plural": "as janelas",
       "plural_type": "regular",
       "ipa": "ʒaˈnɛlɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A janela é grande.",
         "Por favor, abra a janela."
@@ -949,6 +1099,11 @@
       "plural": "as varandas",
       "plural_type": "regular",
       "ipa": "vaˈɾɐ̃dɐ",
+      "tags": {
+        "topic": "home",
+        "freq": "low",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Temos uma varanda.",
         "Gosto de me sentar na varanda."
@@ -980,6 +1135,11 @@
       "plural": "os jardins",
       "plural_type": "regular",
       "ipa": "ʒaɾˈdʒĩ",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O jardim é bonito.",
         "As crianças brincam no jardim."
@@ -1011,6 +1171,11 @@
       "plural": "os aluguéis",
       "plural_type": "irregular",
       "ipa": "aluˈɡɛw",
+      "tags": {
+        "topic": "home",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O aluguel é caro.",
         "Pago o aluguel no fim do mês."
@@ -1042,6 +1207,11 @@
       "plural": "os pães",
       "plural_type": "irregular",
       "ipa": "pɐ̃w̃",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O pão está fresco.",
         "Compro pão na padaria."
@@ -1073,6 +1243,11 @@
       "plural": "os queijos",
       "plural_type": "regular",
       "ipa": "ˈkejʒu",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O queijo é bom.",
         "Como pão com queijo."
@@ -1104,6 +1279,11 @@
       "plural": "as maçãs",
       "plural_type": "regular",
       "ipa": "maˈsɐ̃",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A maçã é vermelha.",
         "Como uma maçã todos os dias."
@@ -1135,6 +1315,11 @@
       "plural": "as bananas",
       "plural_type": "regular",
       "ipa": "baˈnɐnɐ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A banana é amarela.",
         "Compro três bananas."
@@ -1166,6 +1351,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈaɡwɐ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "A água está fria.",
@@ -1194,6 +1384,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "kaˈfɛ",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "O café está quente.",
@@ -1226,6 +1421,11 @@
       "plural": "os chás",
       "plural_type": "regular",
       "ipa": "ʃa",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O chá é bom.",
         "Gosto de beber chá."
@@ -1257,6 +1457,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈlejtʃi",
+      "tags": {
+        "topic": "food",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually no plural",
       "examples": [
         "O leite está fresco.",
@@ -1285,6 +1490,11 @@
       "plural": "os ovos",
       "plural_type": "regular",
       "ipa": "ˈovu",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O ovo está cozido.",
         "Como dois ovos no café da manhã."
@@ -1316,6 +1526,11 @@
       "plural": "os peixes",
       "plural_type": "regular",
       "ipa": "ˈpejʃi",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O peixe está delicioso.",
         "Gosto de comer peixe."
@@ -1347,6 +1562,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈkaɾni",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "A carne é cara.",
@@ -1375,6 +1595,11 @@
       "plural": "as saladas",
       "plural_type": "regular",
       "ipa": "saˈladɐ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "A salada está fresca.",
         "Vou querer a salada."
@@ -1406,6 +1631,11 @@
       "plural": "as sopas",
       "plural_type": "regular",
       "ipa": "ˈsopɐ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "A sopa está quente.",
         "A sopa é boa."
@@ -1437,6 +1667,11 @@
       "plural": "os bolos",
       "plural_type": "regular",
       "ipa": "ˈbolu",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O bolo é doce.",
         "Faço um bolo."
@@ -1468,6 +1703,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "soɾˈvɛtʃi",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "O sorvete está frio.",
@@ -1496,6 +1736,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈfɾutɐ",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually singular",
       "examples": [
         "A fruta está fresca.",
@@ -1524,6 +1769,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "leˈɡumis",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "note": "usually plural",
       "examples": [
         "Os legumes são saudáveis.",
@@ -1552,6 +1802,11 @@
       "plural": "os sucos",
       "plural_type": "regular",
       "ipa": "ˈsuku",
+      "tags": {
+        "topic": "food",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O suco é doce.",
         "Bebo um suco."
@@ -1583,6 +1838,11 @@
       "plural": "os trabalhos",
       "plural_type": "regular",
       "ipa": "tɾaˈbaʎu",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Gosto do trabalho.",
         "Vou ao trabalho."
@@ -1618,6 +1878,11 @@
       "plural": "as profissões",
       "plural_type": "irregular",
       "ipa": "pɾofiˈsɐ̃w̃",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Qual é a sua profissão?",
         "Minha profissão é professor."
@@ -1649,6 +1914,11 @@
       "plural": "os escritórios",
       "plural_type": "regular",
       "ipa": "eskɾiˈtɔɾju",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O escritório é no terceiro andar.",
         "Trabalho no escritório."
@@ -1680,6 +1950,11 @@
       "plural": "os compromissos",
       "plural_type": "regular",
       "ipa": "kõmpɾoˈmisu",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Tenho um compromisso às 10 horas.",
         "O compromisso é importante."
@@ -1715,6 +1990,11 @@
       "plural": "as pausas",
       "plural_type": "regular",
       "ipa": "ˈpawzɐ",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "Fazemos uma pausa.",
         "A pausa é às 12 horas."
@@ -1750,6 +2030,11 @@
       "plural": "os computadores",
       "plural_type": "regular",
       "ipa": "kõmpjutaˈdoɾ",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O computador é novo.",
         "Trabalho no computador."
@@ -1781,6 +2066,11 @@
       "plural": "os telefones",
       "plural_type": "regular",
       "ipa": "teleˈfoni",
+      "tags": {
+        "topic": "work",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O telefone está tocando.",
         "Meu telefone está quebrado."
@@ -1812,6 +2102,11 @@
       "plural": "os e-mails",
       "plural_type": "regular",
       "ipa": "iˈmeju",
+      "tags": {
+        "topic": "work",
+        "freq": "high",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "Escrevo um e-mail.",
         "Recebi um e-mail."
@@ -1847,6 +2142,11 @@
       "plural": "os dias",
       "plural_type": "regular",
       "ipa": "ˈdʒiɐ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O dia está bonito.",
         "Tenho um bom dia."
@@ -1878,6 +2178,11 @@
       "plural": "as semanas",
       "plural_type": "regular",
       "ipa": "seˈmɐnɐ",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A semana é longa.",
         "Trabalho cinco dias por semana."
@@ -1909,6 +2214,11 @@
       "plural": "os meses",
       "plural_type": "regular",
       "ipa": "mes",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O mês está quase acabando.",
         "Pago o aluguel todo mês."
@@ -1940,6 +2250,11 @@
       "plural": "os anos",
       "plural_type": "regular",
       "ipa": "ˈɐnu",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O ano tem doze meses.",
         "Estudo alemão há um ano."
@@ -1971,6 +2286,11 @@
       "plural": "os relógios",
       "plural_type": "regular",
       "ipa": "ʁeˈlɔʒju",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O relógio está quebrado.",
         "Que horas são?"
@@ -2002,6 +2322,11 @@
       "plural": "as manhãs",
       "plural_type": "regular",
       "ipa": "mɐˈɲɐ̃",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A manhã é tranquila.",
         "De manhã bebo café."
@@ -2033,6 +2358,11 @@
       "plural": "as noites",
       "plural_type": "regular",
       "ipa": "ˈnojtʃi",
+      "tags": {
+        "topic": "time",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A noite é bonita.",
         "À noite assisto TV."
@@ -2064,6 +2394,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "esˈpɔɾtʃi",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "O esporte é saudável.",
@@ -2096,6 +2431,11 @@
       "plural": "os cinemas",
       "plural_type": "regular",
       "ipa": "siˈnemɐ",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O cinema é novo.",
         "Vamos ao cinema."
@@ -2131,6 +2471,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈmuzikɐ",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "A música está alta.",
@@ -2163,6 +2508,11 @@
       "plural": "os parques",
       "plural_type": "regular",
       "ipa": "ˈpaɾki",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O parque é grande.",
         "Vamos ao parque."
@@ -2194,6 +2544,11 @@
       "plural": null,
       "plural_type": "none",
       "ipa": "ˈtẽpu",
+      "tags": {
+        "topic": "weather",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "note": "usually singular",
       "examples": [
         "O tempo está bom.",
@@ -2222,6 +2577,11 @@
       "plural": "os livros",
       "plural_type": "regular",
       "ipa": "ˈlivɾu",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O livro é interessante.",
         "Leio um livro."
@@ -2253,6 +2613,11 @@
       "plural": "os filmes",
       "plural_type": "regular",
       "ipa": "ˈfilmi",
+      "tags": {
+        "topic": "leisure",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O filme é bom.",
         "Assisto a um filme."
@@ -2284,6 +2649,11 @@
       "plural": "os jogos",
       "plural_type": "regular",
       "ipa": "ˈʒoɡu",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O jogo é divertido.",
         "Jogamos um jogo."
@@ -2315,6 +2685,11 @@
       "plural": "as bolas",
       "plural_type": "regular",
       "ipa": "ˈbɔlɐ",
+      "tags": {
+        "topic": "leisure",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A bola é redonda.",
         "As crianças brincam com a bola."
@@ -2346,6 +2721,11 @@
       "plural": "as bicicletas",
       "plural_type": "regular",
       "ipa": "bisiˈklɛtɐ",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A bicicleta é nova.",
         "Ando de bicicleta."
@@ -2377,6 +2757,11 @@
       "plural": "os lagos",
       "plural_type": "regular",
       "ipa": "ˈlaɡu",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_2"
+      },
       "examples": [
         "O lago é profundo.",
         "Nadamos no lago."
@@ -2408,6 +2793,11 @@
       "plural": "as montanhas",
       "plural_type": "regular",
       "ipa": "mõˈtɐɲɐ",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A montanha é alta.",
         "Fazemos trilhas nas montanhas."
@@ -2439,6 +2829,11 @@
       "plural": "as cidades",
       "plural_type": "regular",
       "ipa": "siˈdadʒi",
+      "tags": {
+        "topic": "nature",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A cidade é grande.",
         "Moro numa cidade pequena."
@@ -2470,6 +2865,11 @@
       "plural": "os países",
       "plural_type": "regular",
       "ipa": "paˈis",
+      "tags": {
+        "topic": "nature",
+        "freq": "medium",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "O país é bonito.",
         "Venho de um país quente."
@@ -2501,6 +2901,11 @@
       "plural": "as ruas",
       "plural_type": "regular",
       "ipa": "ˈʁuɐ",
+      "tags": {
+        "topic": "transport",
+        "freq": "high",
+        "sublevel": "a1_1"
+      },
       "examples": [
         "A rua é longa.",
         "Moro nesta rua."

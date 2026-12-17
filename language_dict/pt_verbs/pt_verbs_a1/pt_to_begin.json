@@ -1,6 +1,11 @@
 {
   "infinitive": "começar",
   "ipa": "komeˈsaɾ",
+  "tags": {
+    "topic": "time",
+    "freq": "medium",
+    "sublevel": "a1_2"
+  },
   "conjugation_type": "regular",
   "collocations": [
     "começar o trabalho",

@@ -1,6 +1,11 @@
 {
   "infinitive": "encontrar",
   "ipa": "ẽkõˈtɾaɾ",
+  "tags": {
+    "topic": "description",
+    "freq": "medium",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [

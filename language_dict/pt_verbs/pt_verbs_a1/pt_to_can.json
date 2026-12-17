@@ -1,6 +1,11 @@
 {
   "infinitive": "poder",
   "ipa": "poˈdeɾ",
+  "tags": {
+    "topic": "grammar",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

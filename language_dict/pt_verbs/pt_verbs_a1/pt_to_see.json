@@ -1,6 +1,11 @@
 {
   "infinitive": "ver",
   "ipa": "veɾ",
+  "tags": {
+    "topic": "description",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "irregular",
   "past": {
     "translations": [

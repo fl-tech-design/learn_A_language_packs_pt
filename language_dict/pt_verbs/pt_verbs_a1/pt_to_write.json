@@ -1,6 +1,11 @@
 {
   "infinitive": "escrever",
   "ipa": "eskɾeˈveɾ",
+  "tags": {
+    "topic": "work",
+    "freq": "high",
+    "sublevel": "a1_1"
+  },
   "conjugation_type": "regular",
   "past": {
     "translations": [
