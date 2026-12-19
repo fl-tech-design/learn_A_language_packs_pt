@@ -1,0 +1,1849 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "pt",
+  "l2": "en"
+ },
+ "ui_languages": [
+  "pt"
+ ],
+ "l1_variant": "pt-PT",
+ "l2_variant": "en-US",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Cambridge English A1 Movers",
+   "LanguageCert A1",
+   "Trinity GESE Grade 1-2"
+  ]
+ },
+ "field_docs": {
+  "id": "stable, unique, never reuse. Recommendation: L2-prefix, e.g., gr_a1_en_syn_001 (progress key)",
+  "level": "CEFR level, e.g., A1",
+  "category": "ID of a category from categories",
+  "order": "sorting within the category, in steps of 10",
+  "title": "UI title, keyed by ui_languages",
+  "summary": "one sentence for the list view, keyed by ui_languages",
+  "explanation": "detailed explanation, keyed by ui_languages",
+  "contrast": "core difference L1 - L2, keyed by ui_languages",
+  "examples": "list of {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs of blocks that should be read first",
+  "exam_focus": "optional, exam hint, keyed by ui_languages",
+  "tags": "free tags for filter/search"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "pt": "Primeiros passos",
+    "en": "Beginner"
+   },
+   "can_do": {
+    "pt": "Formar e compreender frases simples sobre si mesmo e o dia a dia.",
+    "en": "Understand and build simple sentences about yourself and everyday life."
+   },
+   "exams": [
+    "Cambridge English A1 Movers",
+    "LanguageCert A1",
+    "Trinity GESE Grade 1-2"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Estrutura da frase e ordem das palavras",
+    "en": "Sentence structure and word order"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Verbos e tempos verbais",
+    "en": "Verbs and tenses"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "be e have (ser/estar e ter)",
+    "en": "be and have"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "Verbos modais",
+    "en": "Modal verbs"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Perguntas e negação",
+    "en": "Questions and negation"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Substantivos e artigos",
+    "en": "Nouns and articles"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "pt": "Determinantes e quantificadores",
+    "en": "Determiners and quantifiers"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Pronomes",
+    "en": "Pronouns"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Adjetivos, advérbios e comparações",
+    "en": "Adjectives, adverbs, comparison"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Preposições",
+    "en": "Prepositions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "pt": "Conjunções",
+    "en": "Conjunctions"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "phrasal_verbs",
+   "order": 12,
+   "scope": "en",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "Phrasal Verbs (verbos com partícula)",
+    "en": "Phrasal verbs"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_en_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "pt": "Ordem fixa: Sujeito - Verbo - Objeto",
+    "en": "Fixed word order: subject - verb - object"
+   },
+   "summary": {
+    "pt": "O inglês exige uma ordem rígida, enquanto o português permite mais flexibilidade.",
+    "en": "English requires a strict order, while Portuguese allows more flexibility."
+   },
+   "explanation": {
+    "pt": "Uma frase afirmativa em inglês segue o padrão Sujeito - Verbo - Objeto: 'I read a book.' A primeira posição é quase sempre o sujeito. Em português, podemos omitir o sujeito ou mover elementos para o início sem mudar a ordem do verbo: 'Ontem li um livro.' Em inglês, a ordem se mantém e o sujeito é obrigatório: 'Yesterday I read a book.' Além disso, o inglês não separa o verbo do seu objeto: 'I read a book every day', nunca 'I read every day a book'.",
+    "en": "An English statement follows the pattern subject - verb - object: 'I read a book.' The first position is almost always the subject. In Portuguese, you can drop the subject or move elements to the front: 'Ontem li um livro.' English keeps the order and requires the subject: 'Yesterday I read a book.' English also keeps verb and object together: 'I read a book every day', never 'I read every day a book'."
+   },
+   "contrast": {
+    "pt": "Português: sujeito oculto ou flexível, verbo no centro. Inglês: Sujeito - Verbo - Objeto rígido, sujeito sempre presente.",
+    "en": "Portuguese: hidden or flexible subject, verb in the center. English: rigid subject - verb - object, subject always present."
+   },
+   "examples": [
+    {
+     "l1": "Eu estudo inglês todos os dias.",
+     "l2": "I study English every day.",
+     "hint": {
+      "pt": "tempo no final",
+      "en": "time expression at the end"
+     }
+    },
+    {
+     "l1": "Todos os dias eu estudo inglês.",
+     "l2": "Every day I study English.",
+     "hint": {
+      "pt": "sujeito 'I' continua antes do verbo",
+      "en": "subject 'I' stays before the verb"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Every day study I English.",
+    "correct": "Every day I study English.",
+    "why": {
+     "pt": "Em inglês, o sujeito deve vir antes do verbo, mesmo se a frase começar com uma expressão de tempo.",
+     "en": "In English, the subject must come before the verb, even if the sentence starts with a time expression."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ontem eu cozinhei sopa.'",
+     "en": "Translate: 'Ontem eu cozinhei sopa.'"
+    },
+    "solution": "Yesterday I cooked soup.",
+    "accepted": [
+     "I cooked soup yesterday."
+    ]
+   },
+   "exam_focus": {
+    "pt": "A ordem Sujeito-Verbo-Objeto é muito testada em provas A1 na construção de frases.",
+    "en": "Subject-verb-object order is regularly tested in A1 exams in sentence building."
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "subject"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "pt": "there is / there are em vez de 'ter' ou 'haver'",
+    "en": "there is / there are instead of 'ter' or 'haver'"
+   },
+   "summary": {
+    "pt": "O inglês diz 'there is', nunca 'it has' ou 'have' para indicar existência.",
+    "en": "English says 'there is', never 'it has' or 'have' for existence."
+   },
+   "explanation": {
+    "pt": "O português usa o verbo 'ter' (informal) ou 'haver' (formal) para dizer que algo existe: 'Tem um parque aqui.' O inglês usa 'there is' (singular) ou 'there are' (plural), seguido pelo objeto: 'There is a park here.' O verbo concorda com o que vem depois. Na pergunta, o 'is' ou 'are' vai para o início: 'Is there a park near here?'",
+    "en": "Portuguese uses the verb 'ter' or 'haver' to say something exists: 'Tem um parque aqui.' English uses 'there is' (singular) or 'there are' (plural), followed by the thing itself: 'There is a park here.' The verb agrees with what comes after. In a question, 'is' or 'are' moves to the front: 'Is there a park near here?'"
+   },
+   "contrast": {
+    "pt": "Português: 'ter' ou 'haver' + objeto. Inglês: there is/there are + objeto, o verbo muda conforme a quantidade.",
+    "en": "Portuguese: 'ter' or 'haver' + object. English: there is/there are + thing, the verb follows the quantity."
+   },
+   "examples": [
+    {
+     "l1": "Tem um supermercado perto.",
+     "l2": "There is a supermarket nearby.",
+     "hint": {
+      "pt": "singular: there is",
+      "en": "singular: there is"
+     }
+    },
+    {
+     "l1": "Tem dois banheiros na casa.",
+     "l2": "There are two bathrooms in the house.",
+     "hint": {
+      "pt": "plural: there are",
+      "en": "plural: there are"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "It has a supermarket nearby.",
+    "correct": "There is a supermarket nearby.",
+    "why": {
+     "pt": "Traduzir 'tem' literalmente como 'it has' é um erro comum. Para existência, use always 'there is/are'.",
+     "en": "Translating 'tem' literally as 'it has' is a common error. For existence, always use 'there is/are'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Tem uma farmácia aqui?'",
+     "en": "Translate: 'Tem uma farmácia aqui?'"
+    },
+    "solution": "Is there a pharmacy here?",
+    "accepted": [
+     "Is there a drugstore here?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "there_is",
+    "existential",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "pt": "Imperativo: verbo no início, sem sujeito",
+    "en": "Imperative: verb first, no subject"
+   },
+   "summary": {
+    "pt": "O inglês diz 'Open the door!' – sem sujeito e sem 'to'.",
+    "en": "English says 'Open the door!' – no subject and no 'to'."
+   },
+   "explanation": {
+    "pt": "O imperativo dá ordens ou faz pedidos. Em português, usamos o verbo conjugado: 'Abra a porta!' ou 'Abre a porta!'. O inglês usa a forma base do verbo (infinitivo sem 'to') no início da frase, sem nenhum sujeito: 'Open the door!' A educação vem do 'please' ('Please open the door.'). A negação usa 'Don't': 'Don't open the door.'",
+    "en": "The imperative gives orders or makes requests. Portuguese uses the conjugated verb: 'Abra a porta!'. English uses the base form of the verb (infinitive without 'to') at the front without a subject: 'Open the door!' Politeness comes from 'please' ('Please open the door.'). The negative uses 'Don't': 'Don't open the door.'"
+   },
+   "contrast": {
+    "pt": "Português: verbo conjugado (tu/você). Inglês: forma base, sem sujeito, sem 'to'.",
+    "en": "Portuguese: conjugated verb. English: base form, no subject, no 'to'."
+   },
+   "examples": [
+    {
+     "l1": "Abre a porta!",
+     "l2": "Open the door!",
+     "hint": {
+      "pt": "forma base, sem sujeito",
+      "en": "base form, no subject"
+     }
+    },
+    {
+     "l1": "Por favor, sente-se.",
+     "l2": "Please sit down.",
+     "hint": {
+      "pt": "'please' substitui a formalidade",
+      "en": "'please' covers politeness"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "You open the door!",
+    "correct": "Open the door!",
+    "why": {
+     "pt": "No imperativo afirmativo, não se usa 'you'. O sujeito é omitido como no português.",
+     "en": "The affirmative imperative takes no 'you'. Both languages drop the subject."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Feche a janela, por favor.'",
+     "en": "Translate: 'Feche a janela, por favor.'"
+    },
+    "solution": "Close the window, please.",
+    "accepted": [
+     "Please close the window."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "imperative",
+    "word_order",
+    "politeness"
+   ]
+  },
+  {
+   "id": "gr_a1_en_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "pt": "and, but, or, because: ligação sem mudar a ordem",
+    "en": "and, but, or, because: linking without changing word order"
+   },
+   "summary": {
+    "pt": "As conjunções básicas ligam ideias sem alterar a estrutura da frase em inglês.",
+    "en": "Basic conjunctions link ideas without changing the English sentence structure."
+   },
+   "explanation": {
+    "pt": "As palavras de ligação mais comuns são 'and' (e), 'but' (mas), 'or' (ou) e 'because' (porque). Elas conectam palavras ou frases inteiras e não mudam a ordem de Sujeito-Verbo-Objeto: 'I am tired but happy.' Com 'because', a ordem normal se mantém: 'I am tired because I work a lot.' Diferente de algumas línguas, o inglês não joga o verbo para o fim da frase após 'because'.",
+    "en": "The most common linking words are 'and', 'but', 'or' and 'because'. They link words or full clauses and leave the subject-verb-object order untouched: 'I am tired but happy.' With 'because' the normal order stays: 'I am tired because I work a lot.' English does not move the verb to the end after 'because'."
+   },
+   "contrast": {
+    "pt": "Português: 'porque' + frase normal. Inglês: 'because' + frase normal (Sujeito - Verbo - Objeto).",
+    "en": "Portuguese: 'porque' + normal clause. English: 'because' + normal subject - verb - object clause."
+   },
+   "examples": [
+    {
+     "l1": "Eu gosto de chá e café.",
+     "l2": "I like tea and coffee."
+    },
+    {
+     "l1": "Eu estudo inglês porque eu preciso.",
+     "l2": "I study English because I need it.",
+     "hint": {
+      "pt": "ordem normal após because",
+      "en": "normal order after because"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I study English because need I it.",
+    "correct": "I study English because I need it.",
+    "why": {
+     "pt": "A ordem das palavras não muda depois de 'because'. Mantenha o sujeito antes do verbo.",
+     "en": "Word order does not change after 'because'. Keep the subject before the verb."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu fico em casa porque está chovendo.'",
+     "en": "Translate: 'Eu fico em casa porque está chovendo.'"
+    },
+    "solution": "I stay at home because it is raining.",
+    "accepted": [
+     "I stay home because it is raining."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "because",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "pt": "Present simple: hábitos e fatos",
+    "en": "Present simple: habits and facts"
+   },
+   "summary": {
+    "pt": "O presente em inglês tem uma regra importante: o 's' na terceira pessoa (he/she/it).",
+    "en": "The English present tense has one major rule: the 's' for the third person (he/she/it)."
+   },
+   "explanation": {
+    "pt": "O português tem muitas conjugações no presente (eu falo, tu falas, ele fala). O inglês é muito mais simples: o verbo não muda, exceto para 'he', 'she' e 'it', que ganham um '-s' (ou '-es'): 'She works.' Em perguntas e negações, usamos 'do' ou 'does' e o verbo volta ao normal. Use o Present Simple para rotinas, fatos e horários.",
+    "en": "Portuguese has many present tense endings. English is much simpler: the verb does not change, except for 'he', 'she' and 'it', which take an '-s' (or '-es'): 'She works.' In questions and negatives, we use 'do' or 'does' and the verb returns to its base form. Use the Present Simple for routines, facts and timetables."
+   },
+   "contrast": {
+    "pt": "Português: várias terminações. Inglês: uma forma para todos, exceto '-s' para he/she/it.",
+    "en": "Portuguese: many endings. English: one form for all, except '-s' for he/she/it."
+   },
+   "examples": [
+    {
+     "l1": "Eu bebo café toda manhã.",
+     "l2": "I drink coffee every morning."
+    },
+    {
+     "l1": "Ela bebe chá toda manhã.",
+     "l2": "She drinks tea every morning.",
+     "hint": {
+      "pt": "-s com she",
+      "en": "-s with she"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She drink tea.",
+    "correct": "She drinks tea.",
+    "why": {
+     "pt": "Esquecer o '-s' na terceira pessoa é o erro mais comum de iniciantes e é penalizado em provas.",
+     "en": "Forgetting the '-s' in the third person is the most common beginner error and is penalised in exams."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete com a forma correta: 'My brother ___ (play) football on Sundays.'",
+     "en": "Fill in the correct form: 'My brother ___ (play) football on Sundays.'"
+    },
+    "solution": "plays",
+    "accepted": []
+   },
+   "exam_focus": {
+    "pt": "O '-s' na terceira pessoa do singular é um ponto central nas provas A1.",
+    "en": "The third-person '-s' is a core A1 exam item."
+   },
+   "tags": [
+    "present_simple",
+    "third_person_s",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "pt": "Present continuous: o que está acontecendo agora",
+    "en": "Present progressive: what is happening right now"
+   },
+   "summary": {
+    "pt": "Para ações no momento da fala, use 'be' + verbo com '-ing'.",
+    "en": "For actions happening right now, use 'be' + verb with '-ing'."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'Estou trabalhando' ou 'Estou a trabalhar'. Em inglês, a forma é 'be' (am/is/are) + verbo com '-ing': 'I am working.' Nunca use o Present Simple para algo que está ocorrendo agora: 'I work now' soa errado. Alguns verbos de estado (like, want, know) raramente aceitam '-ing': diga 'I want coffee', não 'I am wanting coffee'.",
+    "en": "In Portuguese, you say 'Estou trabalhando'. In English, the form is 'be' (am/is/are) + verb with '-ing': 'I am working.' Never use the Present Simple for something happening right now: 'I work now' sounds wrong. Some state verbs (like, want, know) rarely take '-ing': say 'I want coffee', not 'I am wanting coffee'."
+   },
+   "contrast": {
+    "pt": "Português: estar + gerúndio. Inglês: be + -ing.",
+    "en": "Portuguese: estar + gerund. English: be + -ing."
+   },
+   "examples": [
+    {
+     "l1": "Eu estou trabalhando agora.",
+     "l2": "I am working now.",
+     "hint": {
+      "pt": "am + -ing para 'agora'",
+      "en": "am + -ing for 'now'"
+     }
+    },
+    {
+     "l1": "O que você está fazendo?",
+     "l2": "What are you doing?",
+     "hint": {
+      "pt": "pergunta: 'are' no início",
+      "en": "question: 'are' moves to the front"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I read a book now.",
+    "correct": "I am reading a book now.",
+    "why": {
+     "pt": "Para ações no momento exato, o inglês exige a forma contínua (be + -ing).",
+     "en": "For actions at this exact moment, English requires the progressive form (be + -ing)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ela está dormindo agora.'",
+     "en": "Translate: 'Ela está dormindo agora.'"
+    },
+    "solution": "She is sleeping now.",
+    "accepted": [
+     "She is sleeping."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_vrb_001"
+   ],
+   "tags": [
+    "present_progressive",
+    "ing",
+    "now"
+   ]
+  },
+  {
+   "id": "gr_a1_en_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "pt": "Past simple: ações concluídas no passado",
+    "en": "Past simple: finished actions in the past"
+   },
+   "summary": {
+    "pt": "O passado em inglês adiciona '-ed' aos verbos regulares, mas há muitos irregulares.",
+    "en": "The English past tense adds '-ed' to regular verbs, but there are many irregulars."
+   },
+   "explanation": {
+    "pt": "Para falar de algo que começou e terminou no passado, use o Past Simple. Verbos regulares ganham '-ed': 'I worked', 'She played'. Verbos irregulares mudam de forma e precisam ser memorizados: 'go' vira 'went', 'have' vira 'had'. A forma é a mesma para todas as pessoas (eu, você, ele). Para perguntas e negações, usamos o auxiliar 'did' e o verbo volta ao presente.",
+    "en": "To talk about something that started and finished in the past, use the Past Simple. Regular verbs take '-ed': 'I worked', 'She played'. Irregular verbs change form and must be memorised: 'go' becomes 'went', 'have' becomes 'had'. The form is the same for all persons. For questions and negatives, use the auxiliary 'did' and the verb returns to its base form."
+   },
+   "contrast": {
+    "pt": "Português: pretérito perfeito (falei, foste). Inglês: uma forma para todos (-ed ou irregular), 'did' para perguntas.",
+    "en": "Portuguese: perfect past. English: one form for all (-ed or irregular), 'did' for questions."
+   },
+   "examples": [
+    {
+     "l1": "Eu assisti TV ontem.",
+     "l2": "I watched TV yesterday."
+    },
+    {
+     "l1": "Nós fomos ao parque.",
+     "l2": "We went to the park.",
+     "hint": {
+      "pt": "verbo irregular: go -> went",
+      "en": "irregular verb: go -> went"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Did you went to the park?",
+    "correct": "Did you go to the park?",
+    "why": {
+     "pt": "O auxiliar 'did' já indica o passado. O verbo principal volta à forma base.",
+     "en": "The auxiliary 'did' already marks the past. The main verb returns to the base form."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ele comprou um carro.'",
+     "en": "Translate: 'Ele comprou um carro.'"
+    },
+    "solution": "He bought a car.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_vrb_001"
+   ],
+   "tags": [
+    "past_simple",
+    "irregular_verbs",
+    "ed"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "pt": "Estados físicos e idade: 'be' em vez de 'ter'",
+    "en": "States and age: 'be' instead of 'ter'"
+   },
+   "summary": {
+    "pt": "Fome, sede, frio e idade usam o verbo 'be' em inglês, não 'have'.",
+    "en": "Hunger, thirst, cold and age use the verb 'be' in English, not 'have'."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'Eu tenho fome', 'Eu tenho sede', 'Eu tenho 20 anos'. O inglês trata essas sensações como estados, usando o verbo 'be' (ser/estar) + adjetivo: 'I am hungry', 'I am thirsty', 'I am 20 years old.' O verbo 'have' em inglês é usado apenas para posse real ou relacionamentos: 'I have a car', 'I have a brother.'",
+    "en": "In Portuguese, you say 'Eu tenho fome', 'Eu tenho 20 anos'. English treats these sensations as states, using the verb 'be' + adjective: 'I am hungry', 'I am 20 years old.' The verb 'have' in English is only used for real ownership or relationships: 'I have a car', 'I have a brother.'"
+   },
+   "contrast": {
+    "pt": "Português: ter + substantivo (ter fome). Inglês: be + adjetivo (am hungry).",
+    "en": "Portuguese: ter + noun. English: be + adjective."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho fome.",
+     "l2": "I am hungry.",
+     "hint": {
+      "pt": "be + adjetivo",
+      "en": "be + adjective"
+     }
+    },
+    {
+     "l1": "Ela tem 25 anos.",
+     "l2": "She is 25 years old.",
+     "hint": {
+      "pt": "idade usa 'be'",
+      "en": "age uses 'be'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have 20 years.",
+    "correct": "I am 20 years old.",
+    "why": {
+     "pt": "A idade em inglês é um estado ('eu sou velho de 20 anos'), não uma posse.",
+     "en": "Age in English is a state ('I am 20 years old'), not a possession."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Você está com sede?'",
+     "en": "Translate: 'Você está com sede?'"
+    },
+    "solution": "Are you thirsty?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_bhv_002"
+   ],
+   "tags": [
+    "have",
+    "states",
+    "be_vs_have"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "pt": "Posse: have e have got",
+    "en": "Possession: have and have got"
+   },
+   "summary": {
+    "pt": "'I have a car' e 'I've got a car' significam a mesma coisa.",
+    "en": "'I have a car' and 'I've got a car' mean the same thing."
+   },
+   "explanation": {
+    "pt": "Para posse, o inglês usa 'have'. No dia a dia, especialmente no inglês britânico, 'have got' é muito comum: 'I've got a car.' A forma negativa é 'haven't got' ou 'don't have'. Para perguntas, 'have got' inverte ('Have you got a car?'), enquanto 'have' usa o auxiliar 'do' ('Do you have a car?'). Ambas as formas são aceitas em provas.",
+    "en": "For possession, English uses 'have'. In everyday speech, especially in British English, 'have got' is very common: 'I've got a car.' The negative is 'haven't got' or 'don't have'. For questions, 'have got' inverts ('Have you got a car?'), while plain 'have' uses the auxiliary 'do' ('Do you have a car?'). Both forms are accepted in exams."
+   },
+   "contrast": {
+    "pt": "Português: 'ter'. Inglês: 'have' (formal/neutro) ou 'have got' (informal/dia a dia).",
+    "en": "Portuguese: 'ter'. English: 'have' (neutral) or 'have got' (everyday)."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho um irmão.",
+     "l2": "I have a brother.",
+     "hint": {
+      "pt": "forma padrão",
+      "en": "standard form"
+     }
+    },
+    {
+     "l1": "Você tem tempo?",
+     "l2": "Have you got time?",
+     "hint": {
+      "pt": "pergunta sem 'do' (have got)",
+      "en": "question without 'do' (have got)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Do you have got a car?",
+    "correct": "Have you got a car?",
+    "why": {
+     "pt": "Com 'have got', não usamos o auxiliar 'do' para fazer perguntas.",
+     "en": "With 'have got', we do not use the auxiliary 'do' to form questions."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ela não tem dinheiro.'",
+     "en": "Translate: 'Ela não tem dinheiro.'"
+    },
+    "solution": "She doesn't have money.",
+    "accepted": [
+     "She hasn't got any money."
+    ]
+   },
+   "tags": [
+    "have",
+    "have_got",
+    "possession"
+   ]
+  },
+  {
+   "id": "gr_a1_en_bhv_003",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 30,
+   "title": {
+    "pt": "Ser e Estar: ambos são 'be' em inglês",
+    "en": "Ser and Estar: both map to 'be' in English"
+   },
+   "summary": {
+    "pt": "O inglês não distingue entre características permanentes e estados temporários.",
+    "en": "English does not distinguish between permanent traits and temporary states."
+   },
+   "explanation": {
+    "pt": "O português tem dois verbos: 'ser' (Eu sou feliz) e 'estar' (Eu estou feliz). O inglês usa apenas o verbo 'be' para ambos os casos: 'I am happy.' O contexto ou advérbios de tempo deixam claro se é algo permanente ou temporário. Isso simplifica muito a conjugação, pois você só precisa decorar 'am, is, are'.",
+    "en": "Portuguese has two verbs: 'ser' and 'estar'. English uses only the verb 'be' for both: 'I am happy.' Context or time adverbs make it clear if it is permanent or temporary. This simplifies conjugation, as you only need to memorise 'am, is, are'."
+   },
+   "contrast": {
+    "pt": "Português: ser vs. estar. Inglês: apenas 'be' (am/is/are).",
+    "en": "Portuguese: ser vs. estar. English: only 'be' (am/is/are)."
+   },
+   "examples": [
+    {
+     "l1": "Eu sou brasileiro.",
+     "l2": "I am Brazilian.",
+     "hint": {
+      "pt": "característica permanente (ser)",
+      "en": "permanent trait (ser)"
+     }
+    },
+    {
+     "l1": "Eu estou cansado.",
+     "l2": "I am tired.",
+     "hint": {
+      "pt": "estado temporário (estar)",
+      "en": "temporary state (estar)"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I be tired.",
+    "correct": "I am tired.",
+    "why": {
+     "pt": "O verbo 'be' deve ser conjugado como 'am', 'is' ou 'are'. Nunca use 'be' como verbo principal no presente.",
+     "en": "The verb 'be' must be conjugated as 'am', 'is' or 'are'. Never use 'be' as the main verb in the present."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ela é médica e está no hospital.'",
+     "en": "Translate: 'Ela é médica e está no hospital.'"
+    },
+    "solution": "She is a doctor and she is at the hospital.",
+    "accepted": [
+     "She is a doctor and is at the hospital."
+    ]
+   },
+   "tags": [
+    "be",
+    "ser_vs_estar",
+    "copula"
+   ]
+  },
+  {
+   "id": "gr_a1_en_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "pt": "Verbos modais: sem 'to' e sem conjugação",
+    "en": "Modal verbs: no 'to' and no endings"
+   },
+   "summary": {
+    "pt": "can, must, should + forma base do verbo. Sem 'to', sem '-s'.",
+    "en": "can, must, should + base form. No 'to', no '-s'."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'Eu posso nadar'. Em inglês, o modal 'can' é seguido diretamente pelo verbo no infinitivo sem 'to': 'I can swim.' Nunca diga 'I can to swim'. Além disso, os modais não mudam na terceira pessoa: 'She can drive' (sem 's' no final). Para expressar obrigação no dia a dia, 'have to' é mais comum que 'must'.",
+    "en": "In Portuguese, you say 'Eu posso nadar'. In English, the modal 'can' is followed directly by the bare infinitive without 'to': 'I can swim.' Never say 'I can to swim'. Also, modals do not change in the third person: 'She can drive' (no '-s'). For everyday obligation, 'have to' is more common than 'must'."
+   },
+   "contrast": {
+    "pt": "Português: poder + infinitivo. Inglês: modal + forma base (sem 'to', sem terminações).",
+    "en": "Portuguese: modal + infinitive. English: modal + base form (no 'to', no endings)."
+   },
+   "examples": [
+    {
+     "l1": "Eu sei nadar.",
+     "l2": "I can swim."
+    },
+    {
+     "l1": "Ela sabe dirigir muito bem.",
+     "l2": "She can drive very well.",
+     "hint": {
+      "pt": "sem '-s' no 'can'",
+      "en": "no '-s' on 'can'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I can to swim.",
+    "correct": "I can swim.",
+    "why": {
+     "pt": "Depois de can/must/should, o verbo vem na forma base, sem 'to'.",
+     "en": "After can/must/should, the verb comes in the bare base form, without 'to'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ele pode correr muito rápido.'",
+     "en": "Translate: 'Ele pode correr muito rápido.'"
+    },
+    "solution": "He can run very fast.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "can",
+    "bare_infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "pt": "Perguntas e negação com do / does",
+    "en": "Questions and negatives with do / does"
+   },
+   "summary": {
+    "pt": "O inglês precisa de um ajudante: do/does – exceto com 'be' e modais.",
+    "en": "English needs a helper: do/does – except with 'be' and modals."
+   },
+   "explanation": {
+    "pt": "Em português, fazemos perguntas apenas mudando a entonação: 'Você gosta de café?' O inglês exige o auxiliar 'do' (ou 'does' para he/she/it): 'Do you like coffee?' A negação usa 'don't' ou 'doesn't': 'I don't like coffee.' O verbo principal perde o '-s' e volta à forma base quando o 'does' assume a marcação. O verbo 'be' e os modais (can, must) não usam 'do'.",
+    "en": "In Portuguese, you form questions with intonation: 'Você gosta de café?' English requires the auxiliary 'do' (or 'does' for he/she/it): 'Do you like coffee?' Negation uses 'don't' or 'doesn't': 'I don't like coffee.' The main verb drops its '-s' when 'does' is used. The verb 'be' and modals (can, must) do not use 'do'."
+   },
+   "contrast": {
+    "pt": "Português: entonação ou 'não'. Inglês: do/does para perguntas e negação.",
+    "en": "Portuguese: intonation or 'não'. English: do/does for questions and negation."
+   },
+   "examples": [
+    {
+     "l1": "Você joga tênis?",
+     "l2": "Do you play tennis?"
+    },
+    {
+     "l1": "Ela não joga tênis.",
+     "l2": "She doesn't play tennis.",
+     "hint": {
+      "pt": "does carrega o '-s'",
+      "en": "does carries the '-s'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Does she plays tennis?",
+    "correct": "Does she play tennis?",
+    "why": {
+     "pt": "Apenas uma marca de terceira pessoa por frase: o 'does' já tem o '-s', o verbo fica normal.",
+     "en": "Only one third-person marker per clause: 'does' already carries the '-s', so the main verb stays bare."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Passe para a negativa: 'He likes coffee.'",
+     "en": "Make it negative: 'He likes coffee.'"
+    },
+    "solution": "He doesn't like coffee.",
+    "accepted": [
+     "He does not like coffee."
+    ]
+   },
+   "exam_focus": {
+    "pt": "do/does é o tema central do A1 para perguntas e negações.",
+    "en": "do/does is the central A1 topic for questions and negatives."
+   },
+   "tags": [
+    "do_support",
+    "questions",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "pt": "Wh-questions: palavra interrogativa + do/does + sujeito",
+    "en": "Wh-questions: question word + do/does + subject"
+   },
+   "summary": {
+    "pt": "Após a palavra interrogativa (Where, When), a estrutura é a mesma de uma pergunta normal.",
+    "en": "After the question word (Where, When), the structure is the same as a normal question."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'Onde você mora?' Em inglês, a palavra interrogativa vem primeiro, seguida pelo auxiliar, depois o sujeito e o verbo: 'Where do you live?' Se o verbo for 'be', não usamos 'do': 'Where are you?' Cuidado com 'who' e 'what' quando são o sujeito da frase: 'Who lives here?' (não usa 'do').",
+    "en": "In Portuguese, you say 'Onde você mora?' In English, the question word comes first, followed by the auxiliary, then the subject and verb: 'Where do you live?' If the verb is 'be', no 'do' is needed: 'Where are you?' Watch out for 'who' and 'what' when they are the subject: 'Who lives here?' (no 'do')."
+   },
+   "contrast": {
+    "pt": "Português: Palavra + Sujeito + Verbo. Inglês: Palavra + do/does + Sujeito + Verbo.",
+    "en": "Portuguese: Word + Subject + Verb. English: Word + do/does + Subject + Verb."
+   },
+   "examples": [
+    {
+     "l1": "Onde você mora?",
+     "l2": "Where do you live?"
+    },
+    {
+     "l1": "Quando o filme começa?",
+     "l2": "When does the film start?",
+     "hint": {
+      "pt": "does + forma base 'start'",
+      "en": "does + base form 'start'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Where you live?",
+    "correct": "Where do you live?",
+    "why": {
+     "pt": "Sem o auxiliar 'do', a frase soa agramatical em inglês. O 'do' é obrigatório.",
+     "en": "Without the auxiliary 'do', the sentence is ungrammatical in English. 'do' is required."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O que você quer?'",
+     "en": "Translate: 'O que você quer?'"
+    },
+    "solution": "What do you want?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "wh_questions",
+    "do_support",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "pt": "Respostas curtas: Yes, I do. / No, I don't.",
+    "en": "Short answers: Yes, I do. / No, I don't."
+   },
+   "summary": {
+    "pt": "O inglês repete o auxiliar da pergunta, não o verbo principal.",
+    "en": "English echoes the auxiliary from the question, not the main verb."
+   },
+   "explanation": {
+    "pt": "Em português, respondemos apenas 'Sim' ou 'Não'. Em inglês, soa mais natural e educado repetir o auxiliar: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' Se a pergunta for com 'be' ou modal, repita o próprio verbo: 'Are you tired?' – 'Yes, I am.' Responder apenas 'Yes' pode soar ríspido.",
+    "en": "In Portuguese, you reply with just 'Sim' or 'Não'. In English, it sounds more natural and polite to echo the auxiliary: 'Do you like coffee?' – 'Yes, I do.' / 'No, I don't.' If the question uses 'be' or a modal, repeat the verb itself: 'Are you tired?' – 'Yes, I am.' A bare 'Yes' can sound abrupt."
+   },
+   "contrast": {
+    "pt": "Português: 'Sim' / 'Não'. Inglês: repete o auxiliar (do/does, be, can).",
+    "en": "Portuguese: 'Sim' / 'Não'. English: echoes the auxiliary (do/does, be, can)."
+   },
+   "examples": [
+    {
+     "l1": "Você gosta de café? – Sim.",
+     "l2": "Do you like coffee? – Yes, I do.",
+     "hint": {
+      "pt": "'do' ecoa a pergunta",
+      "en": "'do' echoed from the question"
+     }
+    },
+    {
+     "l1": "Você está cansado? – Não.",
+     "l2": "Are you tired? – No, I'm not.",
+     "hint": {
+      "pt": "'be' com contração",
+      "en": "'be' with contraction"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yes, I like.",
+    "correct": "Yes, I do.",
+    "why": {
+     "pt": "O verbo principal ('like') não aparece na resposta curta. Usa-se apenas o auxiliar.",
+     "en": "The main verb ('like') does not appear in the short answer. Only the auxiliary is used."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Responda curto: 'Do you play tennis?' (afirmativo)",
+     "en": "Give a short answer: 'Do you play tennis?' (affirmative)"
+    },
+    "solution": "Yes, I do.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_qst_001"
+   ],
+   "tags": [
+    "short_answers",
+    "auxiliaries",
+    "questions"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "pt": "Artigos: generalizações sem 'o/a'",
+    "en": "Articles: generalizations without 'the'"
+   },
+   "summary": {
+    "pt": "O inglês não usa artigo definido para falar de coisas em geral.",
+    "en": "English drops the definite article for general statements."
+   },
+   "explanation": {
+    "pt": "Em português, usamos 'o' ou 'a' para generalizar: 'Eu amo o café', 'Os cães são leais'. Em inglês, não se usa artigo (zero article) para substantivos plurais ou incontáveis em sentido geral: 'I love coffee', 'Dogs are loyal.' Use 'the' apenas quando falar de algo específico que o ouvinte já conhece: 'The coffee in this cup is hot.'",
+    "en": "In Portuguese, you use 'o' or 'a' to generalize: 'Eu amo o café'. In English, no article (zero article) is used for plural or uncountable nouns in a general sense: 'I love coffee', 'Dogs are loyal.' Use 'the' only when talking about something specific that the listener already knows: 'The coffee in this cup is hot.'"
+   },
+   "contrast": {
+    "pt": "Português: artigo definido para generalizações. Inglês: sem artigo.",
+    "en": "Portuguese: definite article for generalizations. English: no article."
+   },
+   "examples": [
+    {
+     "l1": "Eu amo café.",
+     "l2": "I love coffee.",
+     "hint": {
+      "pt": "sentido geral, sem artigo",
+      "en": "general sense, no article"
+     }
+    },
+    {
+     "l1": "A água é importante.",
+     "l2": "Water is important."
+    }
+   ],
+   "pitfall": {
+    "wrong": "I love the coffee.",
+    "correct": "I love coffee.",
+    "why": {
+     "pt": "Dizer 'the coffee' significa um café específico (ex: o café que está na mesa), não a bebida em geral.",
+     "en": "Saying 'the coffee' means a specific coffee (e.g., on the table), not the drink in general."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Carros são caros.'",
+     "en": "Translate: 'Carros são caros.'"
+    },
+    "solution": "Cars are expensive.",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "zero_article",
+    "generalizations"
+   ]
+  },
+  {
+   "id": "gr_a1_en_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "pt": "Plural: geralmente apenas '-s'",
+    "en": "Plurals: mostly just '-s'"
+   },
+   "summary": {
+    "pt": "O inglês é mais regular que o português na formação do plural.",
+    "en": "English is more regular than Portuguese in forming plurals."
+   },
+   "explanation": {
+    "pt": "Em português, os plurais mudam muito (cão -> cães, cidadão -> cidadãos). No inglês, a regra padrão é adicionar '-s': 'car -> cars', 'book -> books'. Após -s, -sh, -ch, -x, adiciona-se '-es' (bus -> buses). Após consoante + y, muda para '-ies' (city -> cities). Há poucos irregulares: man -> men, child -> children, person -> people.",
+    "en": "In Portuguese, plurals vary a lot. In English, the standard rule is to add '-s': 'car -> cars', 'book -> books'. After -s, -sh, -ch, -x, add '-es' (bus -> buses). After consonant + y, change to '-ies' (city -> cities). There are few irregulars: man -> men, child -> children, person -> people."
+   },
+   "contrast": {
+    "pt": "Português: plurais irregulares e mudanças de acento. Inglês: padrão '-s', poucos irregulares.",
+    "en": "Portuguese: irregular plurals and accent changes. English: default '-s', few irregulars."
+   },
+   "examples": [
+    {
+     "l1": "um livro – dois livros",
+     "l2": "a book – two books",
+     "hint": {
+      "pt": "apenas -s",
+      "en": "just -s"
+     }
+    },
+    {
+     "l1": "uma cidade – cinco cidades",
+     "l2": "a city – five cities",
+     "hint": {
+      "pt": "y vira -ies",
+      "en": "y becomes -ies"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Two childrens.",
+    "correct": "Two children.",
+    "why": {
+     "pt": "'children' já é o plural de 'child'. Não se adiciona '-s' a irregulares.",
+     "en": "'children' is already the plural of 'child'. Do not add '-s' to irregulars."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Forme o plural: 'one person – three ___'",
+     "en": "Form the plural: 'one person – three ___'"
+    },
+    "solution": "people",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "irregular_plurals",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "pt": "some e any: 'um pouco de' ou 'alguns'",
+    "en": "some and any: indefinite quantities"
+   },
+   "summary": {
+    "pt": "'some' em frases afirmativas, 'any' em perguntas e negativas.",
+    "en": "'some' in positive statements, 'any' in questions and negatives."
+   },
+   "explanation": {
+    "pt": "O português muitas vezes omite o artigo: 'Eu tenho dinheiro', 'Você tem irmãos?' O inglês exige 'some' ou 'any'. Use 'some' para frases afirmativas ('I have some money'). Use 'any' para perguntas e negações ('Do you have any money?', 'I don't have any brothers'). Exceção: em pedidos educados, usamos 'some' mesmo em forma de pergunta: 'Can I have some water?'",
+    "en": "Portuguese often omits the article: 'Eu tenho dinheiro'. English requires 'some' or 'any'. Use 'some' for positive statements ('I have some money'). Use 'any' for questions and negatives ('Do you have any money?'). Exception: in polite requests, use 'some' even in question form: 'Can I have some water?'"
+   },
+   "contrast": {
+    "pt": "Português: frequentemente sem artigo. Inglês: some (afirmativa), any (pergunta/negação).",
+    "en": "Portuguese: often no article. English: some (statements), any (questions/negatives)."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho dinheiro.",
+     "l2": "I have some money.",
+     "hint": {
+      "pt": "afirmativa: some",
+      "en": "positive: some"
+     }
+    },
+    {
+     "l1": "Você tem irmãos?",
+     "l2": "Do you have any brothers?",
+     "hint": {
+      "pt": "pergunta: any",
+      "en": "question: any"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I don't have some time.",
+    "correct": "I don't have any time.",
+    "why": {
+     "pt": "Em frases negativas, o correto é usar 'any', não 'some'.",
+     "en": "In negative sentences, the correct word is 'any', not 'some'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete com some ou any: 'Do you have ___ water?'",
+     "en": "Fill in some or any: 'Do you have ___ water?'"
+    },
+    "solution": "any",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_nou_001"
+   ],
+   "tags": [
+    "some_any",
+    "quantifiers",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_en_det_002",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 20,
+   "title": {
+    "pt": "much e many: contável ou incontável",
+    "en": "much and many: countable or uncountable"
+   },
+   "summary": {
+    "pt": "'many' para plurais, 'much' para substâncias. Português usa 'muito' para ambos.",
+    "en": "'many' for plurals, 'much' for substances. Portuguese uses 'muito' for both."
+   },
+   "explanation": {
+    "pt": "O inglês separa o que pode ser contado do que não pode. Para plurais contáveis, use 'many': 'many books', 'many people'. Para substâncias incontáveis, use 'much': 'much water', 'much time'. Em português, dizemos 'muitos livros' e 'muita água'. Em frases afirmativas, 'a lot of' soa mais natural que 'much' ou 'many'.",
+    "en": "English separates countable from uncountable nouns. Countable plurals take 'many': 'many books'. Uncountable substances take 'much': 'much water'. In Portuguese, you use 'muitos' and 'muita'. In positive statements, 'a lot of' sounds more natural than 'much' or 'many'."
+   },
+   "contrast": {
+    "pt": "Português: muito/muita/muitos. Inglês: many (plural), much (incontável).",
+    "en": "Portuguese: muito/muita/muitos. English: many (plural), much (uncountable)."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho muitos livros.",
+     "l2": "I have many books.",
+     "hint": {
+      "pt": "plural contável: many",
+      "en": "countable plural: many"
+     }
+    },
+    {
+     "l1": "Eu não tenho muito tempo.",
+     "l2": "I don't have much time.",
+     "hint": {
+      "pt": "incontável: much",
+      "en": "uncountable: much"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have much books.",
+    "correct": "I have many books.",
+    "why": {
+     "pt": "'much' só é usado com substantivos incontáveis. Para plurais, use 'many'.",
+     "en": "'much' is only used with uncountable substances. For plurals, use 'many'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete com much ou many: 'How ___ people live here?'",
+     "en": "Fill in much or many: 'How ___ people live here?'"
+    },
+    "solution": "many",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_en_det_001"
+   ],
+   "tags": [
+    "much_many",
+    "quantifiers",
+    "countability"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "pt": "Pronomes sujeito: obrigatórios em inglês",
+    "en": "Subject pronouns: mandatory in English"
+   },
+   "summary": {
+    "pt": "Diferente do português, o inglês nunca esconde o sujeito.",
+    "en": "Unlike Portuguese, English never drops the subject."
+   },
+   "explanation": {
+    "pt": "Em português, a conjugação do verbo já indica a pessoa, então dizemos 'Sou brasileiro' ou 'Estou cansado' sem o pronome. Em inglês, o verbo quase não muda, então o pronome sujeito (I, you, he, she, it, we, they) é obrigatório em todas as frases. Dizer 'Am Brazilian' é agramatical; você deve dizer 'I am Brazilian.'",
+    "en": "In Portuguese, the verb ending indicates the person, so you say 'Sou brasileiro' without the pronoun. In English, the verb barely changes, so the subject pronoun (I, you, he, she, it, we, they) is mandatory in every sentence. Saying 'Am Brazilian' is ungrammatical; you must say 'I am Brazilian.'"
+   },
+   "contrast": {
+    "pt": "Português: sujeito oculto (pro-drop). Inglês: sujeito sempre explícito.",
+    "en": "Portuguese: hidden subject (pro-drop). English: subject always explicit."
+   },
+   "examples": [
+    {
+     "l1": "Sou brasileiro.",
+     "l2": "I am Brazilian.",
+     "hint": {
+      "pt": "'I' é obrigatório",
+      "en": "'I' is mandatory"
+     }
+    },
+    {
+     "l1": "Está chovendo.",
+     "l2": "It is raining.",
+     "hint": {
+      "pt": "'it' para o clima",
+      "en": "'it' for weather"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Is very hot today.",
+    "correct": "It is very hot today.",
+    "why": {
+     "pt": "Em inglês, o verbo precisa de um sujeito. Para clima e tempo, usamos o pronome 'it'.",
+     "en": "In English, the verb needs a subject. For weather and time, we use the pronoun 'it'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Estamos prontos.'",
+     "en": "Translate: 'Estamos prontos.'"
+    },
+    "solution": "We are ready.",
+    "accepted": []
+   },
+   "tags": [
+    "personal_pronouns",
+    "subject",
+    "pro_drop"
+   ]
+  },
+  {
+   "id": "gr_a1_en_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "pt": "Possessivos: my/mine, sem concordância de gênero",
+    "en": "Possessives: my/mine, no gender agreement"
+   },
+   "summary": {
+    "pt": "O possessivo concorda com o dono, não com o objeto.",
+    "en": "Possessives agree with the owner, not the object."
+   },
+   "explanation": {
+    "pt": "Em português, o possessivo concorda com a coisa possuída: 'meu carro', 'minha casa'. Em inglês, a forma depende apenas de quem é o dono: 'my car', 'my house'. A palavra 'my' não muda se o objeto for masculino ou feminino. Cuidado com 'his' (dele) e 'her' (dela): 'his car' (o carro dele), 'her car' (o carro dela).",
+    "en": "In Portuguese, the possessive agrees with the thing owned: 'meu carro', 'minha casa'. In English, the form depends only on the owner: 'my car', 'my house'. The word 'my' does not change if the object is masculine or feminine. Watch out for 'his' (his) and 'her' (her): 'his car' (the man's car), 'her car' (the woman's car)."
+   },
+   "contrast": {
+    "pt": "Português: concorda com o objeto (meu/minha). Inglês: concorda com o dono (uma forma por pessoa).",
+    "en": "Portuguese: agrees with the object. English: agrees with the owner (one form per person)."
+   },
+   "examples": [
+    {
+     "l1": "Este é o meu carro. Esta é a minha casa.",
+     "l2": "This is my car. This is my house.",
+     "hint": {
+      "pt": "'my' não muda",
+      "en": "'my' does not change"
+     }
+    },
+    {
+     "l1": "O carro dela é vermelho.",
+     "l2": "Her car is red.",
+     "hint": {
+      "pt": "'her' para dona mulher",
+      "en": "'her' for female owner"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She lost he phone.",
+    "correct": "She lost her phone.",
+    "why": {
+     "pt": "O possessivo refere-se à dona (mulher = her), não ao objeto (celular).",
+     "en": "The possessive refers to the owner (female = her), not the object."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O nome dele é João.'",
+     "en": "Translate: 'O nome dele é João.'"
+    },
+    "solution": "His name is João.",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "my_mine",
+    "gender"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "pt": "Adjetivos: antes do substantivo, sem plural",
+    "en": "Adjectives: before the noun, no plural"
+   },
+   "summary": {
+    "pt": "O adjetivo vem antes e nunca ganha 's' no plural.",
+    "en": "Adjectives come first and never take an 's' in the plural."
+   },
+   "explanation": {
+    "pt": "Em português, o adjetivo vem depois do substantivo e concorda em número e gênero: 'carros vermelhos'. Em inglês, o adjetivo vem antes e é invariável: 'red cars'. Nunca diga 'reds cars'. A única exceção é que alguns adjetivos mudam de sentido se vierem antes ou depois, mas no nível A1, a regra é sempre: Adjetivo + Substantivo.",
+    "en": "In Portuguese, the adjective comes after the noun and agrees in number and gender: 'carros vermelhos'. In English, the adjective comes before and never changes: 'red cars'. Never say 'reds cars'. The rule is always: Adjective + Noun."
+   },
+   "contrast": {
+    "pt": "Português: Substantivo + Adjetivo (com concordância). Inglês: Adjetivo + Substantivo (invariável).",
+    "en": "Portuguese: Noun + Adjective (agrees). English: Adjective + Noun (invariable)."
+   },
+   "examples": [
+    {
+     "l1": "um carro vermelho",
+     "l2": "a red car"
+    },
+    {
+     "l1": "dois carros vermelhos",
+     "l2": "two red cars",
+     "hint": {
+      "pt": "adjetivo não vai para o plural",
+      "en": "adjective does not become plural"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I have two brothers olds.",
+    "correct": "I have two older brothers.",
+    "why": {
+     "pt": "Adjetivos em inglês nunca recebem marca de plural ('-s').",
+     "en": "Adjectives in English never take a plural marker ('-s')."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'casas grandes'",
+     "en": "Translate: 'casas grandes'"
+    },
+    "solution": "big houses",
+    "accepted": [
+     "large houses"
+    ]
+   },
+   "tags": [
+    "adjective_endings",
+    "word_order",
+    "adjectives"
+   ]
+  },
+  {
+   "id": "gr_a1_en_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "pt": "Comparação: -er/more e 'the' no superlativo",
+    "en": "Comparison: -er/more and 'the' for the superlative"
+   },
+   "summary": {
+    "pt": "maior que = taller than; o maior = the tallest.",
+    "en": "bigger than = taller than; the biggest = the tallest."
+   },
+   "explanation": {
+    "pt": "Para comparar, adjetivos curtos ganham '-er': 'taller than me'. Adjetivos longos usam 'more': 'more expensive than'. O superlativo exige o artigo 'the': 'the tallest', 'the most expensive'. Em português dizemos 'o maior', mas em inglês o 'the' é obrigatório antes do superlativo. Cuidado para não usar 'more' e '-er' juntos.",
+    "en": "For comparison, short adjectives add '-er': 'taller than me'. Longer ones take 'more': 'more expensive than'. The superlative requires the article 'the': 'the tallest', 'the most expensive'. In English, 'the' is compulsory before the superlative. Never use 'more' and '-er' together."
+   },
+   "contrast": {
+    "pt": "Português: mais... que / o mais... Inglês: -er/more + than / the + -est/most.",
+    "en": "Portuguese: mais... que / o mais... English: -er/more + than / the + -est/most."
+   },
+   "examples": [
+    {
+     "l1": "Este hotel é mais caro.",
+     "l2": "This hotel is more expensive.",
+     "hint": {
+      "pt": "adjetivo longo: more",
+      "en": "longer adjective: more"
+     }
+    },
+    {
+     "l1": "Ele é o mais alto da turma.",
+     "l2": "He is the tallest in the class.",
+     "hint": {
+      "pt": "'the' no superlativo",
+      "en": "'the' with the superlative"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "She is more taller than me.",
+    "correct": "She is taller than me.",
+    "why": {
+     "pt": "Use apenas uma marca de comparação: '-er' ou 'more', nunca os dois.",
+     "en": "Only use one comparison marker: either '-er' or 'more', never both."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O livro é mais interessante que o filme.'",
+     "en": "Translate: 'O livro é mais interessante que o filme.'"
+    },
+    "solution": "The book is more interesting than the movie.",
+    "accepted": [
+     "The book is more interesting than the film."
+    ]
+   },
+   "tags": [
+    "comparatives",
+    "superlatives",
+    "than"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "pt": "in / on / at: lugar e tempo",
+    "en": "in / on / at: place and time"
+   },
+   "summary": {
+    "pt": "O inglês separa o que está dentro, na superfície e no ponto exato.",
+    "en": "English splits container, surface and exact point."
+   },
+   "explanation": {
+    "pt": "O português usa 'em', 'no', 'na' para quase tudo. O inglês é específico: 'in' para espaços fechados ou áreas ('in the kitchen', 'in Brazil'), 'on' para superfícies e dias ('on the table', 'on Monday'), 'at' para pontos exatos e horas ('at the bus stop', 'at 8 o'clock'). Não há tradução literal do 'no/na', você precisa pensar na imagem (dentro, em cima, no ponto).",
+    "en": "Portuguese uses 'em', 'no', 'na' for almost everything. English is specific: 'in' for enclosed spaces and areas ('in the kitchen', 'in Brazil'), 'on' for surfaces and days ('on the table', 'on Monday'), 'at' for exact points and clock times ('at the bus stop', 'at 8 o'clock'). There is no literal translation of 'no/na', you must think of the image (inside, on top, at the point)."
+   },
+   "contrast": {
+    "pt": "Português: em/no/na (família única). Inglês: in (dentro), on (superfície), at (ponto).",
+    "en": "Portuguese: em/no/na (one family). English: in (inside), on (on top), at (at the point)."
+   },
+   "examples": [
+    {
+     "l1": "Eu estou na cozinha.",
+     "l2": "I am in the kitchen.",
+     "hint": {
+      "pt": "espaço fechado: in",
+      "en": "enclosed space: in"
+     }
+    },
+    {
+     "l1": "O livro está na mesa.",
+     "l2": "The book is on the table.",
+     "hint": {
+      "pt": "superfície: on",
+      "en": "surface: on"
+     }
+    },
+    {
+     "l1": "A reunião é às oito.",
+     "l2": "The meeting is at eight.",
+     "hint": {
+      "pt": "hora exata: at",
+      "en": "exact time: at"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I get up on 7 o'clock.",
+    "correct": "I get up at 7 o'clock.",
+    "why": {
+     "pt": "Horas no relógio sempre usam 'at', mesmo que o português use 'às' ou 'em'.",
+     "en": "Clock times always take 'at', even though Portuguese suggests a different preposition."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete: 'My birthday is ___ March.'",
+     "en": "Fill in: 'My birthday is ___ March.'"
+    },
+    "solution": "in",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "id": "gr_a1_en_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "pt": "Direção: 'to' e a exceção do 'home'",
+    "en": "Direction: 'to' and the 'home' exception"
+   },
+   "summary": {
+    "pt": "Use 'to' para destinos, mas nunca diga 'to home'.",
+    "en": "Use 'to' for destinations, but never say 'to home'."
+   },
+   "explanation": {
+    "pt": "Para indicar movimento para um lugar, o inglês usa 'to': 'I go to school', 'I drive to work.' O português usa 'para' ou 'a'. A grande exceção é a palavra 'home' (casa/lar). Em inglês, 'home' funciona como um advérbio de direção, então não se usa preposição: 'I go home', 'She comes home at five.'",
+    "en": "To indicate movement towards a place, English uses 'to': 'I go to school', 'I drive to work.' The big exception is the word 'home'. In English, 'home' acts as a direction adverb, so no preposition is used: 'I go home', 'She comes home at five.'"
+   },
+   "contrast": {
+    "pt": "Português: ir para casa. Inglês: go home (sem 'to').",
+    "en": "Portuguese: ir para casa. English: go home (no 'to')."
+   },
+   "examples": [
+    {
+     "l1": "Eu vou para a escola.",
+     "l2": "I go to school."
+    },
+    {
+     "l1": "Eu vou para casa agora.",
+     "l2": "I go home now.",
+     "hint": {
+      "pt": "sem 'to' antes de home",
+      "en": "no 'to' before home"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I go to home.",
+    "correct": "I go home.",
+    "why": {
+     "pt": "'home' já indica a direção. Adicionar 'to' é um erro clássico de falantes de português.",
+     "en": "'home' already indicates direction. Adding 'to' is a classic error for Portuguese speakers."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ela chega em casa às cinco.'",
+     "en": "Translate: 'Ela chega em casa às cinco.'"
+    },
+    "solution": "She comes home at five.",
+    "accepted": [
+     "She gets home at five."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "home"
+   ]
+  },
+  {
+   "id": "gr_a1_en_phr_001",
+   "level": "A1",
+   "category": "phrasal_verbs",
+   "order": 10,
+   "title": {
+    "pt": "Phrasal verbs: rotina diária (wake up, get up)",
+    "en": "Phrasal verbs: daily routine (wake up, get up)"
+   },
+   "summary": {
+    "pt": "Verbos ganham novos sentidos com pequenas partículas (up, down, on).",
+    "en": "Verbs gain new meanings with small particles (up, down, on)."
+   },
+   "explanation": {
+    "pt": "O inglês adora combinar verbos simples com preposições ou advérbios para criar novos significados. 'Wake' significa acordar (sair do sono), mas 'wake up' é o ato de despertar completamente. 'Get' tem dezenas de sentidos, mas 'get up' significa levantar-se da cama. É essencial aprender essas combinações como se fossem vocabulário novo.",
+    "en": "English loves combining simple verbs with prepositions or adverbs to create new meanings. 'Wake' means to stop sleeping, but 'wake up' is the act of fully waking. 'Get' has dozens of meanings, but 'get up' means to get out of bed. It is essential to learn these combinations as new vocabulary."
+   },
+   "contrast": {
+    "pt": "Português: verbos únicos (acordar, levantar). Inglês: verbo + partícula (wake up, get up).",
+    "en": "Portuguese: single verbs. English: verb + particle."
+   },
+   "examples": [
+    {
+     "l1": "Eu acordo às sete.",
+     "l2": "I wake up at seven.",
+     "hint": {
+      "pt": "sair do sono",
+      "en": "stop sleeping"
+     }
+    },
+    {
+     "l1": "Eu levanto da cama às sete e quinze.",
+     "l2": "I get up at seven fifteen.",
+     "hint": {
+      "pt": "sair da cama",
+      "en": "leave the bed"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "I wake from the bed.",
+    "correct": "I get up.",
+    "why": {
+     "pt": "Para a ação física de sair da cama, o phrasal verb correto é 'get up'.",
+     "en": "For the physical action of leaving the bed, the correct phrasal verb is 'get up'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu tomo banho de manhã.' (dica: take a shower / have a shower)",
+     "en": "Translate: 'Eu tomo banho de manhã.' (hint: take a shower / have a shower)"
+    },
+    "solution": "I take a shower in the morning.",
+    "accepted": [
+     "I have a shower in the morning."
+    ]
+   },
+   "tags": [
+    "phrasal_verbs",
+    "daily_routine",
+    "get_up"
+   ]
+  },
+  {
+   "id": "gr_a1_en_phr_002",
+   "level": "A1",
+   "category": "phrasal_verbs",
+   "order": 20,
+   "title": {
+    "pt": "Phrasal verbs: movimento e posição (sit down, stand up)",
+    "en": "Phrasal verbs: movement and position (sit down, stand up)"
+   },
+   "summary": {
+    "pt": "Partículas como 'down' e 'up' indicam a direção do movimento.",
+    "en": "Particles like 'down' and 'up' indicate the direction of movement."
+   },
+   "explanation": {
+    "pt": "Muitos phrasal verbs descrevem movimento físico. 'Sit' é sentar, mas 'sit down' enfatiza o movimento de descer para a cadeira. 'Stand' é ficar de pé, e 'stand up' é o ato de se levantar. Essas partículas ('down' para baixo, 'up' para cima) ajudam a visualizar a ação e são muito usadas em comandos e instruções.",
+    "en": "Many phrasal verbs describe physical movement. 'Sit' means to seat, but 'sit down' emphasises the downward movement into a chair. 'Stand' means to be on your feet, and 'stand up' is the act of rising. These particles ('down', 'up') help visualise the action and are very common in commands."
+   },
+   "contrast": {
+    "pt": "Português: sentar-se, levantar-se (pronominais). Inglês: sit down, stand up (com partícula).",
+    "en": "Portuguese: pronominal verbs. English: verb + particle."
+   },
+   "examples": [
+    {
+     "l1": "Por favor, sente-se.",
+     "l2": "Please sit down."
+    },
+    {
+     "l1": "Todos ficaram de pé.",
+     "l2": "Everyone stood up.",
+     "hint": {
+      "pt": "passado de stand up",
+      "en": "past of stand up"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sit on the chair.",
+    "correct": "Sit down on the chair.",
+    "why": {
+     "pt": "Embora 'sit' seja compreendido, 'sit down' é a forma natural e completa para o ato de sentar.",
+     "en": "While 'sit' is understood, 'sit down' is the natural and complete form for the action."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza o comando: 'Levante-se, por favor.'",
+     "en": "Translate the command: 'Levante-se, por favor.'"
+    },
+    "solution": "Stand up, please.",
+    "accepted": [
+     "Please stand up."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_en_phr_001"
+   ],
+   "tags": [
+    "phrasal_verbs",
+    "movement",
+    "sit_down"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1862 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "pt",
+  "l2": "de"
+ },
+ "ui_languages": [
+  "pt"
+ ],
+ "l1_variant": "pt-PT",
+ "l2_variant": "de-DE",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Goethe-Zertifikat A1",
+   "telc Deutsch A1",
+   "ÖSD Zertifikat A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_de_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "pt": "Primeiros passos",
+    "de": "Erste Schritte"
+   },
+   "can_do": {
+    "pt": "Compreender e formar frases simples sobre si mesmo e o dia a dia.",
+    "de": "Einfache Sätze über sich und den Alltag bilden und verstehen."
+   },
+   "exams": [
+    "Goethe-Zertifikat A1",
+    "telc Deutsch A1",
+    "ÖSD Zertifikat A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Estrutura da frase e ordem das palavras",
+    "de": "Satzbau und Wortstellung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Verbos e tempos",
+    "de": "Verben und Zeiten"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "ser/estar e ter",
+    "de": "sein und haben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "de",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "Verbos modais",
+    "de": "Modalverben"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Perguntas e negação",
+    "de": "Fragen und Verneinung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Substantivos e artigos",
+    "de": "Nomen und Artikel"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 7,
+   "scope": "de",
+   "parent": "nouns_articles",
+   "title": {
+    "pt": "Casos gramaticais (Kasus)",
+    "de": "Fälle (Kasus)"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 8,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "pt": "Determinantes e quantificadores",
+    "de": "Begleiter und Mengenwörter"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Pronomes",
+    "de": "Pronomen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Adjetivos, advérbios, comparação",
+    "de": "Adjektive, Adverbien, Steigerung"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 11,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Preposições",
+    "de": "Präpositionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 12,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "pt": "Conjunções",
+    "de": "Konjunktionen"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_de_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "pt": "Ordem fixa: o verbo na segunda posição",
+    "de": "Feste Wortstellung: Verb an zweiter Stelle"
+   },
+   "summary": {
+    "pt": "O alemão coloca o verbo conjugado sempre na segunda posição, não importa o que vem primeiro.",
+    "de": "Deutsch stellt das konjugierte Verb immer an die zweite Stelle, egal was vorne steht."
+   },
+   "explanation": {
+    "pt": "Em português, a ordem básica é Sujeito - Verbo - Objeto. Em alemão, o verbo conjugado fica fixo na segunda posição da oração principal. Se você começar a frase com o tempo ('Hoje'), o sujeito vai para depois do verbo: 'Heute gehe ich ins Kino'. Em orações subordinadas, o verbo conjugado vai para o fim.",
+    "de": "Im Portugiesischen ist die Grundordnung Subjekt - Verb - Objekt. Im Deutschen steht das konjugierte Verb fest an zweiter Stelle im Hauptsatz. Beginnst du mit der Zeit ('Heute'), rückt das Subjekt hinter das Verb: 'Heute gehe ich ins Kino'. In Nebensätzen wandert das Verb ans Ende."
+   },
+   "contrast": {
+    "pt": "Português: Sujeito - Verbo - Objeto fixo. Alemão: Verbo na posição 2 no principal, verbo no final na subordinada.",
+    "de": "Portugiesisch: starre Subjekt-Verb-Objekt-Ordnung. Deutsch: Verb an Position 2 im Hauptsatz, Verb am Ende im Nebensatz."
+   },
+   "examples": [
+    {
+     "l1": "Eu aprendo alemão todos os dias.",
+     "l2": "Ich lerne jeden Tag Deutsch.",
+     "hint": {
+      "pt": "ordem normal",
+      "de": "normale Wortstellung"
+     }
+    },
+    {
+     "l1": "Todos os dias aprendo alemão.",
+     "l2": "Jeden Tag lerne ich Deutsch.",
+     "hint": {
+      "pt": "tempo no início, verbo na 2ª posição",
+      "de": "Zeit am Anfang, Verb an Position 2"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Jeden Tag ich lerne Deutsch.",
+    "correct": "Jeden Tag lerne ich Deutsch.",
+    "why": {
+     "pt": "O verbo deve ser sempre o segundo elemento. O sujeito vai para a terceira posição.",
+     "de": "Das Verb muss immer das zweite Element sein. Das Subjekt rutscht an die dritte Position."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Amanhã eu trabalho.'",
+     "de": "Übersetze: 'Amanhã eu trabalho.'"
+    },
+    "solution": "Morgen arbeite ich.",
+    "accepted": [
+     "Ich arbeite morgen."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "v2",
+    "syntax"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "pt": "há / existem: es gibt",
+    "de": "há / existem: es gibt"
+   },
+   "summary": {
+    "pt": "Para dizer que algo existe, o alemão usa 'es gibt' com o acusativo, não 'es ist'.",
+    "de": "Um Existenz auszudrücken, nutzt Deutsch 'es gibt' mit Akkusativ, nicht 'es ist'."
+   },
+   "explanation": {
+    "pt": "Em português dizemos 'há um parque' ou 'existe um parque'. Em alemão, a expressão fixa é 'es gibt' (literalmente 'isso dá'), seguida do objeto no caso acusativo: 'Es gibt einen Park'. O verbo 'gibt' não muda, mas o artigo do substantivo masculino muda de 'der' para 'den'. No passado, usa-se 'es gab'.",
+    "de": "Im Portugiesischen sagt man 'há um parque'. Im Deutschen ist der feste Ausdruck 'es gibt', gefolgt vom Objekt im Akkusativ: 'Es gibt einen Park'. Das Verb 'gibt' bleibt gleich, aber der männliche Artikel ändert sich von 'der' zu 'den'. In der Vergangenheit heißt es 'es gab'."
+   },
+   "contrast": {
+    "pt": "Português: 'há' + substantivo invariável. Alemão: 'es gibt' + acusativo (der vira den).",
+    "de": "Portugiesisch: 'há' + unveränderliches Substantiv. Deutsch: 'es gibt' + Akkusativ (der wird zu den)."
+   },
+   "examples": [
+    {
+     "l1": "Há um supermercado perto.",
+     "l2": "Es gibt einen Supermarkt in der Nähe."
+    },
+    {
+     "l1": "Há muitos parques aqui.",
+     "l2": "Es gibt viele Parks hier."
+    },
+    {
+     "l1": "Não há tempo.",
+     "l2": "Es gibt keine Zeit."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Es ist einen Park hier.",
+    "correct": "Es gibt einen Park hier.",
+    "why": {
+     "pt": "'es ist' significa 'é/está'. Para existência, usa-se sempre 'es gibt'.",
+     "de": "'es ist' bedeutet 'é/está'. Für Existenz nutzt man immer 'es gibt'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Há um café aqui?'",
+     "de": "Übersetze: 'Há um café aqui?'"
+    },
+    "solution": "Gibt es hier ein Café?",
+    "accepted": [
+     "Gibt es ein Café hier?"
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "es_gibt",
+    "existential",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "pt": "Imperativo: sem sujeito",
+    "de": "Imperativ: ohne Subjekt"
+   },
+   "summary": {
+    "pt": "O imperativo alemão omite o pronome pessoal e o verbo vai para o início.",
+    "de": "Der deutsche Imperativ lässt das Personalpronomen weg und stellt das Verb an den Anfang."
+   },
+   "explanation": {
+    "pt": "Em português, você pode usar o verbo no imperativo com ou sem o sujeito ('Fala!' ou 'Fala tu!'). Em alemão, o pronome é sempre omitido no imperativo informal: 'Sprich!' (tu), 'Sprecht!' (vós). Para a forma de tratamento 'Sie' (o senhor/a senhora), o pronome é mantido: 'Sprechen Sie!'. A partícula 'bitte' torna o pedido mais educado.",
+    "de": "Im Portugiesischen kann man den Imperativ mit oder ohne Subjekt verwenden. Im Deutschen wird das Pronomen im informellen Imperativ immer weggelassen: 'Sprich!' (du), 'Sprecht!' (ihr). Bei der Höflichkeitsform 'Sie' bleibt das Pronomen stehen: 'Sprechen Sie!'. Das Wort 'bitte' macht die Bitte höflicher."
+   },
+   "contrast": {
+    "pt": "Português: imperativo com ou sem pronome. Alemão: sem pronome no informal (du/ihr), com 'Sie' no formal.",
+    "de": "Portugiesisch: Imperativ mit oder ohne Pronomen. Deutsch: ohne Pronomen im Informellen (du/ihr), mit 'Sie' im Formellen."
+   },
+   "examples": [
+    {
+     "l1": "Abre a porta!",
+     "l2": "Mach die Tür auf!",
+     "hint": {
+      "pt": "informal (du)",
+      "de": "informell (du)"
+     }
+    },
+    {
+     "l1": "Sentem-se, por favor.",
+     "l2": "Bitte setzen Sie sich.",
+     "hint": {
+      "pt": "formal (Sie)",
+      "de": "formell (Sie)"
+     }
+    },
+    {
+     "l1": "Não fales tão alto!",
+     "l2": "Sprich nicht so laut!",
+     "hint": {
+      "pt": "negativa com nicht",
+      "de": "Verneinung mit nicht"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Du mach die Tür auf!",
+    "correct": "Mach die Tür auf!",
+    "why": {
+     "pt": "O pronome 'du' nunca aparece no imperativo afirmativo.",
+     "de": "Das Pronomen 'du' erscheint nie im bejahten Imperativ."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Beba água, por favor.' (formal)",
+     "de": "Übersetze: 'Beba água, por favor.' (formal)"
+    },
+    "solution": "Trinken Sie bitte Wasser.",
+    "accepted": [
+     "Bitte trinken Sie Wasser."
+    ]
+   },
+   "tags": [
+    "imperative",
+    "politeness",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "pt": "e, mas, ou, porque: und, aber, oder, weil",
+    "de": "und, aber, oder, weil: Konjunktionen"
+   },
+   "summary": {
+    "pt": "'und', 'aber' e 'oder' não mudam a ordem das palavras; 'weil' manda o verbo para o fim.",
+    "de": "'und', 'aber' und 'oder' ändern die Wortstellung nicht; 'weil' schickt das Verb ans Ende."
+   },
+   "explanation": {
+    "pt": "As conjunções mais comuns são 'und' (e), 'aber' (mas) e 'oder' (ou). Elas ligam orações principais e a ordem das palavras continua normal (posição 0). Já a conjunção 'weil' (porque) introduz uma oração subordinada, o que significa que o verbo conjugado vai para a última posição da frase. O português usa 'porque' sem mudar a ordem, mas o alemão exige essa mudança.",
+    "de": "Die häufigsten Konjunktionen sind 'und', 'aber' und 'oder'. Sie verbinden Hauptsätze und lassen die normale Wortstellung (Position 0) intacta. Die Konjunktion 'weil' leitet jedoch einen Nebensatz ein, was bedeutet, dass das konjugierte Verb an die letzte Stelle des Satzes rückt. Das Portugiesische nutzt 'porque' ohne Umstellung, aber Deutsch verlangt diese Änderung."
+   },
+   "contrast": {
+    "pt": "Português: 'porque' + ordem normal. Alemão: 'weil' + verbo no final da oração.",
+    "de": "Portugiesisch: 'porque' + normale Wortstellung. Deutsch: 'weil' + Verb am Ende des Nebensatzes."
+   },
+   "examples": [
+    {
+     "l1": "Eu gosto de chá e café.",
+     "l2": "Ich mag Tee und Kaffee."
+    },
+    {
+     "l1": "Estou cansado, mas feliz.",
+     "l2": "Ich bin müde, aber glücklich."
+    },
+    {
+     "l1": "Eu aprendo alemão porque preciso dele.",
+     "l2": "Ich lerne Deutsch, weil ich es brauche.",
+     "hint": {
+      "pt": "verbo no final",
+      "de": "Verb am Ende"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich lerne Deutsch, weil ich brauche es.",
+    "correct": "Ich lerne Deutsch, weil ich es brauche.",
+    "why": {
+     "pt": "Após 'weil', o verbo conjugado deve ir para o fim da frase.",
+     "de": "Nach 'weil' muss das konjugierte Verb ans Ende des Satzes."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Fico em casa porque está a chover.'",
+     "de": "Übersetze: 'Fico em casa porque está a chover.'"
+    },
+    "solution": "Ich bleibe zu Hause, weil es regnet.",
+    "accepted": [
+     "Ich bleibe zu Hause, weil es regnet."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "conjunctions",
+    "weil",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "pt": "Presente: conjugação regular e irregular",
+    "de": "Präsens: regelmäßige und unregelmäßige Konjugation"
+   },
+   "summary": {
+    "pt": "O alemão tem terminações específicas para cada pessoa e muitos verbos mudam a vogal.",
+    "de": "Deutsch hat spezifische Endungen für jede Person und viele Verben ändern den Vokal."
+   },
+   "explanation": {
+    "pt": "No presente do indicativo, os verbos alemães ganham terminações: -e, -st, -t, -en, -t, -en (ex: ich mache, du machst, er macht). Diferente do português, onde as terminações são mais variadas, o alemão é mais previsível nos regulares. Porém, muitos verbos fortes (irregulares) mudam a vogal na segunda e terceira pessoa do singular: 'fahren' vira 'du fährst, er fährt'; 'sprechen' vira 'du sprichst, er spricht'.",
+    "de": "Im Präsens bekommen deutsche Verben Endungen: -e, -st, -t, -en, -t, -en (z. B. ich mache, du machst, er macht). Anders als im Portugiesischen sind die Endungen bei regelmäßigen Verben sehr vorhersehbar. Viele starke (unregelmäßige) Verben ändern jedoch den Vokal in der zweiten und dritten Person Singular: 'fahren' wird zu 'du fährst, er fährt'; 'sprechen' wird zu 'du sprichst, er spricht'."
+   },
+   "contrast": {
+    "pt": "Português: muitas terminações diferentes. Alemão: terminações fixas (-e, -st, -t, -en), mas com mudança de vogal nos irregulares.",
+    "de": "Portugiesisch: viele verschiedene Endungen. Deutsch: feste Endungen (-e, -st, -t, -en), aber Vokalwechsel bei unregelmäßigen Verben."
+   },
+   "examples": [
+    {
+     "l1": "Eu bebo café todas as manhãs.",
+     "l2": "Ich trinke jeden Morgen Kaffee."
+    },
+    {
+     "l1": "Ele fala alemão.",
+     "l2": "Er spricht Deutsch.",
+     "hint": {
+      "pt": "mudança de e para i",
+      "de": "Vokalwechsel e zu i"
+     }
+    },
+    {
+     "l1": "Tu vens amanhã?",
+     "l2": "Kommst du morgen?",
+     "hint": {
+      "pt": "terminação -st",
+      "de": "Endung -st"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Er spreche Deutsch.",
+    "correct": "Er spricht Deutsch.",
+    "why": {
+     "pt": "Verbos como 'sprechen' mudam a vogal e a terminação na 3ª pessoa: er spricht.",
+     "de": "Verben wie 'sprechen' wechseln den Vokal und die Endung in der 3. Person: er spricht."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Conjugue: 'du ___ (fahren) nach Berlin.'",
+     "de": "Konjugiere: 'du ___ (fahren) nach Berlin.'"
+    },
+    "solution": "fährst",
+    "accepted": []
+   },
+   "exam_focus": {
+    "pt": "A mudança de vogal nos verbos irregulares é um ponto central no A1.",
+    "de": "Der Vokalwechsel bei unregelmäßigen Verben ist ein Kernpunkt im A1-Exam."
+   },
+   "tags": [
+    "present_tense",
+    "irregular_verbs",
+    "endings"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "pt": "Verbos separáveis: o prefixo vai para o fim",
+    "de": "Trennbare Verben: das Präfix geht ans Ende"
+   },
+   "summary": {
+    "pt": "Prefixos como 'auf', 'an', 'mit' separam-se do verbo e vão para a última posição.",
+    "de": "Präfixe wie 'auf', 'an', 'mit' trennen sich vom Verb und gehen an die letzte Stelle."
+   },
+   "explanation": {
+    "pt": "O alemão possui verbos com prefixos que se separam na oração principal. O verbo conjugado fica na segunda posição, e o prefixo vai para o fim da frase. Por exemplo, 'aufstehen' (levantar-se): 'Ich stehe um 7 Uhr auf.' O português usa verbos reflexivos ou preposições, mas não separa partes do verbo. Os prefixos mais comuns são: auf, an, aus, ein, mit, zu.",
+    "de": "Deutsch hat Verben mit Präfixen, die sich im Hauptsatz trennen. Das konjugierte Verb steht an zweiter Stelle, und das Präfix geht ans Satzende. Zum Beispiel 'aufstehen' (levantar-se): 'Ich stehe um 7 Uhr auf.' Das Portugiesische nutzt reflexive Verben oder Präpositionen, trennt aber keine Verbteile. Häufige Präfixe sind: auf, an, aus, ein, mit, zu."
+   },
+   "contrast": {
+    "pt": "Português: verbo inteiro conjugado. Alemão: prefixo separável vai para o fim da oração principal.",
+    "de": "Portugiesisch: ganzes Verb wird konjugiert. Deutsch: trennbares Präfix geht ans Ende des Hauptsatzes."
+   },
+   "examples": [
+    {
+     "l1": "Eu acordo às sete horas.",
+     "l2": "Ich stehe um sieben Uhr auf."
+    },
+    {
+     "l1": "Ele chega às oito.",
+     "l2": "Er kommt um acht Uhr an."
+    },
+    {
+     "l1": "Nós fazemos as compras.",
+     "l2": "Wir kaufen ein."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich aufstehe um sieben Uhr.",
+    "correct": "Ich stehe um sieben Uhr auf.",
+    "why": {
+     "pt": "O prefixo 'auf' deve ser separado e colocado no fim da frase.",
+     "de": "Das Präfix 'auf' muss abgetrennt und ans Satzende gestellt werden."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O filme começa às 20h.'",
+     "de": "Übersetze: 'O filme começa às 20h.'"
+    },
+    "solution": "Der Film fängt um 20 Uhr an.",
+    "accepted": [
+     "Der Film beginnt um 20 Uhr."
+    ]
+   },
+   "prerequisites": [
+    "gr_a1_de_syn_001"
+   ],
+   "tags": [
+    "separable_verbs",
+    "word_order",
+    "prefixes"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "pt": "Perfeito (Passado): haben/sein + Partizip II",
+    "de": "Perfekt (Vergangenheit): haben/sein + Partizip II"
+   },
+   "summary": {
+    "pt": "O passado falado usa 'haben' ou 'sein' mais o particípio no fim da frase.",
+    "de": "Die gesprochene Vergangenheit nutzt 'haben' oder 'sein' plus Partizip am Satzende."
+   },
+   "explanation": {
+    "pt": "Para falar do passado no dia a dia, o alemão usa o Perfekt. Ele é formado pelo auxiliar 'haben' ou 'sein' na segunda posição e o Partizip II (particípio passado) no fim da frase. A maioria dos verbos usa 'haben' (ex: ich habe gemacht). Verbos de movimento ou mudança de estado usam 'sein' (ex: ich bin gegangen, ich bin aufgestanden). O particípio geralmente começa com 'ge-' e termina em '-t' ou '-en'.",
+    "de": "Um im Alltag über die Vergangenheit zu sprechen, nutzt Deutsch das Perfekt. Es wird mit dem Hilfsverb 'haben' oder 'sein' an zweiter Stelle und dem Partizip II am Satzende gebildet. Die meisten Verben nutzen 'haben' (z. B. ich habe gemacht). Verben der Bewegung oder Zustandsänderung nutzen 'sein' (z. B. ich bin gegangen, ich bin aufgestanden). Das Partizip beginnt meist mit 'ge-' und endet auf '-t' oder '-en'."
+   },
+   "contrast": {
+    "pt": "Português: Pretérito Perfeito (um só verbo). Alemão: Perfekt (dois verbos: auxiliar + particípio no fim).",
+    "de": "Portugiesisch: Pretérito Perfeito (ein einziges Verb). Deutsch: Perfekt (zwei Verben: Hilfsverb + Partizip am Ende)."
+   },
+   "examples": [
+    {
+     "l1": "Eu comprei um carro.",
+     "l2": "Ich habe ein Auto gekauft."
+    },
+    {
+     "l1": "Ela foi para Berlim.",
+     "l2": "Sie ist nach Berlin gefahren."
+    },
+    {
+     "l1": "Nós dormimos muito.",
+     "l2": "Wir haben viel geschlafen."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin ein Auto gekauft.",
+    "correct": "Ich habe ein Auto gekauft.",
+    "why": {
+     "pt": "Apenas verbos de movimento/mudança de estado usam 'sein'. 'kaufen' usa 'haben'.",
+     "de": "Nur Verben der Bewegung/Zustandsänderung nutzen 'sein'. 'kaufen' nutzt 'haben'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu bebi água.'",
+     "de": "Übersetze: 'Eu bebi água.'"
+    },
+    "solution": "Ich habe Wasser getrunken.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_vrb_001"
+   ],
+   "tags": [
+    "perfect",
+    "past_tense",
+    "participle"
+   ]
+  },
+  {
+   "id": "gr_a1_de_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "pt": "Verbos reflexivos: sich waschen vs lavar-se",
+    "de": "Reflexive Verben: sich waschen"
+   },
+   "summary": {
+    "pt": "O alemão usa pronomes reflexivos no acusativo ou dativo, muitas vezes onde o português não usa.",
+    "de": "Deutsch nutzt Reflexivpronomen im Akkusativ oder Dativ, oft wo Portugiesisch sie nicht braucht."
+   },
+   "explanation": {
+    "pt": "Muitos verbos alemães são reflexivos, exigindo o pronome 'sich' (ou mich, dich, etc.). Alguns correspondem ao português ('lavar-se' = 'sich waschen'), mas outros são reflexivos apenas em alemão, como 'sich freuen' (ficar contente) ou 'sich ärgern' (ficar zangado). O pronome reflexivo fica logo após o verbo conjugado ou após o sujeito. É importante decorar quais verbos exigem o reflexivo.",
+    "de": "Viele deutsche Verben sind reflexiv und verlangen das Pronomen 'sich' (oder mich, dich, etc.). Einige entsprechen dem Portugiesischen ('lavar-se' = 'sich waschen'), aber andere sind nur im Deutschen reflexiv, wie 'sich freuen' (ficar contente) oder 'sich ärgern' (ficar zangado). Das Reflexivpronomen steht direkt nach dem konjugierten Verb oder nach dem Subjekt. Man muss lernen, welche Verben reflexiv sind."
+   },
+   "contrast": {
+    "pt": "Português: reflexivo apenas para ações sobre si mesmo. Alemão: muitos verbos do dia a dia são obrigatoriamente reflexivos.",
+    "de": "Portugiesisch: reflexiv nur bei Handlungen an sich selbst. Deutsch: viele Alltagsverben sind zwingend reflexiv."
+   },
+   "examples": [
+    {
+     "l1": "Eu lavo-me.",
+     "l2": "Ich wasche mich."
+    },
+    {
+     "l1": "Tu ficas contente?",
+     "l2": "Freust du dich?"
+    },
+    {
+     "l1": "Ele sente-se (está sentado).",
+     "l2": "Er setzt sich."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich freue.",
+    "correct": "Ich freue mich.",
+    "why": {
+     "pt": "'freuen' no sentido de 'ficar contente' exige o pronome reflexivo 'mich'.",
+     "de": "'freuen' im Sinne von 'ficar contente' verlangt das Reflexivpronomen 'mich'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Nós sentamo-nos.'",
+     "de": "Übersetze: 'Nós sentamo-nos.'"
+    },
+    "solution": "Wir setzen uns.",
+    "accepted": []
+   },
+   "tags": [
+    "reflexive_verbs",
+    "pronouns",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "pt": "ser e estar: apenas 'sein' em alemão",
+    "de": "ser und estar: nur 'sein' im Deutschen"
+   },
+   "summary": {
+    "pt": "O alemão não distingue 'ser' e 'estar'; usa-se 'sein' para ambos.",
+    "de": "Deutsch unterscheidet nicht zwischen 'ser' und 'estar'; man nutzt 'sein' für beides."
+   },
+   "explanation": {
+    "pt": "O português tem dois verbos para estados e identidades: 'ser' (permanente) e 'estar' (temporário). O alemão fundiu ambos num único verbo: 'sein' (ich bin, du bist, er ist, wir sind). Não importa se é uma característica fixa ('Eu sou alemão' = 'Ich bin Deutscher') ou um estado passageiro ('Eu estou doente' = 'Ich bin krank'). A conjugação é irregular e deve ser memorizada.",
+    "de": "Das Portugiesische hat zwei Verben für Zustände und Identitäten: 'ser' (permanent) und 'estar' (temporär). Deutsch hat beide in einem einzigen Verb vereint: 'sein' (ich bin, du bist, er ist, wir sind). Es ist egal, ob es eine feste Eigenschaft ('Eu sou alemão' = 'Ich bin Deutscher') oder ein vorübergehender Zustand ('Eu estou doente' = 'Ich bin krank') ist. Die Konjugation ist unregelmäßig und muss auswendig gelernt werden."
+   },
+   "contrast": {
+    "pt": "Português: ser vs. estar. Alemão: apenas 'sein' para tudo.",
+    "de": "Portugiesisch: ser vs. estar. Deutsch: nur 'sein' für alles."
+   },
+   "examples": [
+    {
+     "l1": "Eu sou professor.",
+     "l2": "Ich bin Lehrer."
+    },
+    {
+     "l1": "Eu estou cansado.",
+     "l2": "Ich bin müde."
+    },
+    {
+     "l1": "Ela está em casa.",
+     "l2": "Sie ist zu Hause."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich ist müde.",
+    "correct": "Ich bin müde.",
+    "why": {
+     "pt": "A conjugação de 'sein' para 'ich' é 'bin', não 'ist'.",
+     "de": "Die Konjugation von 'sein' für 'ich' ist 'bin', nicht 'ist'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Nós estamos felizes.'",
+     "de": "Übersetze: 'Nós estamos felizes.'"
+    },
+    "solution": "Wir sind glücklich.",
+    "accepted": []
+   },
+   "exam_focus": {
+    "pt": "A conjugação de 'sein' é testada em todas as provas de A1.",
+    "de": "Die Konjugation von 'sein' wird in jeder A1-Prüfung getestet."
+   },
+   "tags": [
+    "sein",
+    "copula",
+    "ser_estar"
+   ]
+  },
+  {
+   "id": "gr_a1_de_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "pt": "ter vs. haber: estados com 'haben'",
+    "de": "ter vs. haber: Zustände mit 'haben'"
+   },
+   "summary": {
+    "pt": "Fome, sede, frio e medo usam 'haben' em alemão, não 'sein'.",
+    "de": "Hunger, Durst, Kälte und Angst nutzen im Deutschen 'haben', nicht 'sein'."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'ter fome', 'ter sede', 'ter frio', 'ter medo'. O alemão faz exatamente o mesmo com o verbo 'haben' (ich habe, du hast, er hat). É um erro comum usar 'sein' porque em inglês seria 'I am hungry'. Lembre-se: sensações físicas e emocionais básicas em alemão usam 'haben' + substantivo (Hunger, Durst, Angst, Zeit).",
+    "de": "Im Portugiesischen sagt man 'ter fome', 'ter sede', 'ter frio', 'ter medo'. Deutsch macht es mit dem Verb 'haben' (ich habe, du hast, er hat) genauso. Es ist ein häufiger Fehler, 'sein' zu benutzen, weil es im Englischen 'I am hungry' wäre. Merke: Grundlegende körperliche und emotionale Empfindungen nutzen im Deutschen 'haben' + Substantiv (Hunger, Durst, Angst, Zeit)."
+   },
+   "contrast": {
+    "pt": "Português: ter + sensação. Alemão: haben + sensação (igual ao português, diferente do inglês).",
+    "de": "Portugiesisch: ter + Empfindung. Deutsch: haben + Empfindung (wie Portugiesisch, anders als Englisch)."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho fome.",
+     "l2": "Ich habe Hunger."
+    },
+    {
+     "l1": "Ela tem medo.",
+     "l2": "Sie hat Angst."
+    },
+    {
+     "l1": "Nós temos tempo.",
+     "l2": "Wir haben Zeit."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich bin Hunger.",
+    "correct": "Ich habe Hunger.",
+    "why": {
+     "pt": "Sensações como 'Hunger' são substantivos e exigem o verbo 'haben'.",
+     "de": "Empfindungen wie 'Hunger' sind Substantive und verlangen das Verb 'haben'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Tu tens sede?'",
+     "de": "Übersetze: 'Tu tens sede?'"
+    },
+    "solution": "Hast du Durst?",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_bhv_001"
+   ],
+   "tags": [
+    "haben",
+    "states",
+    "sensations"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "pt": "Verbos modais: posição do verbo principal",
+    "de": "Modalverben: Position des Hauptverbs"
+   },
+   "summary": {
+    "pt": "O modal fica na posição 2 e o verbo principal no infinitivo vai para o fim.",
+    "de": "Das Modalverb steht an Position 2 und der Infinitiv des Hauptverbs geht ans Ende."
+   },
+   "explanation": {
+    "pt": "Os verbos modais (können, müssen, wollen, dürfen, sollen, mögen) modificam o verbo principal. Na oração principal alemã, o modal é conjugado e fica na segunda posição, enquanto o verbo principal vai para o fim da frase no infinitivo (sem 'zu'). Exemplo: 'Ich kann gut schwimmen.' Diferente do português, onde os verbos ficam juntos ('posso nadar bem'), o alemão cria uma 'moldura' (Satzklammer).",
+    "de": "Modalverben (können, müssen, wollen, dürfen, sollen, mögen) modifizieren das Hauptverb. Im deutschen Hauptsatz wird das Modalverb konjugiert und steht an zweiter Stelle, während das Hauptverb im Infinitiv (ohne 'zu') ans Satzende geht. Beispiel: 'Ich kann gut schwimmen.' Anders als im Portugiesischen, wo die Verben zusammenbleiben ('posso nadar bem'), bildet Deutsch eine 'Satzklammer'."
+   },
+   "contrast": {
+    "pt": "Português: modal + infinitivo juntos. Alemão: modal na pos. 2, infinitivo no fim.",
+    "de": "Portugiesisch: Modalverb + Infinitiv zusammen. Deutsch: Modalverb an Pos. 2, Infinitiv am Ende."
+   },
+   "examples": [
+    {
+     "l1": "Eu posso nadar.",
+     "l2": "Ich kann schwimmen."
+    },
+    {
+     "l1": "Ela tem de trabalhar.",
+     "l2": "Sie muss arbeiten."
+    },
+    {
+     "l1": "Nós queremos comer pizza.",
+     "l2": "Wir wollen Pizza essen."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich kann schwimme.",
+    "correct": "Ich kann schwimmen.",
+    "why": {
+     "pt": "O verbo principal no fim da frase fica no infinitivo puro, sem conjugação.",
+     "de": "Das Hauptverb am Satzende steht im reinen Infinitiv, ohne Konjugation."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ele pode tocar piano.'",
+     "de": "Übersetze: 'Ele pode tocar piano.'"
+    },
+    "solution": "Er kann Klavier spielen.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "word_order",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_de_mdl_002",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 20,
+   "title": {
+    "pt": "dürfen vs. können: permissão vs. habilidade",
+    "de": "dürfen vs. können: Erlaubnis vs. Fähigkeit"
+   },
+   "summary": {
+    "pt": "'dürfen' é para permissão (poder), 'können' é para habilidade (saber fazer).",
+    "de": "'dürfen' ist für Erlaubnis (poder), 'können' für Fähigkeit (saber fazer)."
+   },
+   "explanation": {
+    "pt": "O português usa 'poder' para duas coisas: habilidade ('Eu sei/posso nadar') e permissão ('Eu posso entrar?'). O alemão separa isso rigorosamente. 'können' significa ter a capacidade física ou mental de fazer algo. 'dürfen' significa ter a permissão legal ou social. 'Ich darf hier nicht rauchen' significa que é proibido. 'Ich kann hier nicht rauchen' significa que não tenho isqueiro ou não sei fumar.",
+    "de": "Das Portugiesische nutzt 'poder' für zwei Dinge: Fähigkeit ('Eu sei/posso nadar') und Erlaubnis ('Eu posso entrar?'). Deutsch trennt das streng. 'können' bedeutet die körperliche oder geistige Fähigkeit. 'dürfen' bedeutet die rechtliche oder soziale Erlaubnis. 'Ich darf hier nicht rauchen' heißt, es ist verboten. 'Ich kann hier nicht rauchen' heißt, ich habe kein Feuerzeug oder weiß nicht, wie man raucht."
+   },
+   "contrast": {
+    "pt": "Português: 'poder' para tudo. Alemão: 'können' (capacidade), 'dürfen' (permissão).",
+    "de": "Portugiesisch: 'poder' für alles. Deutsch: 'können' (Fähigkeit), 'dürfen' (Erlaubnis)."
+   },
+   "examples": [
+    {
+     "l1": "Eu sei falar alemão.",
+     "l2": "Ich kann Deutsch sprechen."
+    },
+    {
+     "l1": "Posso (tenho permissão para) abrir a janela?",
+     "l2": "Darf ich das Fenster öffnen?"
+    },
+    {
+     "l1": "Aqui não se pode (é proibido) estacionar.",
+     "l2": "Hier darf man nicht parken."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Kann ich hier rauchen? (pedindo permissão)",
+    "correct": "Darf ich hier rauchen?",
+    "why": {
+     "pt": "Para pedir permissão, usa-se 'dürfen'. 'können' perguntaria se você tem a habilidade física.",
+     "de": "Um Erlaubnis zu fragen, nutzt man 'dürfen'. 'können' würde nach der körperlichen Fähigkeit fragen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'As crianças podem (têm permissão para) brincar aqui.'",
+     "de": "Übersetze: 'As crianças podem (têm permissão para) brincar aqui.'"
+    },
+    "solution": "Die Kinder dürfen hier spielen.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_mdl_001"
+   ],
+   "tags": [
+    "modal_verbs",
+    "dürfen",
+    "können",
+    "permission"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "pt": "Perguntas: W-Fragen e Ja/Nein-Fragen",
+    "de": "Fragen: W-Fragen und Ja/Nein-Fragen"
+   },
+   "summary": {
+    "pt": "Perguntas de Sim/Não começam com o verbo; perguntas com W mantêm o verbo na 2ª posição.",
+    "de": "Ja/Nein-Fragen beginnen mit dem Verb; W-Fragen lassen das Verb an Position 2."
+   },
+   "explanation": {
+    "pt": "Em alemão, existem dois tipos principais de perguntas. As perguntas de Sim/Não (Ja/Nein-Fragen) colocam o verbo conjugado na primeira posição: 'Kommst du aus Portugal?'. As perguntas com palavra interrogativa (W-Fragen: wer, was, wo, wann, warum, wie) colocam a palavra W na primeira posição e o verbo na segunda: 'Wo wohnst du?'. O português faz o mesmo, mas o alemão não usa auxiliares como 'é que' ou 'você' obrigatoriamente.",
+    "de": "Im Deutschen gibt es zwei Hauptarten von Fragen. Ja/Nein-Fragen stellen das konjugierte Verb an die erste Position: 'Kommst du aus Portugal?'. Fragen mit Fragewort (W-Fragen: wer, was, wo, wann, warum, wie) stellen das W-Wort an die erste Position und das Verb an die zweite: 'Wo wohnst du?'. Portugiesisch macht es ähnlich, aber Deutsch braucht keine Füllwörter wie 'é que'."
+   },
+   "contrast": {
+    "pt": "Português: usa 'é que' ou entonação. Alemão: posição do verbo define o tipo de pergunta.",
+    "de": "Portugiesisch: nutzt 'é que' oder Intonation. Deutsch: Verbposition definiert die Frageart."
+   },
+   "examples": [
+    {
+     "l1": "Tu falas alemão?",
+     "l2": "Sprichst du Deutsch?"
+    },
+    {
+     "l1": "Onde moras?",
+     "l2": "Wo wohnst du?"
+    },
+    {
+     "l1": "Como te chamas?",
+     "l2": "Wie heißt du?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wo du wohnst?",
+    "correct": "Wo wohnst du?",
+    "why": {
+     "pt": "Após a palavra W, o verbo deve vir imediatamente (posição 2), seguido do sujeito.",
+     "de": "Nach dem W-Wort muss sofort das Verb kommen (Position 2), dann das Subjekt."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O que comes?'",
+     "de": "Übersetze: 'O que comes?'"
+    },
+    "solution": "Was isst du?",
+    "accepted": []
+   },
+   "tags": [
+    "questions",
+    "w_questions",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_de_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "pt": "Negação: nicht vs. kein",
+    "de": "Verneinung: nicht vs. kein"
+   },
+   "summary": {
+    "pt": "'kein' nega substantivos com artigo indefinido; 'nicht' nega o resto.",
+    "de": "'kein' verneint Nomen mit unbestimmtem Artikel; 'nicht' verneint den Rest."
+   },
+   "explanation": {
+    "pt": "A negação em alemão divide-se em duas palavras. 'kein' é a forma negativa dos artigos indefinidos (um/uma) e de substantivos sem artigo: 'Ich habe ein Auto' -> 'Ich habe kein Auto'. 'nicht' é usado para negar verbos, adjetivos, advérbios e substantivos com artigo definido: 'Ich schlafe nicht', 'Das Auto ist nicht schnell'. A posição de 'nicht' pode variar, mas geralmente fica no fim da frase ou antes de adjetivos.",
+    "de": "Die Verneinung im Deutschen teilt sich in zwei Wörter. 'kein' ist die Negation des unbestimmten Artikels (ein/eine) und von Nomen ohne Artikel: 'Ich habe ein Auto' -> 'Ich habe kein Auto'. 'nicht' wird für Verben, Adjektive, Adverbien und Nomen mit bestimmtem Artikel genutzt: 'Ich schlafe nicht', 'Das Auto ist nicht schnell'. Die Position von 'nicht' variiert, steht aber oft am Satzende oder vor Adjektiven."
+   },
+   "contrast": {
+    "pt": "Português: 'não' para tudo. Alemão: 'kein' para substantivos indefinidos, 'nicht' para o resto.",
+    "de": "Portugiesisch: 'não' für alles. Deutsch: 'kein' für unbestimmte Nomen, 'nicht' für den Rest."
+   },
+   "examples": [
+    {
+     "l1": "Eu não tenho tempo.",
+     "l2": "Ich habe keine Zeit."
+    },
+    {
+     "l1": "Eu não fumo.",
+     "l2": "Ich rauche nicht."
+    },
+    {
+     "l1": "O café não é bom.",
+     "l2": "Der Kaffee ist nicht gut."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe nicht Zeit.",
+    "correct": "Ich habe keine Zeit.",
+    "why": {
+     "pt": "'Zeit' é um substantivo sem artigo aqui, o que equivale a 'um tempo'. Usa-se 'kein'.",
+     "de": "'Zeit' ist hier ein Nomen ohne Artikel, was 'um tempo' entspricht. Man nutzt 'kein'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu não tenho um carro.'",
+     "de": "Übersetze: 'Eu não tenho um carro.'"
+    },
+    "solution": "Ich habe kein Auto.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "nicht",
+    "kein"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "pt": "Género dos substantivos: der, die, das",
+    "de": "Genus der Nomen: der, die, das"
+   },
+   "summary": {
+    "pt": "O alemão tem três géneros gramaticais que raramente coincidem com o português.",
+    "de": "Deutsch hat drei grammatische Geschlechter, die selten mit dem Portugiesischen übereinstimmen."
+   },
+   "explanation": {
+    "pt": "Todos os substantivos alemães têm um género: masculino (der), feminino (die) ou neutro (das). O género nem sempre segue a lógica biológica ou a tradução portuguesa. Por exemplo, 'a rapariga' é 'das Mädchen' (neutro), 'o sol' é 'die Sonne' (feminino) e 'a lua' é 'der Mond' (masculino). É fundamental aprender cada substantivo novo já com o seu artigo definido.",
+    "de": "Alle deutschen Nomen haben ein Geschlecht: männlich (der), weiblich (die) oder sächlich (das). Das Genus folgt selten der biologischen Logik oder der portugiesischen Übersetzung. Zum Beispiel ist 'a rapariga' 'das Mädchen' (sächlich), 'o sol' ist 'die Sonne' (weiblich) und 'a lua' ist 'der Mond' (männlich). Es ist entscheidend, jedes neue Nomen sofort mit seinem bestimmten Artikel zu lernen."
+   },
+   "contrast": {
+    "pt": "Português: masculino e feminino. Alemão: masculino, feminino e neutro, sem lógica direta.",
+    "de": "Portugiesisch: männlich und weiblich. Deutsch: männlich, weiblich und sächlich, ohne direkte Logik."
+   },
+   "examples": [
+    {
+     "l1": "O homem.",
+     "l2": "Der Mann."
+    },
+    {
+     "l1": "A mulher.",
+     "l2": "Die Frau."
+    },
+    {
+     "l1": "O livro (A criança).",
+     "l2": "Das Buch (Das Kind)."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Der Mädchen.",
+    "correct": "Das Mädchen.",
+    "why": {
+     "pt": "Substantivos terminados em '-chen' (diminutivo) são sempre neutros (das).",
+     "de": "Nomen, die auf '-chen' (Diminutiv) enden, sind immer sächlich (das)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Qual o artigo de 'Haus' (casa)?",
+     "de": "Welchen Artikel hat 'Haus'?"
+    },
+    "solution": "das",
+    "accepted": [
+     "das Haus"
+    ]
+   },
+   "exam_focus": {
+    "pt": "Saber os artigos é a base para os casos (Akkusativ/Dativ).",
+    "de": "Die Artikel zu kennen ist die Basis für die Fälle (Akkusativ/Dativ)."
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "der_die_das"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "pt": "Plural: muitas formas, sem regra única",
+    "de": "Plural: viele Formen, keine einzelne Regel"
+   },
+   "summary": {
+    "pt": "O plural alemão pode terminar em -e, -er, -n, -s ou ter Umlaut.",
+    "de": "Der deutsche Plural kann auf -e, -er, -n, -s enden oder einen Umlaut haben."
+   },
+   "explanation": {
+    "pt": "Diferente do português, onde quase tudo faz plural com '-s', o alemão tem cinco formas principais de plural. Alguns ganham '-e' (der Tag -> die Tage), outros '-n' (die Frau -> die Frauen), outros '-er' com Umlaut (der Mann -> die Männer), e palavras vindas do inglês ou francês usam '-s' (das Auto -> die Autos). O artigo no plural é sempre 'die', independentemente do género original.",
+    "de": "Anders als im Portugiesischen, wo fast alles den Plural mit '-s' bildet, hat Deutsch fünf Hauptpluralformen. Manche bekommen '-e' (der Tag -> die Tage), andere '-n' (die Frau -> die Frauen), andere '-er' mit Umlaut (der Mann -> die Männer), und Wörter aus dem Englischen oder Französischen nutzen '-s' (das Auto -> die Autos). Der Artikel im Plural ist immer 'die', egal welches Genus das Wort hatte."
+   },
+   "contrast": {
+    "pt": "Português: plural quase sempre com '-s'. Alemão: 5 terminações diferentes e Umlaut.",
+    "de": "Portugiesisch: Plural fast immer mit '-s'. Deutsch: 5 verschiedene Endungen und Umlaut."
+   },
+   "examples": [
+    {
+     "l1": "O carro - os carros.",
+     "l2": "Das Auto - die Autos."
+    },
+    {
+     "l1": "O livro - os livros.",
+     "l2": "Das Buch - die Bücher."
+    },
+    {
+     "l1": "A maçã - as maçãs.",
+     "l2": "Der Apfel - die Äpfel."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Die Autos (com pronúncia de 's' sonoro) e 'die Manns'.",
+    "correct": "Die Autos / die Männer.",
+    "why": {
+     "pt": "'Mann' faz o plural com '-er' e Umlaut: Männer. Não existe 'Manns'.",
+     "de": "'Mann' bildet den Plural mit '-er' und Umlaut: Männer. 'Manns' gibt es nicht."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Qual é o plural de 'Kind' (criança)?",
+     "de": "Was ist der Plural von 'Kind'?"
+    },
+    "solution": "die Kinder",
+    "accepted": [
+     "Kinder"
+    ]
+   },
+   "tags": [
+    "plurals",
+    "nouns",
+    "umlaut"
+   ]
+  },
+  {
+   "id": "gr_a1_de_nou_003",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 30,
+   "title": {
+    "pt": "Maiúsculas: todos os substantivos",
+    "de": "Großschreibung: alle Nomen"
+   },
+   "summary": {
+    "pt": "Em alemão, todos os substantivos começam com letra maiúscula.",
+    "de": "Im Deutschen werden alle Nomen großgeschrieben."
+   },
+   "explanation": {
+    "pt": "Uma regra de ouro da ortografia alemã é que todos os substantivos, sem exceção, são escritos com a primeira letra maiúscula. Isso ajuda muito a identificar o sujeito e o objeto na frase, já que a ordem das palavras é flexível. O português só usa maiúsculas para nomes próprios e início de frase. Se você usa um verbo como substantivo ('o nadar' -> 'das Schwimmen'), ele também fica maiúsculo.",
+    "de": "Eine goldene Regel der deutschen Rechtschreibung ist, dass alle Nomen ausnahmslos mit einem Großbuchstaben beginnen. Das hilft sehr dabei, Subjekt und Objekt im Satz zu erkennen, da die Wortstellung flexibel ist. Portugiesisch nutzt Großbuchstaben nur für Eigennamen und Satzanfänge. Wenn man ein Verb als Nomen nutzt ('o nadar' -> 'das Schwimmen'), wird es ebenfalls großgeschrieben."
+   },
+   "contrast": {
+    "pt": "Português: maiúsculas só para nomes próprios. Alemão: maiúsculas para todos os substantivos.",
+    "de": "Portugiesisch: Großbuchstaben nur für Eigennamen. Deutsch: Großbuchstaben für alle Nomen."
+   },
+   "examples": [
+    {
+     "l1": "Eu leio o livro.",
+     "l2": "Ich lese das Buch."
+    },
+    {
+     "l1": "O comer é importante.",
+     "l2": "Das Essen ist wichtig."
+    },
+    {
+     "l1": "Ela tem um cão.",
+     "l2": "Sie hat einen Hund."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe ein auto.",
+    "correct": "Ich habe ein Auto.",
+    "why": {
+     "pt": "'Auto' é um substantivo e deve ser escrito com 'A' maiúsculo.",
+     "de": "'Auto' ist ein Nomen und muss mit großem 'A' geschrieben werden."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Corrija: 'a música é boa' (die musik ist gut).",
+     "de": "Korrigiere: 'die musik ist gut'."
+    },
+    "solution": "Die Musik ist gut.",
+    "accepted": []
+   },
+   "tags": [
+    "orthography",
+    "capitalization",
+    "nouns"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "pt": "Nominativo vs. Acusativo: der vira den",
+    "de": "Nominativ vs. Akkusativ: der wird zu den"
+   },
+   "summary": {
+    "pt": "O objeto direto masculino muda de 'der' para 'den'. O resto fica igual.",
+    "de": "Das männliche direkte Objekt ändert sich von 'der' zu 'den'. Der Rest bleibt gleich."
+   },
+   "explanation": {
+    "pt": "O alemão usa casos para mostrar a função da palavra na frase. O Nominativo é o sujeito (quem faz a ação). O Acusativo é o objeto direto (quem sofre a ação). A única mudança visível no artigo definido acontece no masculino: 'der Mann' (sujeito) vira 'den Mann' (objeto). 'die Frau' e 'das Kind' não mudam. Os artigos indefinidos mudam de 'ein' para 'einen' no masculino.",
+    "de": "Deutsch nutzt Fälle, um die Funktion des Wortes im Satz zu zeigen. Der Nominativ ist das Subjekt (wer handelt). Der Akkusativ ist das direkte Objekt (wen oder was?). Die einzige sichtbare Änderung beim bestimmten Artikel passiert im Maskulinum: 'der Mann' (Subjekt) wird zu 'den Mann' (Objekt). 'die Frau' und 'das Kind' ändern sich nicht. Unbestimmte Artikel ändern sich von 'ein' zu 'einen' im Maskulinum."
+   },
+   "contrast": {
+    "pt": "Português: ordem das palavras define sujeito/objeto. Alemão: o artigo (caso) define a função.",
+    "de": "Portugiesisch: Wortstellung definiert Subjekt/Objekt. Deutsch: der Artikel (Fall) definiert die Funktion."
+   },
+   "examples": [
+    {
+     "l1": "O homem vê o cão.",
+     "l2": "Der Mann sieht den Hund."
+    },
+    {
+     "l1": "Eu tenho um irmão.",
+     "l2": "Ich habe einen Bruder."
+    },
+    {
+     "l1": "A mulher lê o jornal.",
+     "l2": "Die Frau liest die Zeitung."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe der Hund.",
+    "correct": "Ich sehe den Hund.",
+    "why": {
+     "pt": "'Hund' é masculino e é o objeto direto (acusativo), logo o artigo é 'den'.",
+     "de": "'Hund' ist maskulin und das direkte Objekt (Akkusativ), also ist der Artikel 'den'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu procuro o chaveiro.' (der Schlüssel)",
+     "de": "Übersetze: 'Eu procuro o chaveiro.' (der Schlüssel)"
+    },
+    "solution": "Ich suche den Schlüssel.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_nou_001"
+   ],
+   "exam_focus": {
+    "pt": "A distinção Nominativo/Acusativo é o erro mais comum no A1.",
+    "de": "Die Unterscheidung Nominativ/Akkusativ ist der häufigste Fehler im A1-Exam."
+   },
+   "tags": [
+    "cases",
+    "accusative",
+    "nominative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_cas_002",
+   "level": "A1",
+   "category": "cases",
+   "order": 20,
+   "title": {
+    "pt": "Dativo: o objeto indireto",
+    "de": "Dativ: das indirekte Objekt"
+   },
+   "summary": {
+    "pt": "O dativo marca a quem se dá ou diz algo. Os artigos mudam bastante.",
+    "de": "Der Dativ markiert, wem man etwas gibt oder sagt. Die Artikel ändern sich stark."
+   },
+   "explanation": {
+    "pt": "O caso Dativo é usado para o objeto indireto (a quem?). Os artigos mudam significativamente: 'der' e 'das' viram 'dem', 'die' vira 'der', e o plural 'die' vira 'den' + 'n' no substantivo. Exemplo: 'Eu dou o livro ao homem' -> 'Ich gebe dem Mann das Buch.' Muitas preposições (como 'mit', 'aus', 'bei') também exigem sempre o dativo, independentemente da lógica de movimento.",
+    "de": "Der Dativ wird für das indirekte Objekt (wem?) genutzt. Die Artikel ändern sich stark: 'der' und 'das' werden zu 'dem', 'die' wird zu 'der', und der Plural 'die' wird zu 'den' + 'n' am Nomen. Beispiel: 'Eu dou o livro ao homem' -> 'Ich gebe dem Mann das Buch.' Viele Präpositionen (wie 'mit', 'aus', 'bei') verlangen ebenfalls immer den Dativ, unabhängig von einer Bewegungslogik."
+   },
+   "contrast": {
+    "pt": "Português: usa preposição 'a' ou 'para'. Alemão: muda o artigo para o caso Dativo.",
+    "de": "Portugiesisch: nutzt Präposition 'a' oder 'para'. Deutsch: ändert den Artikel in den Dativ."
+   },
+   "examples": [
+    {
+     "l1": "Eu dou à mulher uma flor.",
+     "l2": "Ich gebe der Frau eine Blume."
+    },
+    {
+     "l1": "Eu falo com o homem.",
+     "l2": "Ich spreche mit dem Mann."
+    },
+    {
+     "l1": "Nós vamos para as crianças.",
+     "l2": "Wir gehen zu den Kindern."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich helfe der Mann.",
+    "correct": "Ich helfe dem Mann.",
+    "why": {
+     "pt": "O verbo 'helfen' exige o dativo. 'Mann' é masculino, logo 'dem'.",
+     "de": "Das Verb 'helfen' verlangt den Dativ. 'Mann' ist maskulin, also 'dem'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu ajudo a criança.' (das Kind)",
+     "de": "Übersetze: 'Eu ajudo a criança.' (das Kind)"
+    },
+    "solution": "Ich helfe dem Kind.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "cases",
+    "dative",
+    "indirect_object"
+   ]
+  },
+  {
+   "id": "gr_a1_de_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "pt": "ein vs. kein: o artigo negativo",
+    "de": "ein vs. kein: der negative Artikel"
+   },
+   "summary": {
+    "pt": "'kein' funciona exatamente como 'ein', mas nega o substantivo.",
+    "de": "'kein' funktioniert genau wie 'ein', verneint aber das Nomen."
+   },
+   "explanation": {
+    "pt": "O artigo indefinido 'ein' (um/uma) ganha um 'k' no início para formar a negação 'kein' (nenhum/ nenhuma). Ele declina-se exatamente como 'ein' nos casos Nominativo e Acusativo: 'kein' (neutro/fem), 'keinen' (masc. acusativo), 'keinem' (dativo). É usado quando você quer negar a existência de um substantivo, em vez de usar 'não' (nicht) antes do verbo.",
+    "de": "Der unbestimmte Artikel 'ein' (um/uma) bekommt ein 'k' am Anfang, um die Negation 'kein' (nenhum/nenhuma) zu bilden. Er wird im Nominativ und Akkusativ genau wie 'ein' dekliniert: 'kein' (sächlich/feminin), 'keinen' (maskulin Akkusativ), 'keinem' (Dativ). Man nutzt es, wenn man die Existenz eines Nomens verneinen will, anstatt 'nicht' vor das Verb zu setzen."
+   },
+   "contrast": {
+    "pt": "Português: 'não tenho um carro'. Alemão: 'ich habe kein Auto' (nenhum carro).",
+    "de": "Portugiesisch: 'não tenho um carro'. Deutsch: 'ich habe kein Auto' (nenhum carro)."
+   },
+   "examples": [
+    {
+     "l1": "Eu não tenho um irmão.",
+     "l2": "Ich habe keinen Bruder."
+    },
+    {
+     "l1": "Não há (nenhuma) maçã.",
+     "l2": "Es gibt keinen Apfel."
+    },
+    {
+     "l1": "Eu não bebo (nenhuma) cerveja.",
+     "l2": "Ich trinke kein Bier."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich habe nicht einen Bruder.",
+    "correct": "Ich habe keinen Bruder.",
+    "why": {
+     "pt": "Para negar um substantivo com artigo indefinido, usa-se 'kein', não 'nicht'.",
+     "de": "Um ein Nomen mit unbestimmtem Artikel zu verneinen, nutzt man 'kein', nicht 'nicht'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu não tenho tempo.'",
+     "de": "Übersetze: 'Eu não tenho tempo.'"
+    },
+    "solution": "Ich habe keine Zeit.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_qst_002"
+   ],
+   "tags": [
+    "quantifiers",
+    "kein",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "pt": "Pronomes pessoais: tu vs. você (du vs. Sie)",
+    "de": "Personalpronomen: du vs. Sie"
+   },
+   "summary": {
+    "pt": "O alemão distingue rigorosamente entre o informal 'du' e o formal 'Sie'.",
+    "de": "Deutsch unterscheidet streng zwischen dem informellen 'du' und dem formellen 'Sie'."
+   },
+   "explanation": {
+    "pt": "O português moderno (especialmente no Brasil) usa 'você' para quase tudo. O alemão mantém uma fronteira clara: 'du' (e 'ihr' no plural) é para família, amigos e crianças. 'Sie' (sempre com S maiúsculo) é para estranhos, chefes, clientes e autoridades. O pronome 'Sie' conjuga-se exatamente como 'sie' (eles), mas o verbo e o pronome são escritos com maiúscula por respeito: 'Kommen Sie?' vs 'Kommen sie?' (Eles vêm?).",
+    "de": "Das moderne Portugiesisch nutzt 'você' für fast alles. Deutsch hält eine klare Grenze: 'du' (und 'ihr' im Plural) ist für Familie, Freunde und Kinder. 'Sie' (immer mit großem S) ist für Fremde, Chefs, Kunden und Behörden. Das Pronomen 'Sie' wird genau wie 'sie' (eles) konjugiert, aber Verb und Pronomen werden aus Respekt großgeschrieben: 'Kommen Sie?' vs 'Kommen sie?' (Eles vêm?)."
+   },
+   "contrast": {
+    "pt": "Português: 'você' domina o dia a dia. Alemão: 'du' (informal) e 'Sie' (formal) são obrigatórios.",
+    "de": "Portugiesisch: 'você' dominiert den Alltag. Deutsch: 'du' (informell) und 'Sie' (formell) sind zwingend."
+   },
+   "examples": [
+    {
+     "l1": "Como te chamas?",
+     "l2": "Wie heißt du?"
+    },
+    {
+     "l1": "Como se chama (o senhor)?",
+     "l2": "Wie heißen Sie?"
+    },
+    {
+     "l1": "Vocês falam português?",
+     "l2": "Sprecht ihr Portugiesisch?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Wie heißen sie? (ao falar com um chefe)",
+    "correct": "Wie heißen Sie?",
+    "why": {
+     "pt": "Ao dirigir-se a alguém formalmente, o 'S' de 'Sie' deve ser maiúsculo.",
+     "de": "Wenn man jemanden formell anspricht, muss das 'S' von 'Sie' großgeschrieben werden."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza (formal): 'O senhor tem um caneta?'",
+     "de": "Übersetze (formell): 'O senhor tem um caneta?'"
+    },
+    "solution": "Haben Sie einen Kugelschreiber?",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "politeness",
+    "du_sie"
+   ]
+  },
+  {
+   "id": "gr_a1_de_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "pt": "Possessivos: concordam com o objeto, não com o dono",
+    "de": "Possessivartikel: stimmen mit dem Objekt überein"
+   },
+   "summary": {
+    "pt": "'mein' (meu) muda de acordo com o género e caso da coisa possuída.",
+    "de": "'mein' (meu) ändert sich je nach Genus und Fall der besessenen Sache."
+   },
+   "explanation": {
+    "pt": "Em português, 'meu' e 'minha' concordam com o objeto, mas o alemão leva isso mais longe devido aos casos. A raiz do possessivo depende do dono (ich -> mein, tu -> dein, ele -> sein, ela -> ihr). Mas a terminação depende do género e do caso do objeto possuído. Exemplo: 'Meu pai' (der Vater, Nom) é 'mein Vater'. 'Meu carro' (das Auto, Akk) é 'mein Auto'. Mas 'Eu vejo o meu pai' (der Vater, Akk) vira 'Ich sehe meinen Vater'.",
+    "de": "Im Portugiesischen stimmen 'meu' und 'minha' mit dem Objekt überein, aber Deutsch geht wegen der Fälle noch weiter. Der Stamm des Possessivartikels hängt vom Besitzer ab (ich -> mein, tu -> dein, ele -> sein, ela -> ihr). Aber die Endung hängt vom Genus und Kasus des besessenen Objekts ab. Beispiel: 'Meu pai' (der Vater, Nom) ist 'mein Vater'. 'Meu carro' (das Auto, Akk) ist 'mein Auto'. Aber 'Eu vejo o meu pai' (der Vater, Akk) wird zu 'Ich sehe meinen Vater'."
+   },
+   "contrast": {
+    "pt": "Português: meu/minha. Alemão: mein/meine/meinen, dependendo do género e caso do objeto.",
+    "de": "Portugiesisch: meu/minha. Deutsch: mein/meine/meinen, abhängig von Genus und Kasus des Objekts."
+   },
+   "examples": [
+    {
+     "l1": "O meu irmão.",
+     "l2": "Mein Bruder."
+    },
+    {
+     "l1": "A minha irmã.",
+     "l2": "Meine Schwester."
+    },
+    {
+     "l1": "Eu procuro o meu cão.",
+     "l2": "Ich suche meinen Hund."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich sehe mein Vater.",
+    "correct": "Ich sehe meinen Vater.",
+    "why": {
+     "pt": "'Vater' é masculino e está no acusativo, logo o possessivo ganha '-en'.",
+     "de": "'Vater' ist maskulin und steht im Akkusativ, also bekommt der Possessivartikel die Endung '-en'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu bebo o meu café.'",
+     "de": "Übersetze: 'Eu bebo o meu café.'"
+    },
+    "solution": "Ich trinke meinen Kaffee.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_de_cas_001"
+   ],
+   "tags": [
+    "possessives",
+    "endings",
+    "cases"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "pt": "Declinação de adjetivos: as terminações",
+    "de": "Adjektivdeklination: die Endungen"
+   },
+   "summary": {
+    "pt": "Antes do substantivo, o adjetivo ganha terminações que dependem do artigo.",
+    "de": "Vor dem Nomen bekommt das Adjektiv Endungen, die vom Artikel abhängen."
+   },
+   "explanation": {
+    "pt": "Se o adjetivo vem antes do substantivo, ele não fica invariável como em português ('o carro rápido', 'a casa rápida'). Ele ganha terminações que mostram o caso, o género e o tipo de artigo. Com artigo definido, o adjetivo geralmente leva '-e' ou '-en'. Com artigo indefinido, o adjetivo assume a terminação do artigo original. Ex: 'ein schnellES Auto' (das Auto), 'ein gutER Mann' (der Mann). É um tema complexo, mas no A1 foca-se em reconhecer o padrão básico.",
+    "de": "Steht das Adjektiv vor dem Nomen, bleibt es nicht endungslos wie im Portugiesischen ('o carro rápido', 'a casa rápida'). Es bekommt Endungen, die Kasus, Genus und Artikelart zeigen. Mit bestimmtem Artikel hat das Adjektiv meist '-e' oder '-en'. Mit unbestimmtem Artikel übernimmt das Adjektiv die Endung des Originalartikels. Z. B. 'ein schnellES Auto' (das Auto), 'ein gutER Mann' (der Mann). Es ist ein komplexes Thema, aber im A1 geht es um das Erkennen des Grundmusters."
+   },
+   "contrast": {
+    "pt": "Português: adjetivo invariável antes do nome. Alemão: adjetivo declinado.",
+    "de": "Portugiesisch: Adjektiv vor dem Nomen endungslos. Deutsch: Adjektiv wird dekliniert."
+   },
+   "examples": [
+    {
+     "l1": "O carro novo.",
+     "l2": "Das neue Auto."
+    },
+    {
+     "l1": "Um bom homem.",
+     "l2": "Ein guter Mann."
+    },
+    {
+     "l1": "Leite frio.",
+     "l2": "Kalte Milch."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ein gut Mann.",
+    "correct": "Ein guter Mann.",
+    "why": {
+     "pt": "Sem o 'der' para mostrar o masculino, o adjetivo assume o '-er'.",
+     "de": "Ohne das 'der' um das Maskulinum zu zeigen, übernimmt das Adjektiv die Endung '-er'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Uma mulher simpática.'",
+     "de": "Übersetze: 'Uma mulher simpática.'"
+    },
+    "solution": "Eine nette Frau.",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "declension",
+    "endings"
+   ]
+  },
+  {
+   "id": "gr_a1_de_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "pt": "Comparação: -er e 'als'",
+    "de": "Steigerung: -er und 'als'"
+   },
+   "summary": {
+    "pt": "Para comparar, junta-se '-er' ao adjetivo e usa-se 'als' (do que).",
+    "de": "Zum Vergleichen hängt man '-er' an das Adjektiv und nutzt 'als' (do que)."
+   },
+   "explanation": {
+    "pt": "O comparativo em alemão forma-se adicionando '-er' ao adjetivo: 'schnell' -> 'schneller'. A palavra para 'do que' é 'als'. Exemplo: 'O carro é mais rápido do que a bicicleta' -> 'Das Auto ist schneller als das Fahrrad.' Diferente do português, que usa 'mais ... que', o alemão usa apenas a terminação '-er' para adjetivos curtos. Adjetivos longos podem usar 'mehr' (mais), mas é raro no A1. O superlativo usa 'am ... -sten'.",
+    "de": "Der Komparativ im Deutschen wird gebildet, indem man '-er' an das Adjektiv hängt: 'schnell' -> 'schneller'. Das Wort für 'do que' ist 'als'. Beispiel: 'O carro é mais rápido do que a bicicleta' -> 'Das Auto ist schneller als das Fahrrad.' Anders als das Portugiesische, das 'mais ... que' nutzt, verwendet Deutsch für kurze Adjektive nur die Endung '-er'. Lange Adjektive können 'mehr' nutzen, aber das ist im A1 selten. Der Superlativ nutzt 'am ... -sten'."
+   },
+   "contrast": {
+    "pt": "Português: mais ... que. Alemão: -er + als.",
+    "de": "Portugiesisch: mais ... que. Deutsch: -er + als."
+   },
+   "examples": [
+    {
+     "l1": "Zurique é maior que Berna.",
+     "l2": "Zürich ist größer als Bern."
+    },
+    {
+     "l1": "O alemão é mais difícil.",
+     "l2": "Deutsch ist schwieriger."
+    },
+    {
+     "l1": "O meu irmão é mais velho.",
+     "l2": "Mein Bruder ist älter."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Zürich ist größer wie Bern.",
+    "correct": "Zürich ist größer als Bern.",
+    "why": {
+     "pt": "A palavra para comparação é sempre 'als', nunca 'wie' (que significa 'como').",
+     "de": "Das Wort für den Vergleich ist immer 'als', nie 'wie' (was 'como' bedeutet)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O cão é mais pequeno que o cavalo.'",
+     "de": "Übersetze: 'O cão é mais pequeno que o cavalo.'"
+    },
+    "solution": "Der Hund ist kleiner als das Pferd.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "als",
+    "adjectives"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "pt": "Lugar: in, an, auf (Wechselpräpositionen)",
+    "de": "Ort: in, an, auf (Wechselpräpositionen)"
+   },
+   "summary": {
+    "pt": "Preposições de lugar mudam de caso: Dativo para 'onde', Acusativo para 'para onde'.",
+    "de": "Wechselpräpositionen ändern den Fall: Dativ für 'wo', Akkusativ für 'wohin'."
+   },
+   "explanation": {
+    "pt": "As preposições 'in' (dentro/em), 'an' (junto a/na borda) e 'auf' (em cima de) são chamadas de 'Wechselpräpositionen'. Se indicam posição fixa (Onde? / Wo?), exigem o caso DATIVO: 'Ich bin in der Küche' (der vira der). Se indicam movimento para um destino (Para onde? / Wohin?), exigem o ACUSATIVO: 'Ich gehe in die Küche' (der vira die). O português usa a mesma preposição ('na cozinha'), mas o alemão muda o artigo.",
+    "de": "Die Präpositionen 'in' (dentro/em), 'an' (junto a/na borda) und 'auf' (em cima de) heißen 'Wechselpräpositionen'. Wenn sie eine feste Position anzeigen (Wo?), verlangen sie den DATIV: 'Ich bin in der Küche'. Wenn sie eine Bewegung Richtung Ziel anzeigen (Wohin?), verlangen sie den AKKUSATIV: 'Ich gehe in die Küche'. Portugiesisch nutzt dieselbe Präposition ('na cozinha'), aber Deutsch ändert den Artikel."
+   },
+   "contrast": {
+    "pt": "Português: preposição invariável. Alemão: Dativo (estático), Acusativo (movimento).",
+    "de": "Portugiesisch: unveränderliche Präposition. Deutsch: Dativ (statisch), Akkusativ (Bewegung)."
+   },
+   "examples": [
+    {
+     "l1": "O livro está sobre a mesa.",
+     "l2": "Das Buch liegt auf dem Tisch.",
+     "hint": {
+      "pt": "onde? dativo",
+      "de": "wo? Dativ"
+     }
+    },
+    {
+     "l1": "Eu ponho o livro sobre a mesa.",
+     "l2": "Ich lege das Buch auf den Tisch.",
+     "hint": {
+      "pt": "para onde? acusativo",
+      "de": "wohin? Akkusativ"
+     }
+    },
+    {
+     "l1": "Ele está no parque.",
+     "l2": "Er ist im (in dem) Park."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich gehe in dem Park.",
+    "correct": "Ich gehe in den Park.",
+    "why": {
+     "pt": "'gehen' indica movimento (wohin), logo exige acusativo: 'in den Park'.",
+     "de": "'gehen' zeigt eine Bewegung (wohin), also verlangt es Akkusativ: 'in den Park'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu estou no cinema.' (das Kino)",
+     "de": "Übersetze: 'Eu estou no cinema.' (das Kino)"
+    },
+    "solution": "Ich bin im (in dem) Kino.",
+    "accepted": [
+     "Ich bin in dem Kino."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "wo_wohin",
+    "dative_accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "pt": "Tempo: um, am, im",
+    "de": "Zeit: um, am, im"
+   },
+   "summary": {
+    "pt": "Horas usam 'um', dias usam 'am', meses/estações usam 'im'.",
+    "de": "Uhrzeiten nutzen 'um', Tage nutzen 'am', Monate/Jahreszeiten nutzen 'im'."
+   },
+   "explanation": {
+    "pt": "Para indicar tempo, o alemão usa três preposições principais que se fundem com o artigo 'dem'. 'um' é usado exclusivamente para horas do relógio ('um 8 Uhr'). 'am' (an dem) é usado para dias da semana, datas e partes do dia ('am Montag', 'am Morgen'). 'im' (in dem) é usado para meses, estações do ano e anos ('im Mai', 'im Winter'). O português usa 'a', 'em' ou 'no', sem uma regra tão estrita.",
+    "de": "Für Zeitangaben nutzt Deutsch drei Hauptpräpositionen, die mit dem Artikel 'dem' verschmelzen. 'um' wird ausschließlich für Uhrzeiten genutzt ('um 8 Uhr'). 'am' (an dem) wird für Wochentage, Daten und Tageszeiten genutzt ('am Montag', 'am Morgen'). 'im' (in dem) wird für Monate, Jahreszeiten und Jahre genutzt ('im Mai', 'im Winter'). Portugiesisch nutzt 'a', 'em' oder 'no', ohne so strenge Regeln."
+   },
+   "contrast": {
+    "pt": "Português: 'às 8h', 'na segunda', 'em maio'. Alemão: 'um', 'am', 'im'.",
+    "de": "Portugiesisch: 'às 8h', 'na segunda', 'em maio'. Deutsch: 'um', 'am', 'im'."
+   },
+   "examples": [
+    {
+     "l1": "A aula começa às 9 horas.",
+     "l2": "Der Unterricht beginnt um 9 Uhr."
+    },
+    {
+     "l1": "Eu trabalho à segunda-feira.",
+     "l2": "Ich arbeite am Montag."
+    },
+    {
+     "l1": "Nós viajamos no verão.",
+     "l2": "Wir reisen im Sommer."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich stehe in 7 Uhr auf.",
+    "correct": "Ich stehe um 7 Uhr auf.",
+    "why": {
+     "pt": "Horas do relógio exigem sempre a preposição 'um'.",
+     "de": "Uhrzeiten verlangen immer die Präposition 'um'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O meu aniversário é em outubro.'",
+     "de": "Übersetze: 'O meu aniversário é em outubro.'"
+    },
+    "solution": "Mein Geburtstag ist im Oktober.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "um_am_im"
+   ]
+  },
+  {
+   "id": "gr_a1_de_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "pt": "Direção: nach, zu, in",
+    "de": "Richtung: nach, zu, in"
+   },
+   "summary": {
+    "pt": "Cidades e países sem artigo usam 'nach'; pessoas e lugares específicos usam 'zu'.",
+    "de": "Städte und Länder ohne Artikel nutzen 'nach'; Personen und spezifische Orte nutzen 'zu'."
+   },
+   "explanation": {
+    "pt": "Para expressar movimento em direção a um lugar, o alemão escolhe a preposição com base no tipo de destino. 'nach' é usado para cidades, países sem artigo e pontos cardeais ('nach Berlin', 'nach Deutschland', 'nach Hause'). 'zu' é usado para pessoas, profissões e locais específicos ('zum Arzt', 'zur Schule'). 'in' é usado quando se entra num espaço fechado ('ins Kino').",
+    "de": "Um eine Richtung auszudrücken, wählt Deutsch die Präposition basierend auf dem Ziel. 'nach' wird für Städte, Länder ohne Artikel und Himmelsrichtungen genutzt ('nach Berlin', 'nach Deutschland', 'nach Hause'). 'zu' wird für Personen, Berufe und spezifische Orte genutzt ('zum Arzt', 'zur Schule'). 'in' wird genutzt, wenn man einen geschlossenen Raum betritt ('ins Kino')."
+   },
+   "contrast": {
+    "pt": "Português: 'para' ou 'a' para quase tudo. Alemão: 'nach', 'zu' ou 'in' conforme o destino.",
+    "de": "Portugiesisch: 'para' oder 'a' für fast alles. Deutsch: 'nach', 'zu' oder 'in' je nach Ziel."
+   },
+   "examples": [
+    {
+     "l1": "Eu vou para a Suíça.",
+     "l2": "Ich fahre in die Schweiz."
+    },
+    {
+     "l1": "Eu vou para Berlim.",
+     "l2": "Ich fahre nach Berlin."
+    },
+    {
+     "l1": "Eu vou ao médico.",
+     "l2": "Ich gehe zum (zu dem) Arzt."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Ich fahre zu Berlin.",
+    "correct": "Ich fahre nach Berlin.",
+    "why": {
+     "pt": "Cidades sem artigo exigem 'nach'. 'zu' é errado aqui.",
+     "de": "Städte ohne Artikel verlangen 'nach'. 'zu' ist hier falsch."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu vou para casa.'",
+     "de": "Übersetze: 'Eu vou para casa.'"
+    },
+    "solution": "Ich gehe nach Hause.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "nach_zu"
+   ]
+  }
+ ]
+}

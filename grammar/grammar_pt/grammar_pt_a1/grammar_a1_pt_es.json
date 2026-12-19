@@ -1,0 +1,1886 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "pt",
+  "l2": "es"
+ },
+ "ui_languages": [
+  "pt"
+ ],
+ "l1_variant": "pt-PT",
+ "l2_variant": "es-ES",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "DELE A1",
+   "SIELE Global A1"
+  ]
+ },
+ "field_docs": {
+  "id": "stabil, eindeutig, nie wiederverwenden. Empfehlung: L2-Präfix, z. B. gr_a1_es_syn_001 (Fortschritts-Schlüssel)",
+  "level": "CEFR-Stufe, z. B. A1",
+  "category": "ID einer Kategorie aus categories",
+  "order": "Sortierung innerhalb der Kategorie, in 10er-Schritten",
+  "title": "UI-Titel, keyed by ui_languages",
+  "summary": "Ein Satz für die Listenansicht, keyed by ui_languages",
+  "explanation": "Ausführliche Erklärung, keyed by ui_languages",
+  "contrast": "Kernunterschied L1 - L2, keyed by ui_languages",
+  "examples": "Liste aus {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct in L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "optional, IDs von Blöcken, die vorher gelesen sein sollten",
+  "exam_focus": "optional, Prüfungshinweis, keyed by ui_languages",
+  "tags": "freie Schlagworte für Filter/Suche"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "pt": "Primeiros passos",
+    "es": "Principiante"
+   },
+   "can_do": {
+    "pt": "Compreender e formar frases simples sobre si mesmo e o dia a dia.",
+    "es": "Comprender y formar frases sencillas sobre uno mismo y la vida cotidiana."
+   },
+   "exams": [
+    "DELE A1",
+    "SIELE Global A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Estrutura frasal e ordem das palavras",
+    "es": "Estructura de la oración y orden de las palabras"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Verbos e tempos verbais",
+    "es": "Verbos y tiempos verbales"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "es",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "ser, estar e tener",
+    "es": "ser, estar y tener"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "shared",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "Verbos modais",
+    "es": "Verbos modales"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Perguntas e negação",
+    "es": "Preguntas y negación"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Substantivos e artigos",
+    "es": "Sustantivos y artículos"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "pt": "Determinantes e quantificadores",
+    "es": "Determinantes y cuantificadores"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Pronomes",
+    "es": "Pronombres"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Adjetivos, advérbios e comparação",
+    "es": "Adjetivos, adverbios y comparación"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Preposições",
+    "es": "Preposiciones"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "pt": "Conjunções",
+    "es": "Conjunciones"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "personal_a",
+   "order": 12,
+   "scope": "es",
+   "parent": null,
+   "title": {
+    "pt": "O 'a' pessoal (objeto direto animado)",
+    "es": "El 'a' personal (objeto directo animado)"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_es_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "pt": "Ordem SVO e omissão do sujeito",
+    "es": "Orden SVO y omisión del sujeto"
+   },
+   "summary": {
+    "pt": "O espanhol omite o sujeito com frequência, mas a ordem básica é rígida.",
+    "es": "El español omite el sujeto con frecuencia, pero el orden básico es rígido."
+   },
+   "explanation": {
+    "pt": "Em espanhol, os verbos já indicam a pessoa, por isso os pronomes (yo, tú, él) são frequentemente omitidos. A ordem padrão é Sujeito - Verbo - Objeto. Diferente do português brasileiro, onde o advérbio pode ficar entre o verbo e o objeto, em espanhol o advérbio geralmente vai antes do verbo ou no final da frase.",
+    "es": "En español, los verbos ya indican la persona, por lo que los pronombres (yo, tú, él) se omiten con frecuencia. El orden estándar es Sujeto - Verbo - Objeto. A diferencia del portugués brasileño, donde el adverbio puede ir entre el verbo y el objeto, en español el adverbio suele ir antes del verbo o al final de la frase."
+   },
+   "contrast": {
+    "pt": "Português: sujeito frequentemente explícito, advérbios mais flexíveis. Espanhol: sujeito oculto (pro-drop), advérbios antes do verbo ou no fim.",
+    "es": "Portugués: sujeto a menudo explícito, adverbios más flexibles. Español: sujeto oculto (pro-drop), adverbios antes del verbo o al final."
+   },
+   "examples": [
+    {
+     "l1": "Eu como uma maçã.",
+     "l2": "Como una manzana.",
+     "hint": {
+      "pt": "sujeito oculto",
+      "es": "sujeto oculto"
+     }
+    },
+    {
+     "l1": "Eu sempre estudo.",
+     "l2": "Siempre estudio.",
+     "hint": {
+      "pt": "advérbio antes do verbo",
+      "es": "adverbio antes del verbo"
+     }
+    },
+    {
+     "l1": "Hoje eu trabalho.",
+     "l2": "Hoy trabajo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Como siempre manzanas.",
+    "correct": "Siempre como manzanas.",
+    "why": {
+     "pt": "O advérbio de frequência não separa o verbo do objeto direto em espanhol.",
+     "es": "El adverbio de frecuencia no separa el verbo del objeto directo en español."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu sempre bebo café.'",
+     "es": "Traduce: 'Eu sempre bebo café.'"
+    },
+    "solution": "Siempre bebo café.",
+    "accepted": []
+   },
+   "tags": [
+    "word_order",
+    "pro_drop",
+    "adverb_placement"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "pt": "Frases existenciais: 'hay' vs 'há/tem'",
+    "es": "Oraciones existenciales: 'hay' vs 'há/tem'"
+   },
+   "summary": {
+    "pt": "Para dizer que algo existe, o espanhol usa apenas 'hay'.",
+    "es": "Para decir que algo existe, el español usa solo 'hay'."
+   },
+   "explanation": {
+    "pt": "O português usa 'há' (formal) ou 'tem' (informal) para indicar existência. O espanhol usa exclusivamente a forma impessoal 'hay' (do verbo haber). Não se usa 'tener' (ter) nem 'ser/estar' para expressar que algo existe em um lugar. 'Hay' é invariável e serve para singular e plural.",
+    "es": "El portugués usa 'há' (formal) o 'tem' (informal) para indicar existencia. El español usa exclusivamente la forma impersonal 'hay' (del verbo haber). No se usa 'tener' ni 'ser/estar' para expresar que algo existe en un lugar. 'Hay' es invariable y sirve para singular y plural."
+   },
+   "contrast": {
+    "pt": "Português: há/tem + substantivo. Espanhol: hay + substantivo (nunca 'tiene' ou 'es').",
+    "es": "Portugués: há/tem + sustantivo. Español: hay + sustantivo (nunca 'tiene' o 'es')."
+   },
+   "examples": [
+    {
+     "l1": "Há um parque aqui.",
+     "l2": "Hay un parque aquí."
+    },
+    {
+     "l1": "Tem muitas pessoas.",
+     "l2": "Hay muchas personas.",
+     "hint": {
+      "pt": "plural continua 'hay'",
+      "es": "plural sigue siendo 'hay'"
+     }
+    },
+    {
+     "l1": "Não há tempo.",
+     "l2": "No hay tiempo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tiene un problema.",
+    "correct": "Hay un problema.",
+    "why": {
+     "pt": "'Tener' indica posse, não existência. Para 'existe', use sempre 'hay'.",
+     "es": "'Tener' indica posesión, no existencia. Para 'existe', usa siempre 'hay'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Há dois livros na mesa.'",
+     "es": "Traduce: 'Há dois livros na mesa.'"
+    },
+    "solution": "Hay dos libros en la mesa.",
+    "accepted": []
+   },
+   "tags": [
+    "existential",
+    "hay",
+    "haber"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "pt": "Imperativo: afirmações e proibições",
+    "es": "Imperativo: afirmaciones y prohibiciones"
+   },
+   "summary": {
+    "pt": "O imperativo espanhol tem formas próprias e usa 'no' + subjuntivo para proibir.",
+    "es": "El imperativo español tiene formas propias y usa 'no' + subjuntivo para prohibir."
+   },
+   "explanation": {
+    "pt": "Para ordens afirmativas informais (tú), o espanhol usa a terceira pessoa do singular do presente (¡Habla!). Para proibições, usa-se 'no' seguido do subjuntivo presente (¡No hables!). No português, o imperativo negativo e afirmativo para 'você' costuma usar o subjuntivo, mas em espanhol a distinção é rigorosa no nível A1.",
+    "es": "Para órdenes afirmativas informales (tú), el español usa la tercera persona del singular del presente (¡Habla!). Para prohibiciones, se usa 'no' seguido del subjuntivo presente (¡No hables!). En portugués, el imperativo negativo y afirmativo para 'você' suele usar el subjuntivo, pero en español la distinción es rigurosa en el nivel A1."
+   },
+   "contrast": {
+    "pt": "Português: Fale! / Não fale! Espanhol: ¡Habla! (afirmativo) / ¡No hables! (negativo).",
+    "es": "Portugués: Fale! / Não fale! Español: ¡Habla! (afirmativo) / ¡No hables! (negativo)."
+   },
+   "examples": [
+    {
+     "l1": "Abre a porta!",
+     "l2": "¡Abre la puerta!"
+    },
+    {
+     "l1": "Não fume aqui.",
+     "l2": "¡No fumes aquí!",
+     "hint": {
+      "pt": "'no' + subjuntivo",
+      "es": "'no' + subjuntivo"
+     }
+    },
+    {
+     "l1": "Coma isso.",
+     "l2": "Come esto."
+    }
+   ],
+   "pitfall": {
+    "wrong": "¡No habla aquí!",
+    "correct": "¡No hables aquí!",
+    "why": {
+     "pt": "A negação no imperativo 'tú' exige a forma do subjuntivo (-es para verbos -ar).",
+     "es": "La negación en el imperativo 'tú' exige la forma del subjuntivo (-es para verbos -ar)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza a proibição: 'Não cantes.'",
+     "es": "Traduce la prohibición: 'Não cantes.'"
+    },
+    "solution": "¡No cantes!",
+    "accepted": []
+   },
+   "tags": [
+    "imperative",
+    "subjunctive",
+    "commands"
+   ]
+  },
+  {
+   "id": "gr_a1_es_syn_004",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 40,
+   "title": {
+    "pt": "Posição dos pronomes oblíquos",
+    "es": "Posición de los pronombres átonos"
+   },
+   "summary": {
+    "pt": "Pronomes como 'me', 'te', 'lo' vão antes do verbo conjugado.",
+    "es": "Los pronombres como 'me', 'te', 'lo' van antes del verbo conjugado."
+   },
+   "explanation": {
+    "pt": "Em espanhol, os pronomes de objeto (me, te, lo, la, le, nos, os, los, las, les) são colocados estritamente antes do verbo conjugado. Diferente do português europeu, onde a ênclise (verbo + pronome) é comum (ex: amo-te), o espanhol padrão exige a próclise (te amo). A única exceção no A1 é o imperativo afirmativo, onde o pronome é soldado ao final do verbo (¡Dímelo!).",
+    "es": "En español, los pronombres de objeto (me, te, lo, la, le, nos, os, los, las, les) se colocan estrictamente antes del verbo conjugado. A diferencia del portugués europeo, donde la enclisis (verbo + pronombre) es común (ej: amo-te), el español estándar exige la proclisis (te amo). La única excepción en A1 es el imperativo afirmativo, donde el pronombre se suelda al final del verbo (¡Dímelo!)."
+   },
+   "contrast": {
+    "pt": "Português: amo-te / te amo. Espanhol: te amo (conjugado) / ¡Ámame! (imperativo).",
+    "es": "Portugués: amo-te / te amo. Español: te amo (conjugado) / ¡Ámame! (imperativo)."
+   },
+   "examples": [
+    {
+     "l1": "Eu te amo.",
+     "l2": "Te amo."
+    },
+    {
+     "l1": "Ela me liga.",
+     "l2": "Ella me llama."
+    },
+    {
+     "l1": "Compre-o!",
+     "l2": "¡Cómpralo!",
+     "hint": {
+      "pt": "imperativo com pronome no fim",
+      "es": "imperativo con pronombre al final"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Amo te mucho.",
+    "correct": "Te amo mucho.",
+    "why": {
+     "pt": "Pronomes oblíquos átonos precedem o verbo conjugado, não o seguem.",
+     "es": "Los pronombres átonos preceden al verbo conjugado, no lo siguen."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu o tenho.'",
+     "es": "Traduce: 'Eu o tenho.'"
+    },
+    "solution": "Lo tengo.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_es_syn_001"
+   ],
+   "tags": [
+    "pronouns",
+    "proclisis",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_es_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "pt": "y, pero, o, porque",
+    "es": "y, pero, o, porque"
+   },
+   "summary": {
+    "pt": "As conjunções básicas são quase idênticas, mas atenção à ortografia e acentuação.",
+    "es": "Las conjunciones básicas son casi idénticas, pero atención a la ortografía y acentuación."
+   },
+   "explanation": {
+    "pt": "'e' torna-se 'y' (ex: Pedro y María). A conjunção 'o' (ou) mantém-se, mas muda para 'u' antes de palavras que começam com 'o' ou 'ho' (ex: siete u ocho). 'Porque' (resposta) escreve-se junto e sem acento, enquanto 'por qué' (pergunta) é separado e com acento.",
+    "es": "'e' se convierte en 'y' (ej: Pedro y María). La conjunción 'o' (ou) se mantiene, pero cambia a 'u' antes de palabras que empiezan por 'o' o 'ho' (ej: siete u ocho). 'Porque' (respuesta) se escribe junto y sin tilde, mientras que 'por qué' (pregunta) es separado y con tilde."
+   },
+   "contrast": {
+    "pt": "Português: e, ou, porque / por quê. Espanhol: y, o/u, porque / por qué.",
+    "es": "Portugués: e, ou, porque / por quê. Español: y, o/u, porque / por qué."
+   },
+   "examples": [
+    {
+     "l1": "Pedro e Inés.",
+     "l2": "Pedro y Inés."
+    },
+    {
+     "l1": "Sete ou oito.",
+     "l2": "Siete u ocho.",
+     "hint": {
+      "pt": "'o' vira 'u' antes de 'o'",
+      "es": "'o' cambia a 'u' antes de 'o'"
+     }
+    },
+    {
+     "l1": "Por que você estuda? Porque gosto.",
+     "l2": "¿Por qué estudias? Porque me gusta."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Siete o ocho.",
+    "correct": "Siete u ocho.",
+    "why": {
+     "pt": "Para evitar o som duplo 'o-o', o espanhol usa 'u' antes de 'o' ou 'ho'.",
+     "es": "Para evitar el sonido doble 'o-o', el español usa 'u' antes de 'o' o 'ho'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete: '¿___ estás aquí?'",
+     "es": "Completa: '¿___ estás aquí?'"
+    },
+    "solution": "Por qué",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "spelling",
+    "porque"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "pt": "Presente do indicativo e irregularidades comuns",
+    "es": "Presente de indicativo e irregularidades comunes"
+   },
+   "summary": {
+    "pt": "A conjugação é similar, mas o 'eu' (yo) tem muitas irregularidades (hago, tengo, salgo).",
+    "es": "La conjugación es similar, pero el 'yo' tiene muchas irregularidades (hago, tengo, salgo)."
+   },
+   "explanation": {
+    "pt": "Os verbos regulares em -ar, -er, -ir seguem padrões muito próximos ao português. A grande diferença no nível A1 está na primeira pessoa do singular (yo). Muitos verbos comuns sofrem alterações: 'hacer' vira 'hago', 'tener' vira 'tengo', 'salir' vira 'salgo', 'poner' vira 'pongo'. Além disso, verbos com ditongo (e->ie, o->ue) mudam em todas as pessoas, exceto 'nosotros' e 'vosotros' (ex: querer -> quiero, quieres, quiere, queremos, queréis, quieren).",
+    "es": "Los verbos regulares en -ar, -er, -ir siguen patrones muy cercanos al portugués. La gran diferencia en el nivel A1 está en la primera persona del singular (yo). Muchos verbos comunes sufren alteraciones: 'hacer' se vuelve 'hago', 'tener' se vuelve 'tengo', 'salir' se vuelve 'salgo', 'poner' se vuelve 'pongo'. Además, los verbos con diptongo (e->ie, o->ue) cambian en todas las personas, excepto 'nosotros' y 'vosotros' (ej: querer -> quiero, quieres, quiere, queremos, queréis, quieren)."
+   },
+   "contrast": {
+    "pt": "Português: faço, tenho, saio. Espanhol: hago, tengo, salgo (mudança consonantal no 'yo').",
+    "es": "Portugués: faço, tenho, saio. Español: hago, tengo, salgo (cambio consonántico en 'yo')."
+   },
+   "examples": [
+    {
+     "l1": "Eu faço a comida.",
+     "l2": "Yo hago la comida.",
+     "hint": {
+      "pt": "fazer -> hago",
+      "es": "hacer -> hago"
+     }
+    },
+    {
+     "l1": "Eu tenho um carro.",
+     "l2": "Tengo un coche."
+    },
+    {
+     "l1": "Eu saio às oito.",
+     "l2": "Salgo a las ocho."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yo faco la tarea.",
+    "correct": "Yo hago la tarea.",
+    "why": {
+     "pt": "O verbo 'hacer' é altamente irregular na primeira pessoa: 'hago', não 'faco'.",
+     "es": "El verbo 'hacer' es altamente irregular en la primera persona: 'hago', no 'faco'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Conjugar 'tener' para 'yo': 'Yo ___ un libro.'",
+     "es": "Conjugar 'tener' para 'yo': 'Yo ___ un libro.'"
+    },
+    "solution": "tengo",
+    "accepted": []
+   },
+   "exam_focus": {
+    "pt": "As irregularidades da primeira pessoa (yo) são centrais nas provas A1.",
+    "es": "Las irregularidades de la primera persona (yo) son centrales en los exámenes A1."
+   },
+   "tags": [
+    "present_tense",
+    "irregular_verbs",
+    "yo_form"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "pt": "Verbos tipo 'gustar' (Me gusta vs Eu gosto)",
+    "es": "Verbos tipo 'gustar' (Me gusta vs Eu gosto)"
+   },
+   "summary": {
+    "pt": "O espanhol inverte a lógica: a coisa agrada a pessoa.",
+    "es": "El español invierte la lógica: la cosa agrada a la persona."
+   },
+   "explanation": {
+    "pt": "Em português dizemos 'Eu gosto de maçãs'. Em espanhol, a estrutura literal é 'Maçãs agradam a mim': 'Me gustan las manzanas'. O verbo 'gustar' concorda com a coisa que agrada (singular ou plural). O pronome de objeto indireto (me, te, le, nos, os, les) é obrigatório para indicar quem sente o gosto.",
+    "es": "En portugués decimos 'Eu gosto de maçãs'. En español, la estructura literal es 'Manzanas agradan a mí': 'Me gustan las manzanas'. El verbo 'gustar' concuerda con la cosa que agrada (singular o plural). El pronombre de objeto indirecto (me, te, le, nos, os, les) es obligatorio para indicar quién siente el gusto."
+   },
+   "contrast": {
+    "pt": "Português: Sujeito (Eu) + gostar de + Objeto. Espanhol: Objeto (Sujeito real) + gustar + a + Pessoa.",
+    "es": "Portugués: Sujeito (Eu) + gostar de + Objeto. Español: Objeto (Sujeto real) + gustar + a + Persona."
+   },
+   "examples": [
+    {
+     "l1": "Eu gosto de café.",
+     "l2": "Me gusta el café."
+    },
+    {
+     "l1": "Nós gostamos dos livros.",
+     "l2": "Nos gustan los libros.",
+     "hint": {
+      "pt": "plural: gustan",
+      "es": "plural: gustan"
+     }
+    },
+    {
+     "l1": "Ela gosta de você.",
+     "l2": "Le gustas tú.",
+     "hint": {
+      "pt": "você é o sujeito real",
+      "es": "tú eres el sujeto real"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Yo gusto las manzanas.",
+    "correct": "Me gustan las manzanas.",
+    "why": {
+     "pt": "'Gustar' funciona como 'agradar'. Você não 'gosta' a coisa, a coisa 'agrada' você.",
+     "es": "'Gustar' funciona como 'agradar'. Tú no 'gustas' la cosa, la cosa te 'agrada'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu gosto muito de cães.'",
+     "es": "Traduce: 'Eu gosto muito de cães.'"
+    },
+    "solution": "Me gustan mucho los perros.",
+    "accepted": []
+   },
+   "tags": [
+    "gustar",
+    "indirect_object",
+    "verb_logic"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "pt": "Futuro próximo: 'ir a' + infinitivo",
+    "es": "Futuro próximo: 'ir a' + infinitivo"
+   },
+   "summary": {
+    "pt": "O espanhol exige a preposição 'a' entre o verbo ir e o infinitivo.",
+    "es": "El español exige la preposición 'a' entre el verbo ir y el infinitivo."
+   },
+   "explanation": {
+    "pt": "Para expressar o futuro próximo, o português usa 'ir' + infinitivo ('Vou comer'). O espanhol usa a mesma lógica, mas insere a preposição 'a' obrigatoriamente: 'ir a' + infinitivo ('Voy a comer'). O verbo 'ir' é irregular no presente (voy, vas, va, vamos, vais, van).",
+    "es": "Para expresar el futuro próximo, el portugués usa 'ir' + infinitivo ('Vou comer'). El español usa la misma lógica, pero inserta la preposición 'a' obligatoriamente: 'ir a' + infinitivo ('Voy a comer'). El verbo 'ir' es irregular en el presente (voy, vas, va, vamos, vais, van)."
+   },
+   "contrast": {
+    "pt": "Português: Vou estudar. Espanhol: Voy a estudiar.",
+    "es": "Portugués: Vou estudar. Español: Voy a estudiar."
+   },
+   "examples": [
+    {
+     "l1": "Eu vou viajar amanhã.",
+     "l2": "Voy a viajar mañana."
+    },
+    {
+     "l1": "Nós vamos comer pizza.",
+     "l2": "Vamos a comer pizza."
+    },
+    {
+     "l1": "Eles vão dormir.",
+     "l2": "Van a dormir."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Voy estudio español.",
+    "correct": "Voy a estudiar español.",
+    "why": {
+     "pt": "Falta a preposição 'a' e o verbo principal deve estar no infinitivo.",
+     "es": "Falta la preposición 'a' y el verbo principal debe estar en infinitivo."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ela vai trabalhar.'",
+     "es": "Traduce: 'Ela vai trabalhar.'"
+    },
+    "solution": "Va a trabajar.",
+    "accepted": []
+   },
+   "tags": [
+    "future",
+    "ir_a",
+    "periphrasis"
+   ]
+  },
+  {
+   "id": "gr_a1_es_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "pt": "Verbos reflexivos (llamarse, levantarse)",
+    "es": "Verbos reflexivos (llamarse, levantarse)"
+   },
+   "summary": {
+    "pt": "Ações feitas a si mesmo exigem o pronome reflexivo (me, te, se).",
+    "es": "Las acciones hechas a uno mismo exigen el pronombre reflexivo (me, te, se)."
+   },
+   "explanation": {
+    "pt": "Verbos que indicam rotina ou ações sobre o próprio sujeito são reflexivos em espanhol e terminam em '-se' no infinitivo (llamarse, levantarse, ducharse). Na conjugação, o pronome reflexivo (me, te, se, nos, os, se) é obrigatório e precede o verbo conjugado. Dizer apenas 'Llamo Juan' significa 'Eu chamo o Juan' (outra pessoa).",
+    "es": "Los verbos que indican rutina o acciones sobre el propio sujeto son reflexivos en español y terminan en '-se' en el infinitivo (llamarse, levantarse, ducharse). En la conjugación, el pronombre reflexivo (me, te, se, nos, os, se) es obligatorio y precede al verbo conjugado. Decir solo 'Llamo Juan' significa 'Eu chamo o João' (otra persona)."
+   },
+   "contrast": {
+    "pt": "Português: Eu me chamo / Eu me levanto. Espanhol: Me llamo / Me levanto.",
+    "es": "Portugués: Eu me chamo / Eu me levanto. Español: Me llamo / Me levanto."
+   },
+   "examples": [
+    {
+     "l1": "Eu me chamo Ana.",
+     "l2": "Me llamo Ana."
+    },
+    {
+     "l1": "Nós nos levantamos às sete.",
+     "l2": "Nos levantamos a las siete."
+    },
+    {
+     "l1": "Você se ducha de manhã?",
+     "l2": "¿Te duchas por la mañana?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Llamo Carlos.",
+    "correct": "Me llamo Carlos.",
+    "why": {
+     "pt": "Sem o 'me', o verbo perde o sentido reflexivo e passa a significar que você está chamando outra pessoa.",
+     "es": "Sin el 'me', el verbo pierde el sentido reflexivo y pasa a significar que estás llamando a otra persona."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eles se lavam.'",
+     "es": "Traduce: 'Eles se lavam.'"
+    },
+    "solution": "Se lavan.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_es_syn_004"
+   ],
+   "tags": [
+    "reflexive_verbs",
+    "daily_routine",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_es_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "pt": "Ser vs Estar (Diferenças sutis em relação ao PT)",
+    "es": "Ser vs Estar (Diferencias sutiles con el PT)"
+   },
+   "summary": {
+    "pt": "Estado civil e eventos usam 'estar' em espanhol, mas 'ser' em português.",
+    "es": "El estado civil y los eventos usan 'estar' en español, pero 'ser' en portugués."
+   },
+   "explanation": {
+    "pt": "Ambos os idiomas usam 'ser' para características permanentes e 'estar' para estados temporários ou localização. Porém, há diferenças cruciais no A1: em espanhol, o estado civil usa 'estar' (Estoy casado / soltero), enquanto o português usa 'ser'. Além disso, eventos acontecendo em um lugar usam 'ser' em espanhol (La fiesta es en mi casa), mas 'estar' ou 'ser' dependendo do foco em português.",
+    "es": "Ambos idiomas usan 'ser' para características permanentes y 'estar' para estados temporales o ubicación. Sin embargo, hay diferencias cruciales en A1: en español, el estado civil usa 'estar' (Estoy casado / soltero), mientras que el portugués usa 'ser'. Además, los eventos ocurriendo en un lugar usan 'ser' en español (La fiesta es en mi casa), pero 'estar' o 'ser' dependiendo del foco en portugués."
+   },
+   "contrast": {
+    "pt": "Português: Sou casado. / A festa é em casa. Espanhol: Estoy casado. / La fiesta es en mi casa.",
+    "es": "Portugués: Sou casado. / A festa é em casa. Español: Estoy casado. / La fiesta es en mi casa."
+   },
+   "examples": [
+    {
+     "l1": "Eu sou solteiro.",
+     "l2": "Estoy soltero.",
+     "hint": {
+      "pt": "estado civil = estar",
+      "es": "estado civil = estar"
+     }
+    },
+    {
+     "l1": "A reunião é no escritório.",
+     "l2": "La reunión es en la oficina.",
+     "hint": {
+      "pt": "evento = ser",
+      "es": "evento = ser"
+     }
+    },
+    {
+     "l1": "Eu estou cansado.",
+     "l2": "Estoy cansado."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Soy casado.",
+    "correct": "Estoy casado.",
+    "why": {
+     "pt": "Em espanhol, o estado civil é considerado uma condição mutável, logo exige 'estar'.",
+     "es": "En español, el estado civil se considera una condición mutable, por lo que exige 'estar'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Nós somos divorciados.'",
+     "es": "Traduce: 'Nós somos divorciados.'"
+    },
+    "solution": "Estamos divorciados.",
+    "accepted": []
+   },
+   "exam_focus": {
+    "pt": "A distinção ser/estar em estados civis é um teste clássico no DELE A1.",
+    "es": "La distinción ser/estar en estados civiles es una prueba clásica en el DELE A1."
+   },
+   "tags": [
+    "ser_vs_estar",
+    "marital_status",
+    "events"
+   ]
+  },
+  {
+   "id": "gr_a1_es_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "pt": "'Tener' para estados físicos e emocionais",
+    "es": "'Tener' para estados físicos y emocionales"
+   },
+   "summary": {
+    "pt": "Fome, sede, frio, calor e idade usam 'tener' (ter), não 'estar' ou 'ser'.",
+    "es": "Hambre, sed, frío, calor y edad usan 'tener', no 'estar' o 'ser'."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'Estou com fome', 'Estou com frio' ou 'Tenho 20 anos'. O espanhol usa o verbo 'tener' (ter) diretamente com o substantivo, sem preposição: 'Tengo hambre', 'Tengo frío', 'Tengo 20 años'. Usar 'estar' ou 'ser' com essas palavras é um erro grave e soa muito antinatural.",
+    "es": "En portugués, decimos 'Estou com fome', 'Estou com frio' o 'Tenho 20 anos'. El español usa el verbo 'tener' directamente con el sustantivo, sin preposición: 'Tengo hambre', 'Tengo frío', 'Tengo 20 años'. Usar 'estar' o 'ser' con estas palabras es un error grave y suena muy antinatural."
+   },
+   "contrast": {
+    "pt": "Português: Estou com fome / Tenho 20 anos. Espanhol: Tengo hambre / Tengo 20 años.",
+    "es": "Portugués: Estou com fome / Tenho 20 anos. Español: Tengo hambre / Tengo 20 años."
+   },
+   "examples": [
+    {
+     "l1": "Eu estou com sede.",
+     "l2": "Tengo sed."
+    },
+    {
+     "l1": "Ela tem 25 anos.",
+     "l2": "Ella tiene 25 años.",
+     "hint": {
+      "pt": "idade com tener",
+      "es": "edad con tener"
+     }
+    },
+    {
+     "l1": "Nós estamos com medo.",
+     "l2": "Tenemos miedo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Soy veinte años.",
+    "correct": "Tengo veinte años.",
+    "why": {
+     "pt": "A idade em espanhol é tratada como posse ('ter' anos), nunca com 'ser' ou 'estar'.",
+     "es": "La edad en español se trata como posesión ('tener' años), nunca con 'ser' o 'estar'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Você está com calor?'",
+     "es": "Traduce: 'Você está com calor?'"
+    },
+    "solution": "¿Tienes calor?",
+    "accepted": []
+   },
+   "tags": [
+    "tener",
+    "states",
+    "age"
+   ]
+  },
+  {
+   "id": "gr_a1_es_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "pt": "Poder, dever e querer",
+    "es": "Poder, deber y querer"
+   },
+   "summary": {
+    "pt": "Os modais básicos seguem o infinitivo sem preposição, mas 'saber' vs 'conocer' exige atenção.",
+    "es": "Los modales básicos siguen el infinitivo sin preposición, pero 'saber' vs 'conocer' exige atención."
+   },
+   "explanation": {
+    "pt": "'Poder' (puedo), 'deber' (debo) e 'querer' (quiero) funcionam como em português, seguidos diretamente do infinitivo sem 'a' ou 'de'. Uma diferença vital no A1 é a tradução de 'saber'. Para habilidades (saber nadar) ou fatos, usa-se 'saber' (Sé nadar). Para conhecer pessoas ou lugares, o espanhol usa 'conocer' (Conozco Madrid), enquanto o português usa 'saber' ou 'conhecer' de forma menos rígida.",
+    "es": "'Poder' (puedo), 'deber' (debo) y 'querer' (quiero) funcionan como en portugués, seguidos directamente del infinitivo sin 'a' o 'de'. Una diferencia vital en A1 es la traducción de 'saber'. Para habilidades (saber nadar) o hechos, se usa 'saber' (Sé nadar). Para conocer personas o lugares, el español usa 'conocer' (Conozco Madrid), mientras que el portugués usa 'saber' o 'conhecer' de forma menos rígida."
+   },
+   "contrast": {
+    "pt": "Português: Sei nadar / Conheço Madrid. Espanhol: Sé nadar / Conozco Madrid.",
+    "es": "Portugués: Sei nadar / Conheço Madrid. Español: Sé nadar / Conozco Madrid."
+   },
+   "examples": [
+    {
+     "l1": "Eu posso ajudar.",
+     "l2": "Puedo ayudar."
+    },
+    {
+     "l1": "Eu sei falar espanhol.",
+     "l2": "Sé hablar español.",
+     "hint": {
+      "pt": "habilidade = saber",
+      "es": "habilidad = saber"
+     }
+    },
+    {
+     "l1": "Eu conheço a Ana.",
+     "l2": "Conozco a Ana.",
+     "hint": {
+      "pt": "pessoa = conocer",
+      "es": "persona = conocer"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Sé Madrid.",
+    "correct": "Conozco Madrid.",
+    "why": {
+     "pt": "'Saber' é para fatos e habilidades. Para lugares e pessoas, o verbo correto é 'conocer'.",
+     "es": "'Saber' es para hechos y habilidades. Para lugares y personas, el verbo correcto es 'conocer'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu sei a verdade.'",
+     "es": "Traduce: 'Eu sei a verdade.'"
+    },
+    "solution": "Sé la verdad.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "saber_vs_conocer",
+    "infinitive"
+   ]
+  },
+  {
+   "id": "gr_a1_es_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "pt": "Perguntas e a pontuação dupla (¿?)",
+    "es": "Preguntas y la puntuación doble (¿?)"
+   },
+   "summary": {
+    "pt": "O espanhol exige o ponto de interrogação no início e no fim da frase.",
+    "es": "El español exige el signo de interrogación al principio y al final de la frase."
+   },
+   "explanation": {
+    "pt": "Diferente do português, que usa apenas o ponto final '?', o espanhol utiliza o ponto de interrogação invertido '¿' no início da cláusula interrogativa e o normal '?' no final. A entonação e a ordem das palavras (verbo antes do sujeito) indicam a pergunta, mas a pontuação dupla é obrigatória na escrita. Em perguntas com palavras interrogativas, o pronome ou verbo vai logo após a palavra interrogativa.",
+    "es": "A diferencia del portugués, que usa solo el signo final '?', el español utiliza el signo de interrogación invertido '¿' al principio de la cláusula interrogativa y el normal '?' al final. La entonación y el orden de las palabras (verbo antes del sujeto) indican la pregunta, pero la puntuación doble es obligatoria en la escritura. En preguntas con palabras interrogativas, el pronombre o verbo va justo después de la palabra interrogativa."
+   },
+   "contrast": {
+    "pt": "Português: Você fala? Espanhol: ¿Hablas tú? (ou ¿Hablas?).",
+    "es": "Portugués: Você fala? Español: ¿Hablas tú? (o ¿Hablas?)."
+   },
+   "examples": [
+    {
+     "l1": "Como você se chama?",
+     "l2": "¿Cómo te llamas?"
+    },
+    {
+     "l1": "Onde fica o banheiro?",
+     "l2": "¿Dónde está el baño?"
+    },
+    {
+     "l1": "Você gosta de café?",
+     "l2": "¿Te gusta el café?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Como estas?",
+    "correct": "¿Cómo estás?",
+    "why": {
+     "pt": "Falta o '¿' inicial e o acento agudo no 'ó' de 'Cómo' (palavra interrogativa).",
+     "es": "Falta el '¿' inicial y la tilde en la 'ó' de 'Cómo' (palabra interrogativa)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Pontue corretamente: 'que hora es'",
+     "es": "Puntúa correctamente: 'que hora es'"
+    },
+    "solution": "¿Qué hora es?",
+    "accepted": []
+   },
+   "tags": [
+    "questions",
+    "punctuation",
+    "intonation"
+   ]
+  },
+  {
+   "id": "gr_a1_es_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "pt": "Negação simples e dupla negação",
+    "es": "Negación simple y doble negación"
+   },
+   "summary": {
+    "pt": "O 'no' precede o verbo, e a dupla negação é gramatical e comum.",
+    "es": "El 'no' precede al verbo, y la doble negación es gramatical y común."
+   },
+   "explanation": {
+    "pt": "Para negar uma frase, coloque 'no' imediatamente antes do verbo conjugado ('No como carne'). Se houver pronome oblíquo, o 'no' vem antes do pronome ('No me gusta'). A dupla negação é perfeitamente correta e frequente em espanhol: 'No tengo nada' (Não tenho nada), 'No veo a nadie' (Não vejo ninguém). Diferente do português formal, que por vezes evita a dupla negação, o espanhol a exige quando a palavra negativa vem depois do verbo.",
+    "es": "Para negar una frase, coloca 'no' inmediatamente antes del verbo conjugado ('No como carne'). Si hay pronombre átono, el 'no' viene antes del pronombre ('No me gusta'). La doble negación es perfectamente correcta y frecuente en español: 'No tengo nada', 'No veo a nadie'. A diferencia del portugués formal, que a veces evita la doble negación, el español la exige cuando la palabra negativa viene después del verbo."
+   },
+   "contrast": {
+    "pt": "Português: Não tenho nada. Espanhol: No tengo nada. (Ambos aceitam, mas ES exige se 'nada' vai depois).",
+    "es": "Portugués: Não tenho nada. Español: No tengo nada. (Ambos aceptan, pero ES exige si 'nada' va después)."
+   },
+   "examples": [
+    {
+     "l1": "Eu não falo inglês.",
+     "l2": "No hablo inglés."
+    },
+    {
+     "l1": "Eu não tenho dinheiro nenhum.",
+     "l2": "No tengo nada de dinero."
+    },
+    {
+     "l1": "Ninguém me liga.",
+     "l2": "Nadie me llama.",
+     "hint": {
+      "pt": "'nadie' no início dispensa o 'no'",
+      "es": "'nadie' al inicio prescinde del 'no'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "No veo nadie.",
+    "correct": "No veo a nadie.",
+    "why": {
+     "pt": "'Nadie' é uma pessoa, logo exige o 'a' pessoal, e a dupla negação 'no ... nadie' é obrigatória.",
+     "es": "'Nadie' es una persona, por lo que exige el 'a' personal, y la doble negación 'no ... nadie' es obligatoria."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu não sei nada.'",
+     "es": "Traduce: 'Eu não sei nada.'"
+    },
+    "solution": "No sé nada.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_es_per_001"
+   ],
+   "tags": [
+    "negation",
+    "no",
+    "double_negation"
+   ]
+  },
+  {
+   "id": "gr_a1_es_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "pt": "Palavras interrogativas (qué, quién, dónde)",
+    "es": "Palabras interrogativas (qué, quién, dónde)"
+   },
+   "summary": {
+    "pt": "Todas as palavras interrogativas em espanhol levam acento gráfico (tilde).",
+    "es": "Todas las palabras interrogativas en español llevan tilde."
+   },
+   "explanation": {
+    "pt": "Em português, 'que', 'quem', 'onde' nem sempre são acentuados. Em espanhol, as palavras interrogativas e exclamativas (qué, quién, dónde, cuándo, cómo, por qué, cuánto) SEMPRE levam acento gráfico (tilde) para distingui-las das palavras relativas ou conjunções (que, quien, donde). 'Cuál' é usado para escolhas ou antes de 'ser' (¿Cuál es tu nombre?), enquanto 'qué' é usado antes de substantivos (¿Qué hora es?).",
+    "es": "En portugués, 'que', 'quem', 'onde' nem sempre son acentuados. En español, las palabras interrogativas y exclamativas (qué, quién, dónde, cuándo, cómo, por qué, cuánto) SIEMPRE llevan tilde para distinguirlas de las palabras relativas o conjunciones (que, quien, donde). 'Cuál' se usa para elecciones o antes de 'ser' (¿Cuál es tu nombre?), mientras que 'qué' se usa antes de sustantivos (¿Qué hora es?)."
+   },
+   "contrast": {
+    "pt": "Português: Que / Qual. Espanhol: Qué (antes de substantivo) / Cuál (escolhas/ser).",
+    "es": "Portugués: Que / Qual. Español: Qué (antes de sustantivo) / Cuál (elecciones/ser)."
+   },
+   "examples": [
+    {
+     "l1": "Qual é o seu nome?",
+     "l2": "¿Cuál es tu nombre?",
+     "hint": {
+      "pt": "antes de 'ser' = cuál",
+      "es": "antes de 'ser' = cuál"
+     }
+    },
+    {
+     "l1": "Que dia é hoje?",
+     "l2": "¿Qué día es hoy?",
+     "hint": {
+      "pt": "antes de substantivo = qué",
+      "es": "antes de sustantivo = qué"
+     }
+    },
+    {
+     "l1": "Quem é ele?",
+     "l2": "¿Quién es él?"
+    }
+   ],
+   "pitfall": {
+    "wrong": "Que es tu telefono?",
+    "correct": "¿Cuál es tu teléfono?",
+    "why": {
+     "pt": "Para perguntar 'qual é' (identificação), usa-se 'cuál', não 'qué'.",
+     "es": "Para preguntar 'qual é' (identificación), se usa 'cuál', no 'qué'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O que é isso?'",
+     "es": "Traduce: 'O que é isso?'"
+    },
+    "solution": "¿Qué es esto?",
+    "accepted": []
+   },
+   "tags": [
+    "wh_questions",
+    "accents",
+    "cual_vs_que"
+   ]
+  },
+  {
+   "id": "gr_a1_es_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "pt": "Artigos definidos e o problema do 'el problema'",
+    "es": "Artículos definidos y el problema de 'el problema'"
+   },
+   "summary": {
+    "pt": "Palavras gregas terminadas em '-ma' são masculinas em espanhol.",
+    "es": "Las palabras griegas terminadas en '-ma' son masculinas en español."
+   },
+   "explanation": {
+    "pt": "A maioria das palavras terminadas em '-o' são masculinas e em '-a' são femininas, como em português. Porém, palavras de origem grega terminadas em '-ma' (el problema, el tema, el sistema, el idioma) são MASCULINAS e exigem o artigo 'el'. Além disso, substantivos femininos que começam com 'a' ou 'ha' tônicos (el agua, el hacha) usam 'el' no singular para evitar o som duplo, mas voltam ao normal no plural (las aguas).",
+    "es": "La mayoría de las palabras terminadas en '-o' son masculinas y en '-a' son femeninas, como en portugués. Sin embargo, las palabras de origen griego terminadas en '-ma' (el problema, el tema, el sistema, el idioma) son MASCULINAS y exigen el artículo 'el'. Además, los sustantivos femeninos que empiezan por 'a' o 'ha' tónicos (el agua, el hacha) usan 'el' en singular para evitar el sonido doble, pero vuelven a la normalidad en plural (las aguas)."
+   },
+   "contrast": {
+    "pt": "Português: o problema / a água. Espanhol: el problema (masc.) / el agua (fem. singular).",
+    "es": "Portugués: o problema / a água. Español: el problema (masc.) / el agua (fem. singular)."
+   },
+   "examples": [
+    {
+     "l1": "O problema é difícil.",
+     "l2": "El problema es difícil.",
+     "hint": {
+      "pt": "'-ma' é masculino",
+      "es": "'-ma' es masculino"
+     }
+    },
+    {
+     "l1": "A água está fria.",
+     "l2": "El agua está fría.",
+     "hint": {
+      "pt": "'el' no singular, adjetivo feminino",
+      "es": "'el' en singular, adjetivo femenino"
+     }
+    },
+    {
+     "l1": "As águas estão frias.",
+     "l2": "Las aguas están frías."
+    }
+   ],
+   "pitfall": {
+    "wrong": "La problema es grande.",
+    "correct": "El problema es grande.",
+    "why": {
+     "pt": "'Problema' é uma exceção clássica: termina em 'a', mas é uma palavra masculina.",
+     "es": "'Problema' es una excepción clásica: termina en 'a', pero es una palabra masculina."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Qual o artigo para 'sistema'?",
+     "es": "¿Cuál es el artículo para 'sistema'?"
+    },
+    "solution": "el",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender_exceptions",
+    "el_agua"
+   ]
+  },
+  {
+   "id": "gr_a1_es_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "pt": "Formação do plural (-s e -es)",
+    "es": "Formación del plural (-s y -es)"
+   },
+   "summary": {
+    "pt": "Consoantes no final da palavra ganham '-es' no plural.",
+    "es": "Las consonantes al final de la palabra ganan '-es' en plural."
+   },
+   "explanation": {
+    "pt": "Se a palavra termina em vogal, o plural é feito apenas adicionando '-s' (carro -> carros, café -> cafés), igual ao português. Mas se a palavra termina em consoante, o espanhol exige a adição de '-es' (hotel -> hoteles, árbol -> árboles, ciudad -> ciudades). Palavras terminadas em '-z' mudam para '-ces' no plural (lápiz -> lápices).",
+    "es": "Si la palabra termina en vocal, el plural se hace solo añadiendo '-s' (carro -> carros, café -> cafés), igual que en portugués. Pero si la palabra termina en consonante, el español exige la adición de '-es' (hotel -> hoteles, árbol -> árboles, ciudad -> ciudades). Las palabras terminadas en '-z' cambian a '-ces' en plural (lápiz -> lápices)."
+   },
+   "contrast": {
+    "pt": "Português: hotel -> hotéis. Espanhol: hotel -> hoteles (adiciona '-es').",
+    "es": "Portugués: hotel -> hotéis. Español: hotel -> hoteles (añade '-es')."
+   },
+   "examples": [
+    {
+     "l1": "O hotel / Os hotéis.",
+     "l2": "El hotel / Los hoteles."
+    },
+    {
+     "l1": "A cidade / As cidades.",
+     "l2": "La ciudad / Las ciudades."
+    },
+    {
+     "l1": "O lápis / Os lápis.",
+     "l2": "El lápiz / Los lápices.",
+     "hint": {
+      "pt": "z vira c",
+      "es": "z cambia a c"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Los hotels.",
+    "correct": "Los hoteles.",
+    "why": {
+     "pt": "Consoantes finais não podem ganhar apenas 's' em espanhol; a sílaba '-es' é obrigatória.",
+     "es": "Las consonantes finales no pueden ganar solo 's' en español; la sílaba '-es' es obligatoria."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Plural de 'el árbol'?",
+     "es": "Plural de 'el árbol'?"
+    },
+    "solution": "los árboles",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "spelling_rules",
+    "consonants"
+   ]
+  },
+  {
+   "id": "gr_a1_es_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "pt": "mucho vs muy (muito)",
+    "es": "mucho vs muy (muito)"
+   },
+   "summary": {
+    "pt": "'Muy' para adjetivos/advérbios, 'mucho' para substantivos e verbos.",
+    "es": "'Muy' para adjetivos/adverbios, 'mucho' para sustantivos y verbos."
+   },
+   "explanation": {
+    "pt": "O português usa 'muito' para quase tudo. O espanhol divide em duas palavras: 'muy' é um advérbio e modifica adjetivos ou outros advérbios (muy guapo, muy bien). 'Mucho' é um quantificador e modifica substantivos (mucho dinero) ou acompanha verbos (trabajo mucho). Nunca se diz 'mucho guapo' ou 'muy dinero'.",
+    "es": "El portugués usa 'muito' para casi todo. El español divide en dos palabras: 'muy' es un adverbio y modifica adjetivos u otros adverbios (muy guapo, muy bien). 'Mucho' es un cuantificador y modifica sustantivos (mucho dinero) o acompaña verbos (trabajo mucho). Nunca se dice 'mucho guapo' o 'muy dinero'."
+   },
+   "contrast": {
+    "pt": "Português: muito bonito / muito dinheiro. Espanhol: muy bonito / mucho dinero.",
+    "es": "Portugués: muito bonito / muito dinheiro. Español: muy bonito / mucho dinero."
+   },
+   "examples": [
+    {
+     "l1": "Ela é muito inteligente.",
+     "l2": "Ella es muy inteligente."
+    },
+    {
+     "l1": "Eu tenho muito tempo.",
+     "l2": "Tengo mucho tiempo."
+    },
+    {
+     "l1": "Eu leio muito.",
+     "l2": "Leo mucho.",
+     "hint": {
+      "pt": "acompanhando verbo = mucho",
+      "es": "acompañando verbo = mucho"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Tengo muy hambre.",
+    "correct": "Tengo mucha hambre.",
+    "why": {
+     "pt": "'Hambre' é substantivo feminino, logo exige 'mucha' (variação de mucho), não 'muy'.",
+     "es": "'Hambre' es sustantivo femenino, por lo que exige 'mucha' (variación de mucho), no 'muy'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete: 'Hace ___ frío.'",
+     "es": "Completa: 'Hace ___ frío.'"
+    },
+    "solution": "mucho",
+    "accepted": []
+   },
+   "tags": [
+    "quantifiers",
+    "muy_mucho",
+    "adverbs"
+   ]
+  },
+  {
+   "id": "gr_a1_es_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "pt": "Pronomes de tratamento (tú, usted, vosotros)",
+    "es": "Pronombres de tratamiento (tú, usted, vosotros)"
+   },
+   "summary": {
+    "pt": "A Espanha distingue 'tú' (informal), 'vosotros' (plural informal) e 'usted' (formal).",
+    "es": "España distingue 'tú' (informal), 'vosotros' (plural informal) y 'usted' (formal)."
+   },
+   "explanation": {
+    "pt": "O português moderno usa 'você' para quase todas as situações informais e formais no Brasil. Na Espanha, o sistema é mais estrito: 'tú' é para amigos e família (singular informal). 'Usted' é para respeito e formalidade (singular formal, conjuga na 3ª pessoa). Para grupos, 'vosotros' é o plural informal (usado apenas na Espanha) e 'ustedes' é o plural formal (ou plural único na América Latina).",
+    "es": "El portugués moderno usa 'você' para casi todas las situaciones informales y formales en Brasil. En España, el sistema es más estricto: 'tú' es para amigos y familia (singular informal). 'Usted' es para respeto y formalidad (singular formal, conjuga en 3ª persona). Para grupos, 'vosotros' es el plural informal (usado solo en España) y 'ustedes' es el plural formal (o plural único en América Latina)."
+   },
+   "contrast": {
+    "pt": "Português (BR): você / vocês. Espanhol (ES): tú, usted / vosotros, ustedes.",
+    "es": "Portugués (BR): você / vocês. Español (ES): tú, usted / vosotros, ustedes."
+   },
+   "examples": [
+    {
+     "l1": "Como você está? (amigo)",
+     "l2": "¿Cómo estás? (tú)"
+    },
+    {
+     "l1": "O senhor quer café?",
+     "l2": "¿Quiere usted café?",
+     "hint": {
+      "pt": "conjugação na 3ª pessoa",
+      "es": "conjugación en 3ª persona"
+     }
+    },
+    {
+     "l1": "Vocês são espanhóis?",
+     "l2": "¿Sois españoles? (vosotros)"
+    }
+   ],
+   "pitfall": {
+    "wrong": "¿Cómo estáis, señor?",
+    "correct": "¿Cómo está usted, señor?",
+    "why": {
+     "pt": "'Señor' exige tratamento formal ('usted'), logo o verbo vai na 3ª pessoa do singular.",
+     "es": "'Señor' exige tratamiento formal ('usted'), por lo que el verbo va en 3ª persona del singular."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Como se diz 'Vocês querem?' para amigos na Espanha?",
+     "es": "¿Cómo se dice 'Vocês querem?' para amigos en España?"
+    },
+    "solution": "¿Queréis?",
+    "accepted": []
+   },
+   "tags": [
+    "pronouns",
+    "politeness",
+    "vosotros"
+   ]
+  },
+  {
+   "id": "gr_a1_es_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "pt": "Pronomes de objeto direto (lo, la, los, las)",
+    "es": "Pronombres de objeto directo (lo, la, los, las)"
+   },
+   "summary": {
+    "pt": "'o/a/os/as' do português tornam-se 'lo/la/los/las' e precedem o verbo.",
+    "es": "'o/a/os/as' del portugués se convierten en 'lo/la/los/las' y preceden al verbo."
+   },
+   "explanation": {
+    "pt": "Para substituir um objeto direto (coisas ou pessoas), o espanhol usa lo (masc. sing.), la (fem. sing.), los (masc. pl.), las (fem. pl.). Eles são colocados antes do verbo conjugado. Cuidado com a confusão entre o artigo 'el' e o pronome 'lo'. 'El' acompanha substantivos (el libro), 'lo' substitui o substantivo ou forma o neutro (lo tengo, lo importante).",
+    "es": "Para sustituir un objeto directo (cosas o personas), el español usa lo (masc. sing.), la (fem. sing.), los (masc. pl.), las (fem. pl.). Se colocan antes del verbo conjugado. Cuidado con la confusión entre el artículo 'el' y el pronombre 'lo'. 'El' acompaña sustantivos (el libro), 'lo' sustituye el sustantivo o forma el neutro (lo tengo, lo importante)."
+   },
+   "contrast": {
+    "pt": "Português: Eu o vejo. Espanhol: Lo veo. (Nunca 'El veo').",
+    "es": "Portugués: Eu o vejo. Español: Lo veo. (Nunca 'El veo')."
+   },
+   "examples": [
+    {
+     "l1": "Você tem o passaporte? Eu o tenho.",
+     "l2": "¿Tienes el pasaporte? Lo tengo."
+    },
+    {
+     "l1": "Eu compro as maçãs.",
+     "l2": "Las compro."
+    },
+    {
+     "l1": "Eu a amo.",
+     "l2": "La amo."
+    }
+   ],
+   "pitfall": {
+    "wrong": "El libro, el tengo.",
+    "correct": "El libro, lo tengo.",
+    "why": {
+     "pt": "'El' é artigo definido. Para substituir 'o livro' como objeto direto, use o pronome 'lo'.",
+     "es": "'El' es artículo definido. Para sustituir 'el libro' como objeto directo, usa el pronombre 'lo'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Substitua 'el coche': 'Yo compro ___.'",
+     "es": "Sustituye 'el coche': 'Yo compro ___.'"
+    },
+    "solution": "lo",
+    "accepted": []
+   },
+   "tags": [
+    "direct_object",
+    "lo_la",
+    "pronouns"
+   ]
+  },
+  {
+   "id": "gr_a1_es_pro_003",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 30,
+   "title": {
+    "pt": "Demonstrativos (este, ese, aquel)",
+    "es": "Demostrativos (este, ese, aquel)"
+   },
+   "summary": {
+    "pt": "A ortografia de 'ese' e 'aquel' difere do português 'esse' e 'aquele'.",
+    "es": "La ortografía de 'ese' y 'aquel' difiere del portugués 'esse' y 'aquele'."
+   },
+   "explanation": {
+    "pt": "O espanhol mantém a distância tripla: 'este' (perto de quem fala), 'ese' (perto de quem ouve), 'aquel' (longe de ambos). A grande armadilha para lusófonos é a ortografia: 'ese' escreve-se com apenas um 's' (não 'esse'), e 'aquel' não tem 'h' nem 'e' no final (não 'aquele'). As formas femininas são 'esta', 'esa', 'aquella'.",
+    "es": "El español mantiene la distancia triple: 'este' (cerca de quien habla), 'ese' (cerca de quien escucha), 'aquel' (lejos de ambos). La gran trampa para lusohablantes es la ortografía: 'ese' se escribe con solo una 's' (no 'esse'), y 'aquel' no tiene 'h' ni 'e' al final (no 'aquele'). Las formas femeninas son 'esta', 'esa', 'aquella'."
+   },
+   "contrast": {
+    "pt": "Português: este / esse / aquele. Espanhol: este / ese / aquel.",
+    "es": "Portugués: este / esse / aquele. Español: este / ese / aquel."
+   },
+   "examples": [
+    {
+     "l1": "Este livro é meu.",
+     "l2": "Este libro es mío."
+    },
+    {
+     "l1": "Essa casa é grande.",
+     "l2": "Esa casa es grande.",
+     "hint": {
+      "pt": "apenas um 's'",
+      "es": "solo una 's'"
+     }
+    },
+    {
+     "l1": "Aqueles anos foram difíceis.",
+     "l2": "Aquellos años fueron difíciles."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Esse problema es aquél.",
+    "correct": "Ese problema es aquel.",
+    "why": {
+     "pt": "'Esse' em espanhol é 'ese' (um 's'), e 'aquele' é 'aquel' (sem 'h' e sem acento obrigatório).",
+     "es": "'Esse' en español es 'ese' (una 's'), y 'aquel' es 'aquel' (sin 'h' y sin tilde obligatoria)."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Essa menina.'",
+     "es": "Traduce: 'Essa menina.'"
+    },
+    "solution": "Esa niña.",
+    "accepted": []
+   },
+   "tags": [
+    "demonstratives",
+    "spelling",
+    "distance"
+   ]
+  },
+  {
+   "id": "gr_a1_es_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "pt": "Concordância e posição do adjetivo",
+    "es": "Concordancia y posición del adjetivo"
+   },
+   "summary": {
+    "pt": "Adjetivos concordam em gênero e número, e a maioria vai depois do substantivo.",
+    "es": "Los adjetivos concuerdan en género y número, y la mayoría va después del sustantivo."
+   },
+   "explanation": {
+    "pt": "Como em português, os adjetivos em espanhol geralmente vão depois do substantivo (un coche rojo). A concordância de número e gênero é rigorosa. Adjetivos terminados em '-o' mudam para '-a' no feminino (chico guapo / chica guapa). Adjetivos terminados em '-e' ou consoante não mudam de gênero, apenas ganham '-s' ou '-es' no plural (el chico inteligente / la chica inteligente; el coche fácil / la casa fácil).",
+    "es": "Como en portugués, los adjetivos en español generalmente van después del sustantivo (un coche rojo). La concordancia de número y género es rigurosa. Los adjetivos terminados en '-o' cambian a '-a' en femenino (chico guapo / chica guapa). Los adjetivos terminados en '-e' o consonante no cambian de género, solo ganan '-s' o '-es' en plural (el chico inteligente / la chica inteligente; el coche fácil / la casa fácil)."
+   },
+   "contrast": {
+    "pt": "Português: o carro vermelho / a mulher inteligente. Espanhol: el coche rojo / la mujer inteligente.",
+    "es": "Portugués: o carro vermelho / a mulher inteligente. Español: el coche rojo / la mujer inteligente."
+   },
+   "examples": [
+    {
+     "l1": "O menino alto.",
+     "l2": "El chico alto."
+    },
+    {
+     "l1": "A menina alta.",
+     "l2": "La chica alta."
+    },
+    {
+     "l1": "O professor amável / A professora amável.",
+     "l2": "El profesor amable / La profesora amable.",
+     "hint": {
+      "pt": "'-e' não muda gênero",
+      "es": "'-e' no cambia de género"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "La chica es inteligenta.",
+    "correct": "La chica es inteligente.",
+    "why": {
+     "pt": "Adjetivos terminados em 'e' ou consoante são invariáveis em gênero, apenas no plural.",
+     "es": "Los adjetivos terminados en 'e' o consonante son invariables en género, solo en plural."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Passe para o feminino: 'un chico trabajador'",
+     "es": "Pasa a femenino: 'un chico trabajador'"
+    },
+    "solution": "una chica trabajadora",
+    "accepted": []
+   },
+   "tags": [
+    "adjectives",
+    "agreement",
+    "gender"
+   ]
+  },
+  {
+   "id": "gr_a1_es_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "pt": "Comparativos (más ... que, mejor)",
+    "es": "Comparativos (más ... que, mejor)"
+   },
+   "summary": {
+    "pt": "'Mais ... que' é 'más ... que', e os irregulares são 'mejor' e 'peor'.",
+    "es": "'Mais ... que' es 'más ... que', y los irregulares son 'mejor' y 'peor'."
+   },
+   "explanation": {
+    "pt": "O comparativo de superioridade é formado por 'más' + adjetivo + 'que' (más alto que). O português usa 'mais ... que'. A grande diferença está nos irregulares: 'bom' (bueno) torna-se 'mejor' (melhor), e 'mau' (malo) torna-se 'peor' (pior). Nunca se diz 'más bueno' para qualidades morais ou gerais, nem 'más malo'.",
+    "es": "El comparativo de superioridad se forma con 'más' + adjetivo + 'que' (más alto que). El portugués usa 'mais ... que'. La gran diferencia está en los irregulares: 'bom' (bueno) se vuelve 'mejor' (melhor), y 'mau' (malo) se vuelve 'peor' (pior). Nunca se dice 'más bueno' para cualidades morales o generales, ni 'más malo'."
+   },
+   "contrast": {
+    "pt": "Português: melhor / pior. Espanhol: mejor / peor.",
+    "es": "Portugués: melhor / pior. Español: mejor / peor."
+   },
+   "examples": [
+    {
+     "l1": "O espanhol é mais fácil que o alemão.",
+     "l2": "El español es más fácil que el alemán."
+    },
+    {
+     "l1": "Este livro é melhor.",
+     "l2": "Este libro es mejor."
+    },
+    {
+     "l1": "O tempo está pior hoje.",
+     "l2": "El tiempo está peor hoy."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Este coche es más bueno.",
+    "correct": "Este coche es mejor.",
+    "why": {
+     "pt": "'Bueno' tem o comparativo irregular 'mejor'. 'Más bueno' é gramaticalmente incorreto para comparações padrão.",
+     "es": "'Bueno' tiene el comparativo irregular 'mejor'. 'Más bueno' es gramaticalmente incorrecto para comparaciones estándar."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Ela é melhor que eu.'",
+     "es": "Traduce: 'Ela é melhor que eu.'"
+    },
+    "solution": "Ella es mejor que yo.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "irregulars",
+    "mejor_peor"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "pt": "en, a, de (lugar e tempo)",
+    "es": "en, a, de (lugar y tiempo)"
+   },
+   "summary": {
+    "pt": "O espanhol usa 'en' para estar em lugares, e 'a' para horários e destinos.",
+    "es": "El español usa 'en' para estar en lugares, y 'a' para horarios y destinos."
+   },
+   "explanation": {
+    "pt": "Para localização estática (estar em), o espanhol usa 'en' (Estoy en casa, Estoy en el trabajo). Para destinos (ir a), usa-se 'a' (Voy a casa, Voy a España). Para horários, o espanhol usa 'a' (a las ocho), enquanto o português usa 'às'. O artigo definido contrai com 'a' (a + el = al), mas não com 'en' ou 'de'.",
+    "es": "Para ubicación estática (estar en), el español usa 'en' (Estoy en casa, Estoy en el trabajo). Para destinos (ir a), se usa 'a' (Voy a casa, Voy a España). Para horarios, el español usa 'a' (a las ocho), mientras que el portugués usa 'às'. El artículo definido contrae con 'a' (a + el = al), pero no con 'en' o 'de'."
+   },
+   "contrast": {
+    "pt": "Português: em casa / às oito. Espanhol: en casa / a las ocho.",
+    "es": "Portugués: em casa / às oito. Español: en casa / a las ocho."
+   },
+   "examples": [
+    {
+     "l1": "Estou no (em + o) escritório.",
+     "l2": "Estoy en la oficina."
+    },
+    {
+     "l1": "Vou ao (a + o) mercado.",
+     "l2": "Voy al mercado.",
+     "hint": {
+      "pt": "a + el = al",
+      "es": "a + el = al"
+     }
+    },
+    {
+     "l1": "A reunião é às dez.",
+     "l2": "La reunión es a las diez."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Voy en Madrid.",
+    "correct": "Voy a Madrid.",
+    "why": {
+     "pt": "'En' indica permanência. Para movimento em direção a um destino, a preposição correta é 'a'.",
+     "es": "'En' indica permanencia. Para movimiento hacia un destino, la preposición correcta es 'a'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu chego às três.'",
+     "es": "Traduce: 'Eu chego às três.'"
+    },
+    "solution": "Llego a las tres.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "en_a_de",
+    "contraction_al"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "pt": "por vs para (introdução básica)",
+    "es": "por vs para (introducción básica)"
+   },
+   "summary": {
+    "pt": "'Para' indica destino e finalidade; 'por' indica causa, troca e percurso.",
+    "es": "'Para' indica destino y finalidad; 'por' indica causa, intercambio y recorrido."
+   },
+   "explanation": {
+    "pt": "O português também distingue 'por' e 'para', mas o espanhol é mais rígido. 'Para' é usado para destino físico (Voy para Madrid), prazos (Es para mañana) e finalidade (Estudio para aprender). 'Por' é usado para causa/motivo (Lo hago por ti), troca/compra (Pagué 10 euros por el libro) e meio de transporte (Voy por tren). No A1, foque em: destino = para, motivo = por.",
+    "es": "El portugués también distingue 'por' y 'para', pero el español es más rígido. 'Para' se usa para destino físico (Voy para Madrid), plazos (Es para mañana) y finalidad (Estudio para aprender). 'Por' se usa para causa/motivo (Lo hago por ti), intercambio/compra (Pagué 10 euros por el libro) y medio de transporte (Voy por tren). En A1, enfócate en: destino = para, motivo = por."
+   },
+   "contrast": {
+    "pt": "Português: para você / por você. Espanhol: para ti (destino) / por ti (motivo).",
+    "es": "Portugués: para você / por você. Español: para ti (destino) / por ti (motivo)."
+   },
+   "examples": [
+    {
+     "l1": "O trem para Sevilha.",
+     "l2": "El tren para Sevilla."
+    },
+    {
+     "l1": "Eu comprei isso por dez euros.",
+     "l2": "Compré esto por diez euros."
+    },
+    {
+     "l1": "Graças a você (por sua causa).",
+     "l2": "Gracias por ti."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Gracias para tu ayuda.",
+    "correct": "Gracias por tu ayuda.",
+    "why": {
+     "pt": "'Agradecer por algo' exige 'por' (causa/motivo), não 'para'.",
+     "es": "'Agradecer por algo' exige 'por' (causa/motivo), no 'para'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Complete: 'Estudio ___ trabajar.'",
+     "es": "Completa: 'Estudio ___ trabajar.'"
+    },
+    "solution": "para",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "por_para",
+    "purpose"
+   ]
+  },
+  {
+   "id": "gr_a1_es_prp_003",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 30,
+   "title": {
+    "pt": "Direção e movimento (a, hacia)",
+    "es": "Dirección y movimiento (a, hacia)"
+   },
+   "summary": {
+    "pt": "'A' é o destino, 'hacia' indica a direção (rumo a).",
+    "es": "'A' es el destino, 'hacia' indica la dirección (rumbo a)."
+   },
+   "explanation": {
+    "pt": "Quando você vai a um lugar específico, usa 'a' (Voy a la playa). Quando você quer expressar a direção ou o rumo, sem necessariamente chegar lá, usa 'hacia' (Voy hacia el norte). O português usa 'para' ou 'rumo a'. 'Hacia' também é usado para aproximação de tempo (hacia las cinco = por volta das cinco).",
+    "es": "Cuando vas a un lugar específico, usas 'a' (Voy a la playa). Cuando quieres expresar la dirección o el rumbo, sin necesariamente llegar allí, usas 'hacia' (Voy hacia el norte). El portugués usa 'para' o 'rumo a'. 'Hacia' también se usa para aproximación de tiempo (hacia las cinco = por volta das cinco)."
+   },
+   "contrast": {
+    "pt": "Português: para / rumo a. Espanhol: a (destino) / hacia (direção).",
+    "es": "Portugués: para / rumo a. Español: a (destino) / hacia (dirección)."
+   },
+   "examples": [
+    {
+     "l1": "Vou ao aeroporto.",
+     "l2": "Voy al aeropuerto."
+    },
+    {
+     "l1": "O carro vai rumo ao sul.",
+     "l2": "El coche va hacia el sur."
+    },
+    {
+     "l1": "Chego por volta das oito.",
+     "l2": "Llego hacia las ocho.",
+     "hint": {
+      "pt": "aproximação de tempo",
+      "es": "aproximación de tiempo"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Voy hacia la escuela (se quiser dizer que vai estudar lá).",
+    "correct": "Voy a la escuela.",
+    "why": {
+     "pt": "'Hacia' indica apenas o rumo. Se a escola é o seu destino final, o correto é 'a'.",
+     "es": "'Hacia' indica solo el rumbo. Si la escuela es tu destino final, lo correcto es 'a'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'O avião voa rumo ao norte.'",
+     "es": "Traduce: 'O avião voa rumo ao norte.'"
+    },
+    "solution": "El avión vuela hacia el norte.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "direction",
+    "hacia"
+   ]
+  },
+  {
+   "id": "gr_a1_es_per_001",
+   "level": "A1",
+   "category": "personal_a",
+   "order": 10,
+   "title": {
+    "pt": "O 'a' pessoal (objeto direto animado)",
+    "es": "El 'a' personal (objeto directo animado)"
+   },
+   "summary": {
+    "pt": "O espanhol exige a preposição 'a' antes de pessoas específicas como objeto direto.",
+    "es": "El español exige la preposición 'a' antes de personas específicas como objeto directo."
+   },
+   "explanation": {
+    "pt": "Em português, dizemos 'Eu vejo a Maria' (com ou sem 'a', dependendo da região, mas muitas vezes sem: 'Vejo Maria'). Em espanhol, se o objeto direto for uma pessoa específica ou animal de estimação, a preposição 'a' é OBRIGATÓRIA: 'Veo a María'. Se o objeto for uma coisa, não se usa 'a': 'Veo el coche'. Isso não é um objeto indireto, é uma marca gramatical única do espanhol.",
+    "es": "En portugués, decimos 'Eu vejo a Maria' (con o sin 'a', dependiendo de la región, pero a menudo sin: 'Vejo Maria'). En español, si el objeto directo es una persona específica o mascota, la preposición 'a' es OBLIGATORIA: 'Veo a María'. Si el objeto es una cosa, no se usa 'a': 'Veo el coche'. Esto no es un objeto indirecto, es una marca gramatical única del español."
+   },
+   "contrast": {
+    "pt": "Português: Vejo Maria / Vejo o carro. Espanhol: Veo a María / Veo el coche.",
+    "es": "Portugués: Vejo Maria / Vejo o carro. Español: Veo a María / Veo el coche."
+   },
+   "examples": [
+    {
+     "l1": "Eu amo a Ana.",
+     "l2": "Amo a Ana."
+    },
+    {
+     "l1": "Eu procuro o meu irmão.",
+     "l2": "Busco a mi hermano."
+    },
+    {
+     "l1": "Eu compro um livro.",
+     "l2": "Compro un libro.",
+     "hint": {
+      "pt": "coisa sem 'a'",
+      "es": "cosa sin 'a'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Busco mi amigo.",
+    "correct": "Busco a mi amigo.",
+    "why": {
+     "pt": "'Amigo' é uma pessoa específica, logo o objeto direto exige a marca 'a'.",
+     "es": "'Amigo' es una persona específica, por lo que el objeto directo exige la marca 'a'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduza: 'Eu escuto o professor.'",
+     "es": "Traduce: 'Eu escuto o professor.'"
+    },
+    "solution": "Escucho al profesor.",
+    "accepted": []
+   },
+   "tags": [
+    "personal_a",
+    "direct_object",
+    "animate"
+   ]
+  }
+ ]
+}

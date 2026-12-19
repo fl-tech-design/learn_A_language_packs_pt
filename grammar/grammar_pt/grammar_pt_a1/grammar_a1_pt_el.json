@@ -1,0 +1,1793 @@
+{
+ "schema_version": "2.0.0",
+ "content_version": "0.1.0",
+ "generated": "2026-12-19",
+ "framework": "CEFR",
+ "direction": {
+  "l1": "pt",
+  "l2": "el"
+ },
+ "ui_languages": [
+  "pt"
+ ],
+ "l1_variant": "pt-PT",
+ "l2_variant": "el-GR",
+ "content_status": "draft",
+ "review": {
+  "status": "draft",
+  "reviewed_by": null,
+  "reviewed_at": null,
+  "sources": [
+   "CEFR A1 descriptors",
+   "Ellinomatheia A1",
+   "University of Trieste A1 Greek"
+  ]
+ },
+ "field_docs": {
+  "id": "estável, unívoco, nunca reutilizar. Recomendação: prefixo L2, ex. gr_a1_el_syn_001",
+  "level": "Nível CEFR, ex. A1",
+  "category": "ID de uma categoria de categories",
+  "order": "Ordenação dentro da categoria, em passos de 10",
+  "title": "Título UI, keyed by ui_languages",
+  "summary": "Uma frase para a vista de lista, keyed by ui_languages",
+  "explanation": "Explicação detalhada, keyed by ui_languages",
+  "contrast": "Diferença central L1 - L2, keyed by ui_languages",
+  "examples": "Lista de {l1, l2, hint?}; hint keyed by ui_languages",
+  "pitfall": "{wrong, correct, why}; wrong/correct em L2, why keyed by ui_languages",
+  "quick_check": "{task (ui_languages), solution (L2), accepted (L2, optional)}",
+  "prerequisites": "opcional, IDs de blocos que devem ser lidos antes",
+  "exam_focus": "opcional, dica de exame, keyed by ui_languages",
+  "tags": "palavras-chave livres para filtros"
+ },
+ "levels": [
+  "A1"
+ ],
+ "levels_info": [
+  {
+   "level": "A1",
+   "title": {
+    "pt": "Primeiros passos",
+    "el": "Αρχάριοι"
+   },
+   "can_do": {
+    "pt": "Compreender e formar frases simples sobre si próprio e o dia a dia.",
+    "el": "Κατανόηση και δημιουργία απλών προτάσεων για τον εαυτό σας και την καθημερινότητα."
+   },
+   "exams": [
+    "Ellinomatheia A1",
+    "University of Trieste A1"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "sentence_structure",
+   "order": 1,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Estrutura da frase e ordem das palavras",
+    "el": "Δομή πρότασης και σειρά λέξεων"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "verbs_tenses",
+   "order": 2,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Verbos e tempos",
+    "el": "Ρήματα και χρόνοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "be_and_have",
+   "order": 3,
+   "scope": "el",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "ser e ter",
+    "el": "είμαι και έχω"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "modal_verbs",
+   "order": 4,
+   "scope": "el",
+   "parent": "verbs_tenses",
+   "title": {
+    "pt": "Verbos modais",
+    "el": "Modικά ρήματα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "questions_negation",
+   "order": 5,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Perguntas e negação",
+    "el": "Ερωτήσεις και άρνηση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "nouns_articles",
+   "order": 6,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Substantivos e artigos",
+    "el": "Ουσιαστικά και άρθρα"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "determiners_quantifiers",
+   "order": 7,
+   "scope": "shared",
+   "parent": "nouns_articles",
+   "title": {
+    "pt": "Determinantes e quantificadores",
+    "el": "Προσδιοριστές και ποσοτικοί"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "pronouns",
+   "order": 8,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Pronomes",
+    "el": "Αντωνυμίες"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "adjectives_adverbs",
+   "order": 9,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Adjetivos, advérbios, comparação",
+    "el": "Επίθετα, επιρρήματα, σύγκριση"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "prepositions",
+   "order": 10,
+   "scope": "shared",
+   "parent": null,
+   "title": {
+    "pt": "Preposições",
+    "el": "Προθέσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "conjunctions",
+   "order": 11,
+   "scope": "shared",
+   "parent": "sentence_structure",
+   "title": {
+    "pt": "Conjunções",
+    "el": "Σύνδεσμοι"
+   },
+   "levels": [
+    "A1"
+   ]
+  },
+  {
+   "id": "cases",
+   "order": 12,
+   "scope": "el",
+   "parent": null,
+   "title": {
+    "pt": "Casos gramaticais",
+    "el": "Πτώσεις"
+   },
+   "levels": [
+    "A1"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "gr_a1_el_syn_001",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 10,
+   "title": {
+    "pt": "Ordem das palavras: SVO vs. flexibilidade",
+    "el": "Σειρά λέξεων: SVO έναντι ευελιξίας"
+   },
+   "summary": {
+    "pt": "O português exige Sujeito-Verbo-Objeto. O grego é mais flexível graças às terminações das palavras.",
+    "el": "Τα πορτογαλικά απαιτούν Υποκείμενο-Ρήμα-Αντικείμενο. Τα ελληνικά είναι πιο ευέλικτα λόγω των καταλήξεων."
+   },
+   "explanation": {
+    "pt": "Em português, a ordem das palavras é rígida: 'Eu leio um livro'. Em grego, a ordem é mais livre porque os papéis gramaticais são marcados pelas terminações (casos). A ordem mais neutra e comum no grego para frases declarativas é Verbo-Sujeito-Objeto (VSO) ou SVO. Podes dizer 'Διαβάζω ένα βιβλίο' ou 'Εγώ διαβάζω ένα βιβλίο'. O sujeito é frequentemente omitido.",
+    "el": "Στα πορτογαλικά, η σειρά των λέξεων είναι αυστηρή: 'Eu leio um livro'. Στα ελληνικά, η σειρά είναι πιο ελεύθερη επειδή οι γραμματικοί ρόλοι σημειώνονται από τις καταλήξεις. Η πιο ουδέτερη σειρά στα ελληνικά είναι Ρήμα-Υποκείμενο-Αντικείμενο (VSO) ή SVO. Μπορείς να πεις 'Διαβάζω ένα βιβλίο' ή 'Εγώ διαβάζω ένα βιβλίο'. Το υποκείμενο συχνά παραλείπεται."
+   },
+   "contrast": {
+    "pt": "Português: ordem rígida SVO. Grego: ordem flexível, frequentemente VSO ou SVO, o foco muda com a ordem.",
+    "el": "Πορτογαλικά: αυστηρή σειρά SVO. Ελληνικά: ευέλικτη σειρά, συχνά VSO ή SVO, η έμφαση αλλάζει με τη σειρά."
+   },
+   "examples": [
+    {
+     "l1": "Eu como uma maçã.",
+     "l2": "Τρώω ένα μήλο.",
+     "hint": {
+      "pt": "verbo no início",
+      "el": "ρήμα στην αρχή"
+     }
+    },
+    {
+     "l1": "O João lê o jornal.",
+     "l2": "Διαβάζει την εφημερίδα ο Γιάννης.",
+     "hint": {
+      "pt": "ordem VSO comum em grego",
+      "el": "σειρά VSO κοινή στα ελληνικά"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Το βιβλίο διαβάζω εγώ.",
+    "correct": "Διαβάζω το βιβλίο.",
+    "why": {
+     "pt": "Colocar o objeto no início em grego muda o foco para o objeto, soando como 'É o livro que eu leio'.",
+     "el": "Η τοποθέτηση του αντικειμένου στην αρχή στα ελληνικά μεταφέρει την έμφαση στο αντικείμενο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu bebo água.'",
+     "el": "Μετάφρασε: 'Eu bebo água.'"
+    },
+    "solution": "Πίνω νερό.",
+    "accepted": [
+     "Εγώ πίνω νερό."
+    ]
+   },
+   "tags": [
+    "word_order",
+    "svo",
+    "vso"
+   ]
+  },
+  {
+   "id": "gr_a1_el_syn_002",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 20,
+   "title": {
+    "pt": "Frases existenciais: haver vs. υπάρχει",
+    "el": "Υπαρξιακές προτάσεις: haver έναντι υπάρχει"
+   },
+   "summary": {
+    "pt": "O português usa 'haver' ou 'ter'. O grego usa 'υπάρχει' ou, na fala quotidiana, 'έχει'.",
+    "el": "Τα πορτογαλικά χρησιμοποιούν 'haver' ή 'ter'. Τα ελληνικά χρησιμοποιούν 'υπάρχει' ή 'έχει' στον προφορικό λόγο."
+   },
+   "explanation": {
+    "pt": "Para dizer que algo existe, o português usa 'haver' (Há um parque) ou 'ter' no Brasil. O grego usa o verbo 'υπάρχω' (υπάρχει para singular, υπάρχουν para plural). Na língua falada do dia a dia, é muito comum usar o verbo 'έχω' (ter) de forma impessoal: 'Έχει ένα πάρκο' (Tem um parque).",
+    "el": "Για να πούμε ότι κάτι υπάρχει, τα πορτογαλικά χρησιμοποιούν 'haver'. Τα ελληνικά χρησιμοποιούν το ρήμα 'υπάρχω'. Στον καθημερινό προφορικό λόγο, είναι πολύ συνηθισμένο να χρησιμοποιείται το ρήμα 'έχω' απρόσωπα: 'Έχει ένα πάρκο'."
+   },
+   "contrast": {
+    "pt": "Português: haver/ter. Grego: υπάρχει (formal/neutro) ou έχει (coloquial).",
+    "el": "Πορτογαλικά: haver/ter. Ελληνικά: υπάρχει ή έχει."
+   },
+   "examples": [
+    {
+     "l1": "Há um supermercado perto.",
+     "l2": "Υπάρχει ένα σούπερ μάρκετ κοντά.",
+     "hint": {
+      "pt": "singular: υπάρχει",
+      "el": "ενικός: υπάρχει"
+     }
+    },
+    {
+     "l1": "Há dois carros na rua.",
+     "l2": "Υπάρχουν δύο αυτοκίνητα στον δρόμο.",
+     "hint": {
+      "pt": "plural: υπάρχουν",
+      "el": "πληθυντικός: υπάρχουν"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είναι ένα πάρκο εδώ.",
+    "correct": "Υπάρχει ένα πάρκο εδώ.",
+    "why": {
+     "pt": "'Είναι' (ser/estar) não se usa para existência em grego, usa-se 'υπάρχει'.",
+     "el": "Το 'Είναι' δεν χρησιμοποιείται για ύπαρξη στα ελληνικά, χρησιμοποιείται το 'υπάρχει'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Há um café aqui?'",
+     "el": "Μετάφρασε: 'Há um café aqui?'"
+    },
+    "solution": "Υπάρχει ένα καφέ εδώ;",
+    "accepted": [
+     "Έχει καφέ εδώ;"
+    ]
+   },
+   "tags": [
+    "existential",
+    "iparhi",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_syn_003",
+   "level": "A1",
+   "category": "sentence_structure",
+   "order": 30,
+   "title": {
+    "pt": "Imperativo: verbo no início, sem sujeito",
+    "el": "Προστακτική: ρήμα στην αρχή, χωρίς υποκείμενο"
+   },
+   "summary": {
+    "pt": "Ambas as línguas omitem o sujeito no imperativo. O grego usa formas verbais específicas.",
+    "el": "Και οι δύο γλώσσες παραλείπουν το υποκείμενο στην προστακτική. Τα ελληνικά χρησιμοποιούν ειδικούς τύπους."
+   },
+   "explanation": {
+    "pt": "O imperativo dirige-se a alguém. Em português dizes 'Abre a porta!'. Em grego, usas a forma de imperativo do verbo: 'Άνοιξε την πόρτα!'. Para a negação, o português usa 'Não abras' e o grego exige a partícula 'μη(ν)' seguida de uma forma verbal específica (subjuntivo dependente): 'Μην ανοίξεις την πόρτα!'.",
+    "el": "Η προστακτική απευθύνεται σε κάποιον. Στα πορτογαλικά λες 'Abre a porta!'. Στα ελληνικά, χρησιμοποιείς τον τύπο της προστακτικής: 'Άνοιξε την πόρτα!'. Για την άρνηση, τα ελληνικά απαιτούν το μόριο 'μη(ν)' ακολουθούμενο από εξαρτημένο τύπο: 'Μην ανοίξεις την πόρτα!'."
+   },
+   "contrast": {
+    "pt": "Português: imperativo sem sujeito, negação com 'não'. Grego: imperativo sem sujeito, negação com 'μην' + subjuntivo.",
+    "el": "Πορτογαλικά: προστακτική χωρίς υποκείμενο, άρνηση με 'não'. Ελληνικά: προστακτική χωρίς υποκείμενο, άρνηση με 'μην'."
+   },
+   "examples": [
+    {
+     "l1": "Abre a porta!",
+     "l2": "Άνοιξε την πόρτα!",
+     "hint": {
+      "pt": "forma afirmativa",
+      "el": "καταφατικός τύπος"
+     }
+    },
+    {
+     "l1": "Não abras a janela!",
+     "l2": "Μην ανοίξεις το παράθυρο!",
+     "hint": {
+      "pt": "negação com μην",
+      "el": "άρνηση με μην"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Δεν ανοίγεις την πόρτα!",
+    "correct": "Μην ανοίξεις την πόρτα!",
+    "why": {
+     "pt": "A negação do imperativo em grego exige 'μη(ν)' e o tempo dependente, não o presente do indicativo com 'δεν'.",
+     "el": "Η άρνηση της προστακτικής στα ελληνικά απαιτεί 'μη(ν)' και εξαρτημένο τύπο, όχι τον ενεστώτα με 'δεν'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Não fales!'",
+     "el": "Μετάφρασε: 'Não fales!'"
+    },
+    "solution": "Μην μιλάς!",
+    "accepted": [
+     "Μην μιλήσεις!"
+    ]
+   },
+   "tags": [
+    "imperative",
+    "min",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_con_001",
+   "level": "A1",
+   "category": "conjunctions",
+   "order": 10,
+   "title": {
+    "pt": "και, αλλά, ή, επειδή: ligação sem inversão",
+    "el": "και, αλλά, ή, επειδή: σύνδεση χωρίς αντιστροφή"
+   },
+   "summary": {
+    "pt": "As conjunções gregas funcionam como as portuguesas e não alteram a ordem básica das palavras.",
+    "el": "Οι ελληνικοί σύνδεσμοι λειτουργούν όπως οι πορτογαλικοί και δεν αλλάζουν τη βασική σειρά λέξεων."
+   },
+   "explanation": {
+    "pt": "As conjunções mais comuns são 'και' (e), 'αλλά' (mas), 'ή' (ou) e 'επειδή' (porque). Elas ligam palavras ou orações e deixam a ordem das palavras intocada, tal como em português. 'Μου αρέσει το τσάι και ο καφές'. Com 'επειδή', a ordem normal mantém-se: 'Μένω σπίτι επειδή βρέχει'.",
+    "el": "Οι πιο συνηθισμένοι σύνδεσμοι είναι 'και', 'αλλά', 'ή' και 'επειδή'. Συνδέουν λέξεις ή προτάσεις και αφήνουν τη σειρά λέξεων άθικτη, όπως στα πορτογαλικά. Με το 'επειδή', η κανονική σειρά διατηρείται: 'Μένω σπίτι επειδή βρέχει'."
+   },
+   "contrast": {
+    "pt": "Português: e, mas, ou, porque. Grego: και, αλλά, ή, επειδή. A ordem da oração não muda.",
+    "el": "Πορτογαλικά: e, mas, ou, porque. Ελληνικά: και, αλλά, ή, επειδή. Η σειρά δεν αλλάζει."
+   },
+   "examples": [
+    {
+     "l1": "Gosto de chá e café.",
+     "l2": "Μου αρέσει το τσάι και ο καφές."
+    },
+    {
+     "l1": "Fico em casa porque chove.",
+     "l2": "Μένω σπίτι επειδή βρέχει.",
+     "hint": {
+      "pt": "nenhuma inversão",
+      "el": "καμία αντιστροφή"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Θέλω νερό και ψωμί και τυρί.",
+    "correct": "Θέλω νερό, ψωμί και τυρί.",
+    "why": {
+     "pt": "O grego, tal como o português, usa vírgulas para listar itens e coloca 'και' apenas antes do último elemento.",
+     "el": "Τα ελληνικά, όπως και τα πορτογαλικά, χρησιμοποιούν κόμματα για λίστες και βάζουν 'και' μόνο πριν από το τελευταίο στοιχείο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Estou cansado, mas feliz.'",
+     "el": "Μετάφρασε: 'Estou cansado, mas feliz.'"
+    },
+    "solution": "Είμαι κουρασμένος αλλά χαρούμενος.",
+    "accepted": []
+   },
+   "tags": [
+    "conjunctions",
+    "kai",
+    "alla"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_001",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 10,
+   "title": {
+    "pt": "Presente: ações habituais e atuais",
+    "el": "Ενεστώτας: συνήθεις και τρέχουσες πράξεις"
+   },
+   "summary": {
+    "pt": "O grego tem apenas um tempo presente, tal como o português, que cobre hábitos e ações do momento.",
+    "el": "Τα ελληνικά έχουν μόνο έναν χρόνο ενεστώτα, όπως τα πορτογαλικά, που καλύπτει συνήθειες και τρέχουσες πράξεις."
+   },
+   "explanation": {
+    "pt": "O português e o grego partilham a mesma lógica no presente: uma única forma verbal cobre 'Eu trabalho todos os dias' e 'Eu trabalho agora'. Em grego, o sujeito é frequentemente omitido porque a terminação do verbo já indica a pessoa: 'Πίνω' (Eu bebo), 'Πίνεις' (Tu bebes). Não precisas de dizer 'Εγώ' a menos que queiras dar ênfase.",
+    "el": "Τα πορτογαλικά και τα ελληνικά μοιράζονται την ίδια λογική στον ενεστώτα: ένας τύπος καλύπτει το 'Eu trabalho todos os dias' και το 'Eu trabalho agora'. Στα ελληνικά, το υποκείμενο συχνά παραλείπεται επειδή η κατάληξη δείχνει το πρόσωπο: 'Πίνω', 'Πίνεις'."
+   },
+   "contrast": {
+    "pt": "Português: bebo, bebes. Grego: πίνω, πίνεις. Omissão do pronome sujeito é a norma.",
+    "el": "Πορτογαλικά: bebo, bebes. Ελληνικά: πίνω, πίνεις. Η παράλειψη της αντωνυμίας είναι ο κανόνας."
+   },
+   "examples": [
+    {
+     "l1": "Eu bebo café todas as manhãs.",
+     "l2": "Πίνω καφέ κάθε πρωί."
+    },
+    {
+     "l1": "Ela estuda grego.",
+     "l2": "Μαθαίνει ελληνικά.",
+     "hint": {
+      "pt": "sem 'ela' (αυτή)",
+      "el": "χωρίς 'αυτή'"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Εγώ πίνω καφέ κάθε πρωί.",
+    "correct": "Πίνω καφέ κάθε πρωί.",
+    "why": {
+     "pt": "Usar o pronome 'Εγώ' em frases simples soa enfático demais. A terminação '-ω' já diz que és tu.",
+     "el": "Η χρήση της αντωνυμίας 'Εγώ' σε απλές προτάσεις ακούγεται πολύ εμφατική. Η κατάληξη '-ω' αρκεί."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Nós comemos peixe.'",
+     "el": "Μετάφρασε: 'Nós comemos peixe.'"
+    },
+    "solution": "Τρώμε ψάρι.",
+    "accepted": [
+     "Εμείς τρώμε ψάρι."
+    ]
+   },
+   "tags": [
+    "present_simple",
+    "subject_drop",
+    "habits"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_002",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 20,
+   "title": {
+    "pt": "Passado pontual: o Aoristo",
+    "el": "Αόριστος: απλή παρελθοντική πράξη"
+   },
+   "summary": {
+    "pt": "Para ações concluídas no passado, o grego usa o Aoristo, que corresponde ao Pretérito Perfeito em português.",
+    "el": "Για ολοκληρωμένες πράξεις στο παρελθόν, τα ελληνικά χρησιμοποιούν τον Αόριστο."
+   },
+   "explanation": {
+    "pt": "Quando falas de uma ação pontual e concluída no passado ('Ontem eu trabalhei', 'Eu comi'), o grego usa o Aoristo. As terminações do Aoristo são geralmente '-α, -ες, -ε' para a primeira conjugação. É importante notar que o grego não usa o tempo composto com 'ter' (έχω) quando há um marcador de tempo passado específico como 'ontem' (χθες).",
+    "el": "Όταν μιλάμε για μια συγκεκριμένη και ολοκληρωμένη πράξη στο παρελθόν, τα ελληνικά χρησιμοποιούν τον Αόριστο. Οι καταλήξεις είναι συνήθως '-α, -ες, -ε'. Τα ελληνικά δεν χρησιμοποιούν τον παρακείμενο (με 'έχω') όταν υπάρχει συγκεκριμένος χρονικός προσδιορισμός όπως 'χθες'."
+   },
+   "contrast": {
+    "pt": "Português: trabalhei, comi. Grego: δούλεψα, έφαγα. Sem verbo auxiliar 'ter'.",
+    "el": "Πορτογαλικά: trabalhei, comi. Ελληνικά: δούλεψα, έφαγα. Χωρίς βοηθητικό ρήμα."
+   },
+   "examples": [
+    {
+     "l1": "Ontem eu trabalhei muito.",
+     "l2": "Χθες δούλεψα πολύ.",
+     "hint": {
+      "pt": "Aoristo de δουλεύω",
+      "el": "Αόριστος του δουλεύω"
+     }
+    },
+    {
+     "l1": "Nós comemos peixe.",
+     "l2": "Φάγαμε ψάρι.",
+     "hint": {
+      "pt": "Aoristo irregular de τρώω",
+      "el": "Αόριστος του τρώω"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Χθες έχω δουλέψει.",
+    "correct": "Χθες δούλεψα.",
+    "why": {
+     "pt": "Em grego, com marcadores de tempo passado (ontem, em 2020), usa-se o Aoristo simples, não o tempo composto com 'έχω'.",
+     "el": "Στα ελληνικά, με δείκτες παρελθόντος (χθες), χρησιμοποιείται ο Αόριστος, όχι ο παρακείμενος με 'έχω'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu bebi água.'",
+     "el": "Μετάφρασε: 'Eu bebi água.'"
+    },
+    "solution": "Ήπια νερό.",
+    "accepted": []
+   },
+   "tags": [
+    "aorist",
+    "past_simple",
+    "tenses"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_003",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 30,
+   "title": {
+    "pt": "Expressar gosto: 'μου αρέσει' em vez de 'gostar'",
+    "el": "Έκφραση προτίμησης: 'μου αρέσει'"
+   },
+   "summary": {
+    "pt": "O português usa o verbo 'gostar'. O grego usa a construção 'μου αρέσει' (agrada-me).",
+    "el": "Τα πορτογαλικά χρησιμοποιούν το ρήμα 'gostar'. Τα ελληνικά χρησιμοποιούν το 'μου αρέσει'."
+   },
+   "explanation": {
+    "pt": "Para dizer que gostas de algo, o grego não usa um verbo equivalente a 'gostar' com a preposição 'de'. Em vez disso, usa a estrutura impessoal 'μου αρέσει' (a mim agrada-me) seguida do sujeito no caso Nominativo. 'Eu gosto de café' torna-se 'Μου αρέσει ο καφές' (A mim agrada-me o café). Para verbos, usa-se 'να': 'Μου αρέσει να ταξιδεύω'.",
+    "el": "Για να πεις ότι σου αρέσει κάτι, τα ελληνικά χρησιμοποιούν την απρόσωπη δομή 'μου αρέσει' (σε μένα αρέσει) ακολουθούμενη από το υποκείμενο σε Ονομαστική. 'Eu gosto de café' γίνεται 'Μου αρέσει ο καφές'. Για ρήματα, χρησιμοποιείται το 'να': 'Μου αρέσει να ταξιδεύω'."
+   },
+   "contrast": {
+    "pt": "Português: Eu gosto de + substantivo. Grego: μου αρέσει + substantivo no nominativo.",
+    "el": "Πορτογαλικά: Eu gosto de + ουσιαστικό. Ελληνικά: μου αρέσει + ονομαστική."
+   },
+   "examples": [
+    {
+     "l1": "Eu gosto de café.",
+     "l2": "Μου αρέσει ο καφές.",
+     "hint": {
+      "pt": "o café é o sujeito",
+      "el": "ο καφές είναι το υποκείμενο"
+     }
+    },
+    {
+     "l1": "Nós gostamos de viajar.",
+     "l2": "Μας αρέσει να ταξιδεύουμε.",
+     "hint": {
+      "pt": "com verbo: να",
+      "el": "με ρήμα: να"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Αγαπώ τον καφέ.",
+    "correct": "Μου αρέσει ο καφές.",
+    "why": {
+     "pt": "O verbo 'αγαπώ' significa 'amar'. Para 'gostar', o grego usa 'μου αρέσει'.",
+     "el": "Το ρήμα 'αγαπώ' σημαίνει 'amar'. Για το 'gostar', χρησιμοποιείται το 'μου αρέσει'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu gosto de chocolate.'",
+     "el": "Μετάφρασε: 'Eu gosto de chocolate.'"
+    },
+    "solution": "Μου αρέσει η σοκολάτα.",
+    "accepted": []
+   },
+   "tags": [
+    "likes",
+    "impersonal",
+    "nominative"
+   ]
+  },
+  {
+   "id": "gr_a1_el_vrb_004",
+   "level": "A1",
+   "category": "verbs_tenses",
+   "order": 40,
+   "title": {
+    "pt": "Ir: 'πάω' e a preposição 'σε'",
+    "el": "Πηγαίνω: 'πάω' και η πρόθεση 'σε'"
+   },
+   "summary": {
+    "pt": "O verbo 'ir' em grego é 'πάω' e combina-se com a preposição 'σε' + artigo.",
+    "el": "Το ρήμα 'πάω' συνδυάζεται με την πρόθεση 'σε' και το άρθρο."
+   },
+   "explanation": {
+    "pt": "O verbo 'ir' traduz-se geralmente por 'πάω' ou 'πηγαίνω'. Para indicar o destino, usas a preposição 'σε' que se funde com o artigo: 'σε + το = στο' (ao/no), 'σε + την = στην' (à/na). Exceção importante: a palavra 'σπίτι' (casa) quando usada como destino (para casa) não leva preposição nem artigo: 'Πάω σπίτι'.",
+    "el": "Το ρήμα 'πάω' χρησιμοποιείται για κίνηση. Για προορισμό, χρησιμοποιείς την πρόθεση 'σε' που ενώνεται με το άρθρο: 'σε + το = στο'. Εξαίρεση: η λέξη 'σπίτι' ως προορισμός δεν παίρνει πρόθεση ή άρθρο: 'Πάω σπίτι'."
+   },
+   "contrast": {
+    "pt": "Português: ir a/para + lugar. Grego: πάω + σε (sto/stin) + lugar. 'Casa' (σπίτι) sem preposição.",
+    "el": "Πορτογαλικά: ir a/para. Ελληνικά: πάω + σε + άρθρο. 'Σπίτι' χωρίς πρόθεση."
+   },
+   "examples": [
+    {
+     "l1": "Vou ao mercado.",
+     "l2": "Πάω στην αγορά.",
+     "hint": {
+      "pt": "se + tin = stin",
+      "el": "σε + την = στην"
+     }
+    },
+    {
+     "l1": "Vou para casa.",
+     "l2": "Πάω σπίτι.",
+     "hint": {
+      "pt": "sem preposição",
+      "el": "χωρίς πρόθεση"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Πάω στο σπίτι.",
+    "correct": "Πάω σπίτι.",
+    "why": {
+     "pt": "Tal como em inglês ('go home'), a palavra 'σπίτι' como destino não leva preposição nem artigo em grego.",
+     "el": "Η λέξη 'σπίτι' ως κατεύθυνση δεν παίρνει πρόθεση 'σε' ούτε άρθρο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Nós vamos ao cinema.'",
+     "el": "Μετάφρασε: 'Nós vamos ao cinema.'"
+    },
+    "solution": "Πάμε στον κινηματογράφο.",
+    "accepted": [
+     "Πηγαίνουμε στον κινηματογράφο."
+    ]
+   },
+   "tags": [
+    "motion",
+    "pao",
+    "preposition_se"
+   ]
+  },
+  {
+   "id": "gr_a1_el_bhv_001",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 10,
+   "title": {
+    "pt": "είμαι: um só verbo para 'ser' e 'estar'",
+    "el": "είμαι: ένα ρήμα για 'ser' e 'estar'"
+   },
+   "summary": {
+    "pt": "O português distingue 'ser' e 'estar'. O grego usa 'είμαι' para ambas as situações.",
+    "el": "Τα πορτογαλικά ξεχωρίζουν το 'ser' e 'estar'. Τα ελληνικά χρησιμοποιούν το 'είμαι' και για τα δύο."
+   },
+   "explanation": {
+    "pt": "O português tem dois verbos copulativos: 'ser' (características permanentes) e 'estar' (estados temporários). O grego simplificou isto: existe apenas o verbo 'είμαι'. Dizes 'Είμαι Πορτογάλος' (Eu sou português) e 'Είμαι κουρασμένος' (Eu estou cansado) com o mesmo verbo. A forma depende apenas do sujeito.",
+    "el": "Τα πορτογαλικά έχουν δύο ρήματα: 'ser' και 'estar'. Τα ελληνικά έχουν μόνο το 'είμαι'. Λες 'Είμαι Πορτογάλος' και 'Είμαι κουρασμένος' με το ίδιο ρήμα."
+   },
+   "contrast": {
+    "pt": "Português: ser vs. estar. Grego: apenas είμαι.",
+    "el": "Πορτογαλικά: ser vs. estar. Ελληνικά: μόνο είμαι."
+   },
+   "examples": [
+    {
+     "l1": "Eu sou português.",
+     "l2": "Είμαι Πορτογάλος."
+    },
+    {
+     "l1": "Eu estou cansado.",
+     "l2": "Είμαι κουρασμένος.",
+     "hint": {
+      "pt": "mesmo verbo",
+      "el": "ίδιο ρήμα"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Στέκομαι κουρασμένος.",
+    "correct": "Είμαι κουρασμένος.",
+    "why": {
+     "pt": "Não existe um verbo separado para 'estar' (estado temporário) em grego; 'είμαι' cobre tudo.",
+     "el": "Δεν υπάρχει ξεχωριστό ρήμα για το 'estar' στα ελληνικά. Το 'είμαι' καλύπτει τα πάντα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Ela está feliz.'",
+     "el": "Μετάφρασε: 'Ela está feliz.'"
+    },
+    "solution": "Είναι χαρούμενη.",
+    "accepted": [
+     "Αυτή είναι χαρούμενη."
+    ]
+   },
+   "tags": [
+    "be",
+    "eimai",
+    "copula"
+   ]
+  },
+  {
+   "id": "gr_a1_el_bhv_002",
+   "level": "A1",
+   "category": "be_and_have",
+   "order": 20,
+   "title": {
+    "pt": "Fome, frio e calor: verbos próprios em grego",
+    "el": "Πείνα, κρύο και ζέστη: ειδικά ρήματα"
+   },
+   "summary": {
+    "pt": "O português usa 'ter' ou 'estar com' + substantivo. O grego usa verbos específicos para sensações físicas.",
+    "el": "Τα πορτογαλικά χρησιμοποιούν 'ter'. Τα ελληνικά χρησιμοποιούν ρήματα για τις σωματικές αισθήσεις."
+   },
+   "explanation": {
+    "pt": "Muitas frases de estado em português usam 'ter': 'Eu tenho fome', 'Eu tenho frio'. O grego não usa o verbo 'ter' (έχω) para isto. Em vez disso, usa verbos próprios: 'Πεινάω' (Eu tenho fome / Eu fomeio), 'Κρυώνω' (Eu tenho frio / Eu arrefeço), 'Ζεσταίνομαι' (Eu tenho calor). O verbo 'έχω' reserva-se para posse real: 'Έχω ένα αυτοκίνητο'.",
+    "el": "Στα πορτογαλικά λέμε 'Eu tenho fome'. Στα ελληνικά δεν χρησιμοποιείται το 'έχω' για αυτό. Χρησιμοποιούνται ρήματα: 'Πεινάω', 'Κρυώνω', 'Ζεσταίνομαι'. Το 'έχω' χρησιμοποιείται για πραγματική κατοχή: 'Έχω ένα αυτοκίνητο'."
+   },
+   "contrast": {
+    "pt": "Português: ter fome / ter frio. Grego: πεινάω / κρυώνω (verbos).",
+    "el": "Πορτογαλικά: ter fome. Ελληνικά: πεινάω / κρυώνω (ρήματα)."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho fome.",
+     "l2": "Πεινάω.",
+     "hint": {
+      "pt": "verbo πεινάω",
+      "el": "ρήμα πεινάω"
+     }
+    },
+    {
+     "l1": "Nós estamos com frio.",
+     "l2": "Κρυώνουμε.",
+     "hint": {
+      "pt": "verbo κρυώνω",
+      "el": "ρήμα κρυώνω"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Έχω πείνα.",
+    "correct": "Πεινάω.",
+    "why": {
+     "pt": "Em grego, sensações expressam-se com verbos, não com 'ter' + substantivo.",
+     "el": "Στα ελληνικά, οι αισθήσεις εκφράζονται με ρήματα, όχι με 'έχω' + ουσιαστικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Tu tens sede?'",
+     "el": "Μετάφρασε: 'Tu tens sede?'"
+    },
+    "solution": "Διψάς;",
+    "accepted": [
+     "Διψάτε;"
+    ]
+   },
+   "tags": [
+    "have",
+    "states",
+    "peinao"
+   ]
+  },
+  {
+   "id": "gr_a1_el_mdl_001",
+   "level": "A1",
+   "category": "modal_verbs",
+   "order": 10,
+   "title": {
+    "pt": "Modalverben: μπορώ e πρέπει",
+    "el": "Modικά ρήματα: μπορώ και πρέπει"
+   },
+   "summary": {
+    "pt": "Os verbos modais em grego são seguidos por 'να' + verbo no subjuntivo.",
+    "el": "Τα modικά ρήματα στα ελληνικά ακολουθούνται από 'να' + εξαρτημένο τύπο."
+   },
+   "explanation": {
+    "pt": "O grego não tem infinitivo. Para expressar 'poder' (μπορώ) ou 'dever' (πρέπει), usas o verbo modal seguido da partícula 'να' e do verbo principal numa forma especial chamada dependente (subjuntivo). 'Eu posso nadar' é 'Μπορώ να κολυμπήσω'. Não há preposição 'de' ou 'a' entre os verbos como em português.",
+    "el": "Τα ελληνικά δεν έχουν απαρέμφατο. Για το 'poder' (μπορώ) ή 'dever' (πρέπει), χρησιμοποιείς το modικό ρήμα, το μόριο 'να' και τον εξαρτημένο τύπο. 'Eu posso nadar' είναι 'Μπορώ να κολυμπήσω'."
+   },
+   "contrast": {
+    "pt": "Português: poder + infinitivo. Grego: μπορώ + να + subjuntivo.",
+    "el": "Πορτογαλικά: poder + infinitivo. Ελληνικά: μπορώ + να + εξαρτημένος."
+   },
+   "examples": [
+    {
+     "l1": "Eu posso nadar.",
+     "l2": "Μπορώ να κολυμπήσω.",
+     "hint": {
+      "pt": "na + subjuntivo",
+      "el": "να + εξαρτημένος"
+     }
+    },
+    {
+     "l1": "Tu deves dormir.",
+     "l2": "Πρέπει να κοιμηθείς.",
+     "hint": {
+      "pt": "prepi = dever",
+      "el": "πρέπει = dever"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μπορώ κολυμπάω.",
+    "correct": "Μπορώ να κολυμπήσω.",
+    "why": {
+     "pt": "Falta a partícula 'να' e o verbo principal está no presente em vez do subjuntivo.",
+     "el": "Λείπει το μόριο 'να' και το ρήμα είναι στον ενεστώτα αντί για εξαρτημένο τύπο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu quero comer.'",
+     "el": "Μετάφρασε: 'Eu quero comer.'"
+    },
+    "solution": "Θέλω να φάω.",
+    "accepted": []
+   },
+   "tags": [
+    "modal_verbs",
+    "na",
+    "subjunctive"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_001",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 10,
+   "title": {
+    "pt": "Negação: 'δεν' e 'μην'",
+    "el": "Άρνηση: 'δεν' και 'μην'"
+   },
+   "summary": {
+    "pt": "O grego tem duas palavras para 'não': 'δεν' para factos e 'μην' para ordens e desejos.",
+    "el": "Τα ελληνικά έχουν δύο λέξεις για το 'não': 'δεν' για γεγονότα και 'μην' για εντολές."
+   },
+   "explanation": {
+    "pt": "Para negar uma frase declarativa no presente ou passado, usas sempre 'δεν' antes do verbo: 'Δεν μιλάω' (Eu não falo). Mas para proibições (imperativo) ou após a partícula 'να', usas 'μην' (ou 'μη' antes de consoante forte): 'Μην ανοίξεις!' (Não abras!). Confundir os dois é um erro comum.",
+    "el": "Για να αρνηθείς μια πρόταση στον ενεστώτα ή αόριστο, χρησιμοποιείς πάντα 'δεν': 'Δεν μιλάω'. Για απαγορεύσεις (προστακτική) ή μετά το 'να', χρησιμοποιείς 'μην': 'Μην ανοίξεις!'."
+   },
+   "contrast": {
+    "pt": "Português: apenas 'não'. Grego: 'δεν' (indicativo) vs. 'μην' (imperativo/subjuntivo).",
+    "el": "Πορτογαλικά: μόνο 'não'. Ελληνικά: 'δεν' έναντι 'μην'."
+   },
+   "examples": [
+    {
+     "l1": "Eu não falo grego.",
+     "l2": "Δεν μιλάω ελληνικά.",
+     "hint": {
+      "pt": "indicativo: δεν",
+      "el": "οριστική: δεν"
+     }
+    },
+    {
+     "l1": "Não abras a porta!",
+     "l2": "Μην ανοίξεις την πόρτα!",
+     "hint": {
+      "pt": "imperativo: μην",
+      "el": "προστακτική: μην"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μην μιλάω ελληνικά.",
+    "correct": "Δεν μιλάω ελληνικά.",
+    "why": {
+     "pt": "'Μην' usa-se apenas para proibições. Para negar factos ('Eu não falo'), usa-se sempre 'δεν'.",
+     "el": "Το 'Μην' χρησιμοποιείται μόνο για απαγορεύσεις. Για γεγονότα χρησιμοποιείται το 'δεν'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Nega a frase: 'Eu bebo café.'",
+     "el": "Αρνήσου την πρόταση: 'Eu bebo café.'"
+    },
+    "solution": "Δεν πίνω καφέ.",
+    "accepted": []
+   },
+   "tags": [
+    "negation",
+    "den",
+    "min"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_002",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 20,
+   "title": {
+    "pt": "Perguntas com palavra interrogativa",
+    "el": "Ερωτήσεις με ερωτηματική λέξη"
+   },
+   "summary": {
+    "pt": "As palavras interrogativas gregas colocam-se no início da frase, tal como em português.",
+    "el": "Οι ερωτηματικές λέξεις στα ελληνικά μπαίνουν στην αρχή της πρότασης."
+   },
+   "explanation": {
+    "pt": "As palavras interrogativas são 'Πού' (Onde), 'Πότε' (Quando), 'Τι' (O que), 'Ποιος' (Quem), 'Γιατί' (Porquê). Colocam-se no início da frase. A ordem das palavras mantém-se geralmente a mesma da frase declarativa, apenas com uma entoação ascendente na fala e um ponto de interrogação (;) no final, que em grego parece um ponto e vírgula.",
+    "el": "Οι ερωτηματικές λέξεις είναι 'Πού', 'Πότε', 'Τι', 'Ποιος', 'Γιατί'. Μπαίνουν στην αρχή. Η σειρά λέξεων παραμένει η ίδια, με ερωτηματικό τόνο και το ελληνικό ερωτηματικό ';' στο τέλος."
+   },
+   "contrast": {
+    "pt": "Onde / Quando / O que. Grego: Πού / Πότε / Τι. O ponto de interrogação grego é ';'.",
+    "el": "Πορτογαλικά: Onde / Quando. Ελληνικά: Πού / Πότε. Το ερωτηματικό είναι ';'."
+   },
+   "examples": [
+    {
+     "l1": "Onde moras?",
+     "l2": "Πού μένεις;"
+    },
+    {
+     "l1": "O que é isto?",
+     "l2": "Τι είναι αυτό;",
+     "hint": {
+      "pt": "Ti = o que",
+      "el": "Τι = o que"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Πού εσύ μένεις;",
+    "correct": "Πού μένεις;",
+    "why": {
+     "pt": "O pronome pessoal 'εσύ' é omitido nas perguntas, a menos que se queira dar forte ênfase à pessoa.",
+     "el": "Η αντωνυμία 'εσύ' παραλείπεται στις ερωτήσεις, εκτός αν θέλουμε έντονη έμφαση."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Quando comes?'",
+     "el": "Μετάφρασε: 'Quando comes?'"
+    },
+    "solution": "Πότε τρως;",
+    "accepted": [
+     "Πότε τρώς;"
+    ]
+   },
+   "tags": [
+    "wh_questions",
+    "pou",
+    "pote"
+   ]
+  },
+  {
+   "id": "gr_a1_el_qst_003",
+   "level": "A1",
+   "category": "questions_negation",
+   "order": 30,
+   "title": {
+    "pt": "Sim e Não: atenção ao 'Ναι'",
+    "el": "Ναι και Όχι: προσοχή στο 'Ναι'"
+   },
+   "summary": {
+    "pt": "A palavra grega para 'sim' soa como o 'não' em muitas línguas, e vice-versa.",
+    "el": "Η λέξη για το 'sim' ακούγεται σαν 'não' σε άλλες γλώσσες."
+   },
+   "explanation": {
+    "pt": "Esta é uma das maiores armadilhas para iniciantes. Em grego, 'Sim' diz-se 'Ναι' (pronuncia-se 'ne'), e 'Não' diz-se 'Όχι' (pronuncia-se 'ochi'). Responder 'Ναι' a uma pergunta negativa pode causar confusão se não estiveres atento. A forma soa exatamente como a negação em russo ou línguas eslavas.",
+    "el": "Αυτή είναι μια μεγάλη παγίδα. Στα ελληνικά, το 'Sim' είναι 'Ναι' και το 'Não' είναι 'Όχι'. Το 'Ναι' ακούγεται σαν άρνηση σε άλλες γλώσσες."
+   },
+   "contrast": {
+    "pt": "Português: Sim / Não. Grego: Ναι (Sim) / Όχι (Não).",
+    "el": "Πορτογαλικά: Sim / Não. Ελληνικά: Ναι / Όχι."
+   },
+   "examples": [
+    {
+     "l1": "Falas português? - Sim.",
+     "l2": "Μιλάς πορτογαλικά; - Ναι.",
+     "hint": {
+      "pt": "Ναι = Sim",
+      "el": "Ναι = Sim"
+     }
+    },
+    {
+     "l1": "Estás cansado? - Não.",
+     "l2": "Είσαι κουρασμένος; - Όχι.",
+     "hint": {
+      "pt": "Όχι = Não",
+      "el": "Όχι = Não"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μιλάς ελληνικά; - Ναι, δεν μιλάω.",
+    "correct": "Μιλάς ελληνικά; - Όχι, δεν μιλάω.",
+    "why": {
+     "pt": "'Ναι' significa 'Sim'. Responder 'Ναι' a uma negação ou confirmar uma negação com 'Ναι' está errado.",
+     "el": "Το 'Ναι' σημαίνει 'Sim'. Η χρήση του για επιβεβαίωση άρνησης είναι λάθος."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Como dizes 'Não, obrigado' em grego?",
+     "el": "Πώς λες 'Não, obrigado' στα ελληνικά;"
+    },
+    "solution": "Όχι, ευχαριστώ.",
+    "accepted": []
+   },
+   "tags": [
+    "short_answers",
+    "nai",
+    "ochi"
+   ]
+  },
+  {
+   "id": "gr_a1_el_nou_001",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 10,
+   "title": {
+    "pt": "Três géneros: masculino, feminino e neutro",
+    "el": "Τρία γένη: αρσενικό, θηλυκό και ουδέτερο"
+   },
+   "summary": {
+    "pt": "O grego tem três géneros grammaticais, incluindo o neutro, e o artigo definido concorda com o substantivo.",
+    "el": "Τα ελληνικά έχουν τρία γένη, συμπεριλαμβανομένου του ουδέτερου."
+   },
+   "explanation": {
+    "pt": "O português tem masculino e feminino. O grego acrescenta o género neutro. O artigo definido é 'ο' (masculino), 'η' (feminino) e 'το' (neutro). O género em grego nem sempre corresponde ao português. 'O homem' é masculino ('ο άντρας'), mas 'o carro' é neutro ('το αυτοκίνητο'). É preciso memorizar o artigo com cada substantivo novo.",
+    "el": "Τα πορτογαλικά έχουν αρσενικό και θηλυκό. Τα ελληνικά έχουν και ουδέτερο. Το οριστικό άρθρο είναι 'ο', 'η', 'το'. Το γένος δεν ταιριάζει πάντα με τα πορτογαλικά. 'Το αυτοκίνητο' είναι ουδέτερο."
+   },
+   "contrast": {
+    "pt": "Português: o / a. Grego: ο / η / το. O género nem sempre é previsível.",
+    "el": "Πορτογαλικά: o / a. Ελληνικά: ο / η / το."
+   },
+   "examples": [
+    {
+     "l1": "O homem e a mulher.",
+     "l2": "Ο άντρας και η γυναίκα."
+    },
+    {
+     "l1": "O carro (neutro).",
+     "l2": "Το αυτοκίνητο.",
+     "hint": {
+      "pt": "neutro: το",
+      "el": "ουδέτερο: το"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Το άντρας.",
+    "correct": "Ο άντρας.",
+    "why": {
+     "pt": "'O homem' é masculino em grego. A tradução literal do artigo não funciona.",
+     "el": "Ο 'άντρας' είναι αρσενικός. Η κυριολεκτική μετάφραση του άρθρου δεν λειτουργεί πάντα."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Qual é o artigo para 'νερό' (água)?",
+     "el": "Ποιο είναι το άρθρο για το 'νερό';"
+    },
+    "solution": "το",
+    "accepted": []
+   },
+   "tags": [
+    "articles",
+    "gender",
+    "neuter"
+   ]
+  },
+  {
+   "id": "gr_a1_el_nou_002",
+   "level": "A1",
+   "category": "nouns_articles",
+   "order": 20,
+   "title": {
+    "pt": "Plural: terminações variáveis",
+    "el": "Πληθυντικός: διάφορες καταλήξεις"
+   },
+   "summary": {
+    "pt": "O plural em grego não se forma apenas com '-s'. As terminações mudam consoante o género e a declinação.",
+    "el": "Ο πληθυντικός στα ελληνικά δεν σχηματίζεται μόνο με '-s'."
+   },
+   "explanation": {
+    "pt": "Em português, basta adicionar '-s' para formar o plural. Em grego, as terminações mudam. Para substantivos masculinos em '-ος', o plural é '-οι' (ο φίλος -> οι φίλοι). Para neutros em '-ι', o plural é '-ια' (το τραπέζι -> τα τραπέζια). O artigo também deve mudar para o plural: 'οι' (masc/fem) ou 'τα' (neutro).",
+    "el": "Στα πορτογαλικά, προσθέτεις '-s'. Στα ελληνικά, οι καταλήξεις αλλάζουν. Για αρσενικά σε '-ος', ο πληθυντικός είναι '-οι'. Το άρθρο επίσης αλλάζει: 'οι' ή 'τα'."
+   },
+   "contrast": {
+    "pt": "Português: carro -> carros. Grego: ο φίλος -> οι φίλοι.",
+    "el": "Πορτογαλικά: carro -> carros. Ελληνικά: ο φίλος -> οι φίλοι."
+   },
+   "examples": [
+    {
+     "l1": "O amigo - Os amigos.",
+     "l2": "Ο φίλος - Οι φίλοι.",
+     "hint": {
+      "pt": "masc: -ος -> -οι",
+      "el": "αρσ: -ος -> -οι"
+     }
+    },
+    {
+     "l1": "A mesa - As mesas.",
+     "l2": "Το τραπέζι - Τα τραπέζια.",
+     "hint": {
+      "pt": "neutro: -ι -> -ια",
+      "el": "ουδ: -ι -> -ια"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Οι φίλος.",
+    "correct": "Οι φίλοι.",
+    "why": {
+     "pt": "O substantivo também deve mudar para a forma do plural, não apenas o artigo.",
+     "el": "Το ουσιαστικό πρέπει επίσης να αλλάξει σε πληθυντικό, όχι μόνο το άρθρο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Forma o plural de 'ο δάσκαλος' (o professor).",
+     "el": "Σχημάτισε τον πληθυντικό του 'ο δάσκαλος'."
+    },
+    "solution": "Οι δάσκαλοι.",
+    "accepted": []
+   },
+   "tags": [
+    "plurals",
+    "endings",
+    "articles"
+   ]
+  },
+  {
+   "id": "gr_a1_el_det_001",
+   "level": "A1",
+   "category": "determiners_quantifiers",
+   "order": 10,
+   "title": {
+    "pt": "'algum' e 'nenhum': κάτι e κανένας",
+    "el": "'algum' e 'nenhum': κάτι e κανένας"
+   },
+   "summary": {
+    "pt": "'Κάτι' usa-se para quantidades indefinidas, 'κανένας' para negações e perguntas com pessoas.",
+    "el": "Το 'κάτι' για αόριστες ποσότητες, το 'κανένας' για αρνήσεις."
+   },
+   "explanation": {
+    "pt": "Para quantidades indefinidas ('algum'), o grego usa 'κάτι' ou 'κάποιος'. Mas atenção às frases negativas: tal como o português exige 'nenhum', o grego exige 'κανένας' (ninguém/nenhum). Não podes usar 'κάποιος' numa frase com 'δεν'. 'Não há ninguém aqui' é 'Δεν υπάρχει κανένας εδώ'.",
+    "el": "Για αόριστες ποσότητες, χρησιμοποιείται το 'κάτι'. Στις αρνητικές προτάσεις, τα ελληνικά απαιτούν 'κανένας', όπως τα πορτογαλικά απαιτούν 'nenhum'. 'Δεν υπάρχει κανένας εδώ'."
+   },
+   "contrast": {
+    "pt": "Português: algum / nenhum. Grego: κάποιος (alg.) / κανένας (nenhum).",
+    "el": "Πορτογαλικά: algum / nenhum. Ελληνικά: κάποιος / κανένας."
+   },
+   "examples": [
+    {
+     "l1": "Eu tenho algum dinheiro.",
+     "l2": "Έχω κάποια λεφτά."
+    },
+    {
+     "l1": "Não há ninguém aqui.",
+     "l2": "Δεν υπάρχει κανένας εδώ.",
+     "hint": {
+      "pt": "negação: κανένας",
+      "el": "άρνηση: κανένας"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Δεν υπάρχει κάποιος εδώ.",
+    "correct": "Δεν υπάρχει κανένας εδώ.",
+    "why": {
+     "pt": "Em frases negativas, o grego exige 'κανένας' em vez de 'κάποιος'.",
+     "el": "Στις αρνητικές προτάσεις, απαιτείται 'κανένας' αντί για 'κάποιος'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Não vejo ninguém.'",
+     "el": "Μετάφρασε: 'Não vejo ninguém.'"
+    },
+    "solution": "Δεν βλέπω κανέναν.",
+    "accepted": []
+   },
+   "tags": [
+    "quantifiers",
+    "kanenas",
+    "negation"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_001",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 10,
+   "title": {
+    "pt": "Pronomes: 'εσείς' para plural e cortesia",
+    "el": "Αντωνυμίες: 'εσείς' για πληθυντικό και ευγένεια"
+   },
+   "summary": {
+    "pt": "O grego não tem uma palavra separada para 'você' (cortesia). Usa-se o plural 'εσείς'.",
+    "el": "Τα ελληνικά δεν έχουν ξεχωριστή λέξη για το 'você' ευγενείας. Χρησιμοποιείται ο πληθυντικός 'εσείς'."
+   },
+   "explanation": {
+    "pt": "O português distingue 'tu' (informal) e 'você/o senhor' (formal). O grego usa 'εσύ' (tu) para amigos e família. Para desconhecidos, idosos ou em contextos formais, usa-se o plural 'εσείς' (vós/vocês), tal como o 'Sie' em alemão ou o 'vous' em francês. A terminação do verbo muda para a do plural: 'Μιλάτε' (O senhor fala / Vocês falam).",
+    "el": "Τα πορτογαλικά ξεχωρίζουν το 'tu' και το 'você'. Τα ελληνικά χρησιμοποιούν το 'εσύ' για φίλους. Για αγνώστους, χρησιμοποιείται ο πληθυντικός 'εσείς'. Η κατάληξη του ρήματος αλλάζει: 'Μιλάτε'."
+   },
+   "contrast": {
+    "pt": "Português: tu / você. Grego: εσύ (informal) / εσείς (formal e plural).",
+    "el": "Πορτογαλικά: tu / você. Ελληνικά: εσύ / εσείς."
+   },
+   "examples": [
+    {
+     "l1": "Como te chamas? (informal)",
+     "l2": "Πώς σε λένε;"
+    },
+    {
+     "l1": "O senhor fala inglês? (formal)",
+     "l2": "Μιλάτε αγγλικά;",
+     "hint": {
+      "pt": "plural para cortesia",
+      "el": "πληθυντικός ευγενείας"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Μιλάς αγγλικά; (a um desconhecido)",
+    "correct": "Μιλάτε αγγλικά;",
+    "why": {
+     "pt": "Dirigir-se a um desconhecido com a forma do singular é considerado falta de educação.",
+     "el": "Η απεύθυνση σε άγνωστο στον ενικό θεωρείται αγένεια."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Como perguntas 'Onde mora o senhor?' formalmente?",
+     "el": "Πώς ρωτάς 'Onde mora o senhor;' επίσημα;"
+    },
+    "solution": "Πού μένετε;",
+    "accepted": []
+   },
+   "tags": [
+    "personal_pronouns",
+    "politeness",
+    "plural"
+   ]
+  },
+  {
+   "id": "gr_a1_el_pro_002",
+   "level": "A1",
+   "category": "pronouns",
+   "order": 20,
+   "title": {
+    "pt": "Possessivos: 'μου', 'σου' e a sua posição",
+    "el": "Κτητικές: 'μου', 'σου' και η θέση τους"
+   },
+   "summary": {
+    "pt": "Os possessivos átonos em grego colocam-se depois do substantivo.",
+    "el": "Οι άτονοι κτητικοί στα ελληνικά μπαίνουν μετά το ουσιαστικό."
+   },
+   "explanation": {
+    "pt": "Em português, dizes 'o meu livro'. Em grego, os pronomes possessivos átonos (μου, σου, του, της, μας, σας, τους) colocam-se sempre depois do substantivo que modificam: 'Το βιβλίο μου' (O livro meu). Eles não têm artigo próprio, o artigo definido pertence ao substantivo.",
+    "el": "Στα πορτογαλικά λες 'o meu livro'. Στα ελληνικά, οι κτητικές αντωνυμίες (μου, σου, του) μπαίνουν πάντα μετά το ουσιαστικό: 'Το βιβλίο μου'. Δεν έχουν δικό τους άρθρο."
+   },
+   "contrast": {
+    "pt": "Português: o meu livro. Grego: το βιβλίο μου.",
+    "el": "Πορτογαλικά: o meu livro. Ελληνικά: το βιβλίο μου."
+   },
+   "examples": [
+    {
+     "l1": "O meu livro.",
+     "l2": "Το βιβλίο μου.",
+     "hint": {
+      "pt": "depois do substantivo",
+      "el": "μετά το ουσιαστικό"
+     }
+    },
+    {
+     "l1": "A tua casa.",
+     "l2": "Το σπίτι σου.",
+     "hint": {
+      "pt": "casa é neutro: το",
+      "el": "το σπίτι είναι ουδέτερο"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Το μου βιβλίο.",
+    "correct": "Το βιβλίο μου.",
+    "why": {
+     "pt": "Os possessivos átonos colocam-se sempre depois do substantivo, ao contrário do português.",
+     "el": "Οι κτητικές αντωνυμίες μπαίνουν πάντα μετά το ουσιαστικό, αντίθετα με τα πορτογαλικά."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'O nosso amigo.'",
+     "el": "Μετάφρασε: 'O nosso amigo.'"
+    },
+    "solution": "Ο φίλος μας.",
+    "accepted": []
+   },
+   "tags": [
+    "possessives",
+    "mou",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_001",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 10,
+   "title": {
+    "pt": "Adjetivos: concordância em género, número e caso",
+    "el": "Επίθετα: συμφωνία σε γένος, αριθμό και πτώση"
+   },
+   "summary": {
+    "pt": "O adjetivo em grego deve concordar com o substantivo e geralmente precede-o.",
+    "el": "Το επίθετο στα ελληνικά πρέπει να συμφωνεί με το ουσιαστικό."
+   },
+   "explanation": {
+    "pt": "Tal como em português, o adjetivo concorda em género e número. Mas em grego, concorda também em caso (Nominativo, Acusativo, etc.). A posição mais natural para o adjetivo atributivo é antes do substantivo, entre o artigo e o substantivo: 'Μια καλή ιδέα' (Uma boa ideia). Se o substantivo for neutro, o adjetivo também tem de ser neutro.",
+    "el": "Όπως στα πορτογαλικά, το επίθετο συμφωνεί σε γένος και αριθμό, αλλά και σε πτώση. Η πιο φυσική θέση είναι πριν το ουσιαστικό, ανάμεσα στο άρθρο και το ουσιαστικό: 'Μια καλή ιδέα'."
+   },
+   "contrast": {
+    "pt": "Português: uma boa ideia. Grego: μια καλή ιδέα (mesma ordem, mas com concordância de caso).",
+    "el": "Πορτογαλικά: uma boa ideia. Ελληνικά: μια καλή ιδέα."
+   },
+   "examples": [
+    {
+     "l1": "Uma boa ideia.",
+     "l2": "Μια καλή ιδέα.",
+     "hint": {
+      "pt": "feminino singular",
+      "el": "θηλυκό ενικός"
+     }
+    },
+    {
+     "l1": "Os dias frios.",
+     "l2": "Οι κρύες μέρες.",
+     "hint": {
+      "pt": "feminino plural",
+      "el": "θηλυκό πληθυντικός"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Το αυτοκίνητο κόκκινο.",
+    "correct": "Το κόκκινο αυτοκίνητο.",
+    "why": {
+     "pt": "A posição mais natural para o adjetivo atributivo em grego é antes do substantivo.",
+     "el": "Η πιο φυσική θέση για το επίθετο είναι πριν το ουσιαστικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'O bom rapaz.'",
+     "el": "Μετάφρασε: 'O bom rapaz.'"
+    },
+    "solution": "Ο καλός φίλος.",
+    "accepted": [
+     "Το καλό αγόρι."
+    ]
+   },
+   "tags": [
+    "adjectives",
+    "agreement",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_002",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 20,
+   "title": {
+    "pt": "Comparação: 'πιο' ou sufixos",
+    "el": "Σύγκριση: 'πιο' ή καταλήξεις"
+   },
+   "summary": {
+    "pt": "O grego forma o comparativo adicionando 'πιο' antes do adjetivo.",
+    "el": "Τα ελληνικά σχηματίζουν τον συγκριτικό με το 'πιο'."
+   },
+   "explanation": {
+    "pt": "Para comparar, a forma mais fácil e comum em A1 é usar a palavra 'πιο' (mais) antes do adjetivo: 'πιο μεγάλος' (mais grande). Para dizer 'do que', o grego usa a preposição 'από' seguida do substantivo ou pronome no Acusativo: 'πιο ψηλή από αυτόν' (mais alta do que ele).",
+    "el": "Για σύγκριση, ο πιο εύκολος τρόπος είναι η λέξη 'πιο' πριν το επίθετο. Για το 'do que', χρησιμοποιείται η πρόθεση 'από' με αιτιατική: 'πιο ψηλή από αυτόν'."
+   },
+   "contrast": {
+    "pt": "Português: mais + adj + que. Grego: πιο + adj + από + acusativo.",
+    "el": "Πορτογαλικά: mais + adj + que. Ελληνικά: πιο + adj + από."
+   },
+   "examples": [
+    {
+     "l1": "Este livro é mais interessante.",
+     "l2": "Αυτό το βιβλίο είναι πιο ενδιαφέρον."
+    },
+    {
+     "l1": "Ela é mais alta do que ele.",
+     "l2": "Αυτή είναι πιο ψηλή από αυτόν.",
+     "hint": {
+      "pt": "apo + acusativo",
+      "el": "από + αιτιατική"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Αυτή είναι πιο ψηλή παρά αυτόν.",
+    "correct": "Αυτή είναι πιο ψηλή από αυτόν.",
+    "why": {
+     "pt": "Para comparar duas pessoas, o grego usa a preposição 'από', e não 'παρά'.",
+     "el": "Για σύγκριση δύο προσώπων, χρησιμοποιείται το 'από' και όχι το 'παρά'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'O café é mais caro.'",
+     "el": "Μετάφρασε: 'O café é mais caro.'"
+    },
+    "solution": "Ο καφές είναι πιο ακριβός.",
+    "accepted": []
+   },
+   "tags": [
+    "comparatives",
+    "pio",
+    "apo"
+   ]
+  },
+  {
+   "id": "gr_a1_el_adj_003",
+   "level": "A1",
+   "category": "adjectives_adverbs",
+   "order": 30,
+   "title": {
+    "pt": "Advérbios de frequência: posição na frase",
+    "el": "Επιρρήματα συχνότητας: θέση στην πρόταση"
+   },
+   "summary": {
+    "pt": "Advérbios como 'πάντα' (sempre) colocam-se geralmente após o verbo.",
+    "el": "Επιρρήματα όπως το 'πάντα' μπαίνουν συνήθως μετά το ρήμα."
+   },
+   "explanation": {
+    "pt": "Advérbios de frequência como 'πάντα' (sempre), 'συχνά' (frequentemente) e 'μερικές φορές' (às vezes) têm uma posição flexível, mas a mais natural e comum em grego é logo após o verbo principal: 'Πίνω πάντα καφέ' (Eu bebo sempre café). Isto difere ligeiramente do português, onde o advérbio pode aparecer antes do verbo.",
+    "el": "Τα επιρρήματα συχνότητας όπως 'πάντα', 'συχνά' έχουν ευέλικτη θέση, αλλά η πιο φυσική είναι αμέσως μετά το κύριο ρήμα: 'Πίνω πάντα καφέ'."
+   },
+   "contrast": {
+    "pt": "Português: Eu sempre bebo / Eu bebo sempre. Grego: Πίνω πάντα (Verbo + Advérbio).",
+    "el": "Πορτογαλικά: Eu bebo sempre. Ελληνικά: Πίνω πάντα."
+   },
+   "examples": [
+    {
+     "l1": "Eu bebo sempre café.",
+     "l2": "Πίνω πάντα καφέ.",
+     "hint": {
+      "pt": "depois do verbo",
+      "el": "μετά το ρήμα"
+     }
+    },
+    {
+     "l1": "Ele viaja frequentemente.",
+     "l2": "Ταξιδεύει συχνά."
+    }
+   ],
+   "pitfall": {
+    "wrong": "Πάντα εγώ πίνω καφέ.",
+    "correct": "Πίνω πάντα καφέ.",
+    "why": {
+     "pt": "Colocar o advérbio no início com o pronome soa poético ou enfático demais para o dia a dia.",
+     "el": "Το επίρρημα στην αρχή με την αντωνυμία ακούγεται πολύ εμφατικό."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu como sempre peixe.'",
+     "el": "Μετάφρασε: 'Eu como sempre peixe.'"
+    },
+    "solution": "Τρώω πάντα ψάρι.",
+    "accepted": []
+   },
+   "tags": [
+    "adverbs_frequency",
+    "panta",
+    "word_order"
+   ]
+  },
+  {
+   "id": "gr_a1_el_prp_001",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 10,
+   "title": {
+    "pt": "σε e από: as preposições multiusos",
+    "el": "σε και από: πολυχρηστικές προθέσεις"
+   },
+   "summary": {
+    "pt": "O grego usa principalmente 'σε' para lugar e direção, e 'από' para origem.",
+    "el": "Τα ελληνικά χρησιμοποιούν 'σε' για τόπο και 'από' για προέλευση."
+   },
+   "explanation": {
+    "pt": "As preposições gregas são mais simples em quantidade, mas fundem-se obrigatoriamente com os artigos definidos. 'σε' (em, a, para) + 'το' = 'στο'. 'σε' + 'την' = 'στην'. 'από' (de, desde) + 'το' = 'από το' (ou 'απ' το'). 'Είμαι στο σπίτι' (Estou em casa). 'Έρχομαι από την αγορά' (Venho do mercado).",
+    "el": "Οι ελληνικές προθέσεις ενώνονται υποχρεωτικά με τα οριστικά άρθρα. 'σε' + 'το' = 'στο'. 'από' + 'το' = 'από το'. 'Είμαι στο σπίτι'. 'Έρχομαι από την αγορά'."
+   },
+   "contrast": {
+    "pt": "Português: no, na, do, da. Grego: στο, στην, από το, από την.",
+    "el": "Πορτογαλικά: no, na. Ελληνικά: στο, στην."
+   },
+   "examples": [
+    {
+     "l1": "Estou em casa.",
+     "l2": "Είμαι στο σπίτι.",
+     "hint": {
+      "pt": "se + to = sto",
+      "el": "σε + το = στο"
+     }
+    },
+    {
+     "l1": "Venho da escola.",
+     "l2": "Έρχομαι από το σχολείο.",
+     "hint": {
+      "pt": "origem: apo",
+      "el": "προέλευση: από"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Είμαι σε το σπίτι.",
+    "correct": "Είμαι στο σπίτι.",
+    "why": {
+     "pt": "A preposição 'σε' funde-se obrigatoriamente com o artigo definido 'το' para formar 'στο'.",
+     "el": "Η πρόθεση 'σε' ενώνεται υποχρεωτικά με το 'το' για να γίνει 'στο'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Ele está na taverna.' (taverna = ταβέρνα, feminino)",
+     "el": "Μετάφρασε: 'Ele está na taverna.'"
+    },
+    "solution": "Είναι στην ταβέρνα.",
+    "accepted": [
+     "Αυτός είναι στην ταβέρνα."
+    ]
+   },
+   "tags": [
+    "prepositions",
+    "se",
+    "apo"
+   ]
+  },
+  {
+   "id": "gr_a1_el_prp_002",
+   "level": "A1",
+   "category": "prepositions",
+   "order": 20,
+   "title": {
+    "pt": "Tempo: dias e horas",
+    "el": "Χρόνος: μέρες και ώρες"
+   },
+   "summary": {
+    "pt": "Para dias da semana usa-se o artigo no acusativo, para horas usa-se 'στις'.",
+    "el": "Για μέρες χρησιμοποιείται το άρθρο, για ώρες το 'στις'."
+   },
+   "explanation": {
+    "pt": "Para indicar em que dia da semana algo acontece, o grego usa apenas o artigo definido feminino no acusativo, sem preposição: 'τη Δευτέρα' (na segunda-feira). Para as horas, usa-se a contração de 'σε' + 'τις' (plural feminino) = 'στις': 'στις οκτώ' (às oito).",
+    "el": "Για τις μέρες της εβδομάδας, χρησιμοποιείται το οριστικό άρθρο θηλυκού γένους σε αιτιατική: 'τη Δευτέρα'. Για τις ώρες, χρησιμοποιείται το 'στις' (σε + τις): 'στις οκτώ'."
+   },
+   "contrast": {
+    "pt": "Português: na segunda, às oito. Grego: τη Δευτέρα (sem prep.), στις οκτώ.",
+    "el": "Πορτογαλικά: na segunda, às oito. Ελληνικά: τη Δευτέρα, στις οκτώ."
+   },
+   "examples": [
+    {
+     "l1": "Trabalho na segunda-feira.",
+     "l2": "Δουλεύω τη Δευτέρα.",
+     "hint": {
+      "pt": "apenas o artigo",
+      "el": "μόνο το άρθρο"
+     }
+    },
+    {
+     "l1": "O filme começa às oito.",
+     "l2": "Η ταινία αρχίζει στις οκτώ.",
+     "hint": {
+      "pt": "horas: stis",
+      "el": "ώρες: στις"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Δουλεύω σε Δευτέρα.",
+    "correct": "Δουλεύω τη Δευτέρα.",
+    "why": {
+     "pt": "Os dias da semana não levam a preposição 'σε'. Usa-se apenas o artigo no acusativo.",
+     "el": "Οι μέρες της εβδομάδας δεν παίρνουν την πρόθεση 'σε'. Χρησιμοποιείται μόνο το άρθρο."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu durmo às dez.'",
+     "el": "Μετάφρασε: 'Eu durmo às dez.'"
+    },
+    "solution": "Κοιμάμαι στις δέκα.",
+    "accepted": []
+   },
+   "tags": [
+    "prepositions",
+    "time",
+    "stis"
+   ]
+  },
+  {
+   "id": "gr_a1_el_cas_001",
+   "level": "A1",
+   "category": "cases",
+   "order": 10,
+   "title": {
+    "pt": "Nominativo e Acusativo: o sujeito e o objeto",
+    "el": "Ονομαστική και Αιτιατική: υποκείμενο και αντικείμενο"
+   },
+   "summary": {
+    "pt": "O grego usa casos. O Nominativo marca o sujeito e o Acusativo marca o objeto direto.",
+    "el": "Τα ελληνικά χρησιμοποιούν πτώσεις. Η Ονομαστική για το υποκείμενο, η Αιτιατική για το αντικείμενο."
+   },
+   "explanation": {
+    "pt": "Ao contrário do português, onde 'o homem' é igual quer seja sujeito quer objeto, o grego muda a terminação e o artigo. O Nominativo (ο, η, το) é o sujeito. O Acusativo (τον, την, το) é o objeto direto. 'Ο Γιάννης τρώει το μήλο' (O João come a maçã). 'Βλέπω τον Παύλο' (Eu vejo o Paulo). O artigo masculino 'ο' muda para 'τον' no objeto.",
+    "el": "Σε αντίθεση με τα πορτογαλικά, τα ελληνικά αλλάζουν το άρθρο και την κατάληξη. Η Ονομαστική (ο, η, το) είναι το υποκείμενο. Η Αιτιατική (τον, την, το) είναι το αντικείμενο. 'Βλέπω τον Παύλο'."
+   },
+   "contrast": {
+    "pt": "Português: O João vê o Paulo. Grego: Ο Γιάννης βλέπει τον Παύλο.",
+    "el": "Πορτογαλικά: O João vê o Paulo. Ελληνικά: Ο Γιάννης βλέπει τον Παύλο."
+   },
+   "examples": [
+    {
+     "l1": "O João come a maçã.",
+     "l2": "Ο Γιάννης τρώει το μήλο."
+    },
+    {
+     "l1": "Eu vejo o Paulo.",
+     "l2": "Βλέπω τον Παύλο.",
+     "hint": {
+      "pt": "objeto: ton",
+      "el": "αντικείμενο: τον"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Βλέπω ο Παύλος.",
+    "correct": "Βλέπω τον Παύλο.",
+    "why": {
+     "pt": "O objeto direto de um verbo transitivo deve estar no caso Acusativo ('τον'), e não no Nominativo.",
+     "el": "Το άμεσο αντικείμενο πρέπει να είναι σε Αιτιατική ('τον'), όχι σε Ονομαστική."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'Eu conheço o Nikos.'",
+     "el": "Μετάφρασε: 'Eu conheço o Nikos.'"
+    },
+    "solution": "Ξέρω τον Νίκο.",
+    "accepted": [
+     "Γνωρίζω τον Νίκο."
+    ]
+   },
+   "tags": [
+    "cases",
+    "nominative",
+    "accusative"
+   ]
+  },
+  {
+   "id": "gr_a1_el_cas_002",
+   "level": "A1",
+   "category": "cases",
+   "order": 20,
+   "title": {
+    "pt": "Genitivo: expressar posse sem 'de'",
+    "el": "Γενική: έκφραση κτήσης χωρίς 'de'"
+   },
+   "summary": {
+    "pt": "O caso Genitivo em grego substitui a preposição 'de' do português para indicar posse.",
+    "el": "Η Γενική στα ελληνικά αντικαθιστά την πρόθεση 'de' για την κτήση."
+   },
+   "explanation": {
+    "pt": "Para dizer 'o carro do João', o português usa a preposição 'de'. O grego usa o caso Genitivo, que tem os artigos 'του' (masc/neutro), 'της' (fem) e 'των' (plural). O Genitivo coloca-se geralmente após o substantivo possuído: 'Το αυτοκίνητο του Γιάννη' (O carro do João). Não se usa a preposição 'από' para posse permanente.",
+    "el": "Για το 'o carro do João', τα ελληνικά χρησιμοποιούν τη Γενική πτώση με τα άρθρα 'του', 'της', 'των'. Η Γενική μπαίνει μετά το ουσιαστικό: 'Το αυτοκίνητο του Γιάννη'. Δεν χρησιμοποιείται το 'από' για μόνιμη κτήση."
+   },
+   "contrast": {
+    "pt": "Português: o livro da Maria. Grego: το βιβλίο της Μαρίας.",
+    "el": "Πορτογαλικά: o livro da Maria. Ελληνικά: το βιβλίο της Μαρίας."
+   },
+   "examples": [
+    {
+     "l1": "O livro da Maria.",
+     "l2": "Το βιβλίο της Μαρίας.",
+     "hint": {
+      "pt": "feminino: tis",
+      "el": "θηλυκό: της"
+     }
+    },
+    {
+     "l1": "A porta da casa.",
+     "l2": "Η πόρτα του σπιτιού.",
+     "hint": {
+      "pt": "masculino/neutro: tu",
+      "el": "αρσ/ουδ: του"
+     }
+    }
+   ],
+   "pitfall": {
+    "wrong": "Το βιβλίο από τη Μαρία.",
+    "correct": "Το βιβλίο της Μαρίας.",
+    "why": {
+     "pt": "A posse expressa-se com o caso Genitivo colocado após o substantivo, e não com a preposição 'από'.",
+     "el": "Η κτήση εκφράζεται με τη Γενική πτώση, όχι με την πρόθεση 'από'."
+    }
+   },
+   "quick_check": {
+    "task": {
+     "pt": "Traduz: 'O amigo do Paulo.'",
+     "el": "Μετάφρασε: 'O amigo do Paulo.'"
+    },
+    "solution": "Ο φίλος του Παύλου.",
+    "accepted": []
+   },
+   "prerequisites": [
+    "gr_a1_el_cas_001"
+   ],
+   "tags": [
+    "cases",
+    "genitive",
+    "possession"
+   ]
+  }
+ ]
+}
